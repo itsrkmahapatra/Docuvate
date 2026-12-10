@@ -1,11 +1,14 @@
 ﻿<!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Organize & Reorder PDF Pages - Docuvate (100% Private)</title>
-  <meta name="description" content="Drag, drop, rotate, delete, and duplicate PDF pages visually in your browser with instant lossless export.">
-  <meta name="keywords" content="organize pdf, reorder pdf pages, rotate pdf, delete pdf pages, rearrange pdf, docuvate">
+  <meta name="description"
+    content="Drag, drop, rotate, delete, and duplicate PDF pages visually in your browser with instant lossless export.">
+  <meta name="keywords"
+    content="organize pdf, reorder pdf pages, rotate pdf, delete pdf pages, rearrange pdf, docuvate">
   <meta name="author" content="Raj Kishor Mahapatra">
   <link rel="canonical" href="https://itsrkmahapatra.github.io/Docuvate/organize-pdf.html">
 
@@ -14,7 +17,8 @@
   <meta property="og:site_name" content="Docuvate">
   <meta property="og:url" content="https://itsrkmahapatra.github.io/Docuvate/organize-pdf.html">
   <meta property="og:title" content="Organize & Reorder PDF Pages - Docuvate (100% Private)">
-  <meta property="og:description" content="Drag, drop, rotate, delete, and duplicate PDF pages visually in your browser with instant lossless export.">
+  <meta property="og:description"
+    content="Drag, drop, rotate, delete, and duplicate PDF pages visually in your browser with instant lossless export.">
   <meta property="og:image" content="https://itsrkmahapatra.github.io/Docuvate/assets/og-banner.png">
 
   <!-- Twitter Card -->
@@ -22,7 +26,8 @@
   <meta name="twitter:site" content="@itsrkmahapatra">
   <meta name="twitter:creator" content="@itsrkmahapatra">
   <meta name="twitter:title" content="Organize & Reorder PDF Pages - Docuvate (100% Private)">
-  <meta name="twitter:description" content="Drag, drop, rotate, delete, and duplicate PDF pages visually in your browser with instant lossless export.">
+  <meta name="twitter:description"
+    content="Drag, drop, rotate, delete, and duplicate PDF pages visually in your browser with instant lossless export.">
   <meta name="twitter:image" content="https://itsrkmahapatra.github.io/Docuvate/assets/og-banner.png">
   <!-- JSON-LD Multi-Schema: WebApplication, FAQPage, HowTo, BreadcrumbList -->
   <script type="application/ld+json">
@@ -146,6 +151,7 @@
   <!-- Single Master JS Engine -->
   <script src="js/app.js" defer></script>
 </head>
+
 <body data-page="organize-pdf">
 
   <!-- Top Security Banner -->
@@ -175,7 +181,7 @@
       <a href="merge-pdf.html" class="nav-link">Merge PDF</a>
       <a href="split-pdf.html" class="nav-link">Split PDF</a>
       <a href="organize-pdf.html" class="nav-link active" style="color:var(--pdf-accent);">Organize PDF</a>
-      
+
       <button class="btn-theme-toggle" aria-label="Toggle Theme">
         <i data-lucide="moon" style="width: 16px; height: 16px;"></i>
       </button>
@@ -233,12 +239,16 @@
         </div>
       </div>
 
-      <div style="background:var(--bg-subtle); padding:1rem; border-radius:var(--radius-md); font-size:0.8rem; line-height:1.6; color:var(--text-muted);">
-        <strong style="color:var(--text-main); display:block; margin-bottom:0.25rem;">🔄 Non-Destructive Rotation</strong>
-        Rotations adjust the PDF's internal page rotation metadata directly, ensuring vector crispness and text searchability remain 100% intact.
+      <div
+        style="background:var(--bg-subtle); padding:1rem; border-radius:var(--radius-md); font-size:0.8rem; line-height:1.6; color:var(--text-muted);">
+        <strong style="color:var(--text-main); display:block; margin-bottom:0.25rem;">🔄 Non-Destructive
+          Rotation</strong>
+        Rotations adjust the PDF's internal page rotation metadata directly, ensuring vector crispness and text
+        searchability remain 100% intact.
       </div>
 
-      <button id="btnExecuteOrganize" class="btn-primary-action" style="width:100%; justify-content:center; background:var(--pdf-gradient);">
+      <button id="btnExecuteOrganize" class="btn-primary-action"
+        style="width:100%; justify-content:center; background:var(--pdf-gradient);">
         <i data-lucide="save" style="width: 18px; height: 18px;"></i>
         <span>Save & Download PDF</span>
       </button>
@@ -273,7 +283,8 @@
               <div id="loadedOrganizeDetails" class="file-meta-details">0 pages • 0 KB</div>
             </div>
           </div>
-          <button class="btn-secondary-action" onclick="document.getElementById('organizeFileInput').click()" style="padding:0.4rem 0.8rem; font-size:0.75rem;">
+          <button class="btn-secondary-action" onclick="document.getElementById('organizeFileInput').click()"
+            style="padding:0.4rem 0.8rem; font-size:0.75rem;">
             Change Document
           </button>
         </div>
@@ -304,15 +315,18 @@
           <div class="seo-step-icon-wrap"><i data-lucide="file-text" style="width:20px; height:20px;"></i></div>
         </div>
         <h3 class="seo-step-title">Upload PDF Document</h3>
-        <p class="seo-step-desc">Drop your PDF file into the visual organizer. Every page renders as an interactive card.</p>
-      </div>      <div class="seo-step-card">
+        <p class="seo-step-desc">Drop your PDF file into the visual organizer. Every page renders as an interactive
+          card.</p>
+      </div>
+      <div class="seo-step-card">
         <div class="seo-step-header">
           <span class="seo-step-badge">02</span>
           <div class="seo-step-icon-wrap"><i data-lucide="move" style="width:20px; height:20px;"></i></div>
         </div>
         <h3 class="seo-step-title">Reorder, Rotate & Delete</h3>
         <p class="seo-step-desc">Drag pages into new order, rotate upside-down scans 90°, and delete unneeded pages.</p>
-      </div>      <div class="seo-step-card">
+      </div>
+      <div class="seo-step-card">
         <div class="seo-step-header">
           <span class="seo-step-badge">03</span>
           <div class="seo-step-icon-wrap"><i data-lucide="download" style="width:20px; height:20px;"></i></div>
@@ -325,8 +339,10 @@
     <!-- Competitor Comparison Table: Docuvate vs Competitors -->
     <div class="seo-comparison-wrap">
       <div style="text-align:center; margin-bottom:1.5rem;">
-        <h3 style="font-size:1.35rem; font-weight:800; color:var(--text-main);">Why Docuvate Ranks #1 Over Cloud Utilities</h3>
-        <p style="font-size:0.875rem; color:var(--text-muted);">See how our local in-browser sandbox outperforms traditional cloud converters</p>
+        <h3 style="font-size:1.35rem; font-weight:800; color:var(--text-main);">Why Docuvate Ranks #1 Over Cloud
+          Utilities</h3>
+        <p style="font-size:0.875rem; color:var(--text-muted);">See how our local in-browser sandbox outperforms
+          traditional cloud converters</p>
       </div>
       <table class="seo-comparison-table">
         <thead>
@@ -340,31 +356,40 @@
         <tbody>
           <tr>
             <td><strong>Cloud Server Uploads</strong></td>
-            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check" style="width:14px; height:14px;"></i> 0.00 KB Leaked (Local RAM)</span></td>
-            <td><span class="table-badge-warning"><i data-lucide="x" style="width:14px; height:14px;"></i> Uploads to Server</span></td>
-            <td><span class="table-badge-warning"><i data-lucide="x" style="width:14px; height:14px;"></i> Uploads to Cloud</span></td>
+            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check"
+                  style="width:14px; height:14px;"></i> 0.00 KB Leaked (Local RAM)</span></td>
+            <td><span class="table-badge-warning"><i data-lucide="x" style="width:14px; height:14px;"></i> Uploads to
+                Server</span></td>
+            <td><span class="table-badge-warning"><i data-lucide="x" style="width:14px; height:14px;"></i> Uploads to
+                Cloud</span></td>
           </tr>
           <tr>
             <td><strong>Daily Usage Limit</strong></td>
-            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check" style="width:14px; height:14px;"></i> 100% Free & Unlimited</span></td>
+            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check"
+                  style="width:14px; height:14px;"></i> 100% Free & Unlimited</span></td>
             <td>Paywalled after 2 uses</td>
             <td>Throttled with Captchas</td>
           </tr>
           <tr>
             <td><strong>Offline / Airplane Mode</strong></td>
-            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check" style="width:14px; height:14px;"></i> Full PWA (Zero Internet)</span></td>
-            <td><span class="table-badge-warning"><i data-lucide="x" style="width:14px; height:14px;"></i> Fails without internet</span></td>
-            <td><span class="table-badge-warning"><i data-lucide="x" style="width:14px; height:14px;"></i> Requires internet</span></td>
+            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check"
+                  style="width:14px; height:14px;"></i> Full PWA (Zero Internet)</span></td>
+            <td><span class="table-badge-warning"><i data-lucide="x" style="width:14px; height:14px;"></i> Fails without
+                internet</span></td>
+            <td><span class="table-badge-warning"><i data-lucide="x" style="width:14px; height:14px;"></i> Requires
+                internet</span></td>
           </tr>
           <tr>
             <td><strong>Watermarks & Branding</strong></td>
-            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check" style="width:14px; height:14px;"></i> Zero Watermarks Ever</span></td>
+            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check"
+                  style="width:14px; height:14px;"></i> Zero Watermarks Ever</span></td>
             <td>Watermarks on output</td>
             <td>Requires Pro subscription</td>
           </tr>
           <tr>
             <td><strong>Advertisements & Popups</strong></td>
-            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check" style="width:14px; height:14px;"></i> Zero Ads / Zero Trackers</span></td>
+            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check"
+                  style="width:14px; height:14px;"></i> Zero Ads / Zero Trackers</span></td>
             <td>Aggressive display ads</td>
             <td>Tracking pixels</td>
           </tr>
@@ -375,13 +400,18 @@
     <!-- Feature Highlights -->
     <div class="seo-features-grid">
       <div class="seo-feature-box">
-        <h4 class="seo-feature-title"><i data-lucide="grid" style="width:18px; height:18px; color:var(--pdf-accent);"></i> Visual Page Cards</h4>
+        <h4 class="seo-feature-title"><i data-lucide="grid"
+            style="width:18px; height:18px; color:var(--pdf-accent);"></i> Visual Page Cards</h4>
         <p class="seo-feature-desc">Interactive thumbnail grid with full drag-and-drop support.</p>
-      </div>      <div class="seo-feature-box">
-        <h4 class="seo-feature-title"><i data-lucide="rotate-cw" style="width:18px; height:18px; color:var(--pdf-accent);"></i> Individual 90° Page Rotation</h4>
+      </div>
+      <div class="seo-feature-box">
+        <h4 class="seo-feature-title"><i data-lucide="rotate-cw"
+            style="width:18px; height:18px; color:var(--pdf-accent);"></i> Individual 90° Page Rotation</h4>
         <p class="seo-feature-desc">Fix upside-down and sideways scanned pages instantly.</p>
-      </div>      <div class="seo-feature-box">
-        <h4 class="seo-feature-title"><i data-lucide="trash-2" style="width:18px; height:18px; color:var(--pdf-accent);"></i> 1-Click Page Deletion</h4>
+      </div>
+      <div class="seo-feature-box">
+        <h4 class="seo-feature-title"><i data-lucide="trash-2"
+            style="width:18px; height:18px; color:var(--pdf-accent);"></i> 1-Click Page Deletion</h4>
         <p class="seo-feature-desc">Remove unnecessary or blank pages from your final document.</p>
       </div>
     </div>
@@ -390,7 +420,8 @@
     <div class="seo-faq-wrap">
       <div style="text-align:center; margin-bottom:2rem;">
         <h3 style="font-size:1.5rem; font-weight:800; color:var(--text-main);">Frequently Asked Questions</h3>
-        <p style="font-size:0.875rem; color:var(--text-muted);">Common questions about Organize & Reorder PDF Pages Studio</p>
+        <p style="font-size:0.875rem; color:var(--text-muted);">Common questions about Organize & Reorder PDF Pages
+          Studio</p>
       </div>
       <div class="seo-faq-item active">
         <button class="seo-faq-trigger">
@@ -400,7 +431,8 @@
         <div class="seo-faq-body">
           Yes! Each page card has 90° clockwise and counter-clockwise rotation buttons.
         </div>
-      </div>      <div class="seo-faq-item">
+      </div>
+      <div class="seo-faq-item">
         <button class="seo-faq-trigger">
           <span>Can I delete blank or redundant pages?</span>
           <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
@@ -408,7 +440,8 @@
         <div class="seo-faq-body">
           Yes! Click the delete icon on any page card to remove it from the final document.
         </div>
-      </div>      <div class="seo-faq-item">
+      </div>
+      <div class="seo-faq-item">
         <button class="seo-faq-trigger">
           <span>Are page streams compressed losslessly?</span>
           <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
@@ -423,8 +456,10 @@
   <!-- Site Footer -->
   <footer class="site-footer">
     <p><strong>Docuvate</strong> • Engineered by <strong>Raj Kishor Mahapatra</strong></p>
-    <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.25rem;">100% Client-Side Private Document Studio</p>
+    <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.25rem;">100% Client-Side Private Document
+      Studio</p>
   </footer>
 
 </body>
+
 </html>
