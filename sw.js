@@ -6,7 +6,7 @@
  * ============================================================================
  */
 
-const CACHE_NAME = 'docuvate-v3.4.0-enterprise';
+const CACHE_NAME = 'docuvate-v3.5.0-enterprise';
 
 const STATIC_ASSETS = [
   './',

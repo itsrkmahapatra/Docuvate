@@ -11,6 +11,8 @@ Docuvate (https://itsrkmahapatra.github.io/Docuvate/) is a privacy-first web app
 - PDF Merger Studio: https://itsrkmahapatra.github.io/Docuvate/merge-pdf.html
 - PDF Split & Page Extractor: https://itsrkmahapatra.github.io/Docuvate/split-pdf.html
 - Image to PDF Converter: https://itsrkmahapatra.github.io/Docuvate/image-to-pdf.html
+- Organize & Rotate PDF Studio: https://itsrkmahapatra.github.io/Docuvate/organize-pdf.html
+- Protect & Unlock PDF Studio: https://itsrkmahapatra.github.io/Docuvate/protect-pdf.html
 - PDF to Image Converter: https://itsrkmahapatra.github.io/Docuvate/pdf-to-image.html
 - Image Resizer to Exact KB (20KB, 50KB, 100KB): https://itsrkmahapatra.github.io/Docuvate/image-resizer-kb.html
 - Passport Photo Maker (SSC, UPSC, State PSC, Visa, Driving License): https://itsrkmahapatra.github.io/Docuvate/passport-photo.html

@@ -12,7 +12,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" href="css/style.css" as="style">
   <link rel="stylesheet" href="css/style.css">
-  <script src="vendor/lucide.min.js"></script>
+  <script src="vendor/lucide.min.js" defer></script>
+  <script src="js/app.js" defer></script>
 </head>
 <body>
   <!-- Top Security Banner -->
@@ -32,6 +33,9 @@
       <a href="certificate-downloader.html" class="nav-link">Certificate Downloader</a>
       <a href="terms.html" class="nav-link">Terms</a>
       <a href="disclaimer.html" class="nav-link">General Disclaimer</a>
+      <button class="btn-theme-toggle" aria-label="Toggle Theme" title="Toggle Obsidian Dark / Light Mode">
+        <i data-lucide="moon" style="width: 16px; height: 16px;"></i>
+      </button>
     </div>
   </nav>
 
@@ -58,15 +62,15 @@
       </div>
     </div>
 
-    <div style="background: white; border: 1px solid var(--border-light); border-radius: var(--radius-xl); padding: 2.5rem 2rem; box-shadow: var(--shadow-md); line-height: 1.8; color: #334155;">
+    <div style="background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius-xl); padding: 2.5rem 2rem; box-shadow: var(--shadow-md); line-height: 1.8; color: var(--text-muted);">
       
-      <h1 style="font-size: 2rem; font-weight: 900; color: #0f172a; margin-bottom: 1.5rem; letter-spacing: -0.02em;">
+      <h1 style="font-size: 2rem; font-weight: 900; color: var(--text-main); margin-bottom: 1.5rem; letter-spacing: -0.02em;">
         Certificate Downloader Disclaimer & Fair Use Policy
       </h1>
 
       <!-- Section 1 -->
       <section style="margin-bottom: 2rem;">
-        <h2 style="font-size: 1.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem;">
+        <h2 style="font-size: 1.25rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem;">
           <i data-lucide="shield-x" style="width: 20px; height: 20px; color: #e11d48;"></i>
           1. Non-Affiliation & Unauthorized Nature
         </h2>
@@ -83,7 +87,7 @@
 
       <!-- Section 2 -->
       <section style="margin-bottom: 2rem;">
-        <h2 style="font-size: 1.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem;">
+        <h2 style="font-size: 1.25rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem;">
           <i data-lucide="globe" style="width: 20px; height: 20px; color: #0284c7;"></i>
           2. Use of Publicly Available Endpoints
         </h2>
@@ -97,7 +101,7 @@
 
       <!-- Section 3 -->
       <section style="margin-bottom: 2rem;">
-        <h2 style="font-size: 1.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem;">
+        <h2 style="font-size: 1.25rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem;">
           <i data-lucide="ban" style="width: 20px; height: 20px; color: #d97706;"></i>
           3. Anti-Spam & Fair Use Requirement
         </h2>
@@ -113,7 +117,7 @@
 
       <!-- Section 4 -->
       <section style="margin-bottom: 2rem;">
-        <h2 style="font-size: 1.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem;">
+        <h2 style="font-size: 1.25rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem;">
           <i data-lucide="lock" style="width: 20px; height: 20px; color: #059669;"></i>
           4. Zero Storage & Complete Privacy
         </h2>
@@ -124,7 +128,7 @@
 
       <!-- Section 5 -->
       <section>
-        <h2 style="font-size: 1.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem;">
+        <h2 style="font-size: 1.25rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem;">
           <i data-lucide="scale" style="width: 20px; height: 20px; color: #64748b;"></i>
           5. Limitation of Liability
         </h2>
@@ -138,7 +142,7 @@
 
   <!-- Site Footer -->
   <footer class="site-footer">
-    <img src="assets/developer.png" alt="Raj Kishor Mahapatra" class="dev-avatar" />
+    <img src="assets/developer.png" alt="Raj Kishor Mahapatra" class="dev-avatar" width="48" height="48" loading="lazy" decoding="async" />
     <p><strong>Docuvate</strong> • Engineered by <strong>Raj Kishor Mahapatra</strong></p>
     <div class="footer-links" style="margin-top: 0.5rem;">
       <a href="index.html" class="footer-link">Home</a>
@@ -150,6 +154,6 @@
     </div>
   </footer>
 
-  <script>lucide.createIcons();</script>
+
 </body>
 </html>
