@@ -87,7 +87,7 @@
             "name": "What makes Docuvate different from other document and AI tools?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Traditional PDF and image websites upload your documents to remote backend servers. Docuvate processes all PDF and photo edits locally in your browser memory with no uploads, no Docuvate backend storage, and no ads. For AI image generation, your browser connects directly to Pollinations AI with no API key required."
+              "text": "Traditional PDF and image websites upload your documents to remote backend servers. Docuvate processes all core PDF and image edits locally inside your browser memory with no Docuvate backend storage, no login, and no ads. For AI tools, your browser calls Pollinations AI directly with no API key required."
             }
           },
           {
@@ -95,7 +95,15 @@
             "name": "Is Docuvate completely free and open source?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes! Docuvate is 100% free and open source under the MIT license, with no daily limits, paywalls, or account sign-ups. The AI Image Generator uses Pollinations AI's free anonymous tier, which may apply a short rate-limit cooldown between consecutive generations."
+              "text": "Yes. Docuvate is 100% free and open source under the MIT license, with no daily limits, paywalls, or account sign-ups. Online AI tools use Pollinations AI's free anonymous tier, which may apply a brief cooldown between consecutive requests."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many tools are included on Docuvate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Docuvate includes 58 dedicated tools across PDF Organize, Optimize, Convert to PDF, Convert from PDF, Edit PDF, PDF security, PDF AI, Image Optimize, Create, Modify, Convert, Security, AI, and Utilities & Govt."
             }
           },
           {
@@ -103,15 +111,15 @@
             "name": "Can I use Docuvate offline?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes for all core PDF, image editing, QR, and barcode studios! Docuvate is an installable Progressive Web App (PWA) with locally bundled libraries. Online-powered tools—specifically the AI Image Generator (Pollinations AI) and Odisha e-District Certificate Downloader—require an internet connection."
+              "text": "Yes for all core PDF, image editing, QR, and barcode studios. Docuvate is an installable Progressive Web App (PWA) with locally bundled libraries. Online-powered tools—AI Image Generator, AI Summarizer (with local fallback), Translate PDF, and Odisha e-District Certificate Downloader—require an internet connection."
             }
           },
           {
             "@type": "Question",
-            "name": "How does privacy work with local tools vs. AI image generation?",
+            "name": "How does privacy work for local tools vs. AI tools?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Core PDF and image editing tools run strictly in local browser memory with zero file uploads, and you can inspect local operation counts and WebCrypto SHA-256 checksums via the Live Audit badge. For the AI Image Generator, your text prompt is sent directly from your browser to Pollinations AI, while format conversion (PNG, JPG, WebP) and session previews stay locally in your browser."
+              "text": "Core PDF and image tools process files strictly in your device's browser memory with zero file uploads to any server. For Pollinations AI tools (AI Image Generator, AI Summarizer, Translate PDF), your prompt or text snippet is sent directly from your browser to Pollinations AI. Docuvate itself stores nothing."
             }
           },
           {
@@ -119,7 +127,151 @@
             "name": "Do I need an API key or account for the AI Image Generator?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No! Docuvate's AI Image Generator uses Pollinations AI's public no-key image endpoint directly from your browser, so you can generate images right away with no login or API token."
+              "text": "No. Docuvate's AI Image Generator connects directly to Pollinations AI's public no-key image endpoint. You can pick styles, aspect ratios, seeds, and export generated images locally as PNG, JPG, or WebP without any key or sign-up."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a cooldown countdown sometimes appear in the AI Image Generator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pollinations AI's free no-key tier enforces a per-network rate limit (around 1 image every 45 seconds). When active, Docuvate detects the Retry-After header, displays a live countdown, and automatically retries once the cooldown completes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Docuvate support bulk / batch file processing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Most PDF and image tools support selecting or dropping multiple files at once. When you add 2 or more files, a Bulk Mode queue panel appears with a progress bar, per-file status, and one-click Process All & Download ZIP."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which tools support merging, splitting, and organizing PDFs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use Merge PDF to combine multiple PDFs, Split PDF to slice ranges or pages, Remove pages to delete unwanted pages, Extract pages to isolate specific pages, Organize PDF to reorder and rotate visually, and Scan to PDF to turn document photos into clean A4 PDFs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does strict Target KB compression work for PDFs and images?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Compress PDF, PDF to 100 KB, and Compress IMAGE use an iterative binary-search algorithm in browser memory to lower quality and scale only as much as needed to stay strictly under your target ceiling (such as 20 KB, 50 KB, 100 KB, or 200 KB) for exam and government portals."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which government exam photo and document presets are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can optimize photos, signatures, and certificates for common requirements including UPSC (20–50 KB photo, 10–20 KB sign), SSC, IBPS/SBI Bank exams, NEET, JEE, State PSCs, PAN Card, and Passport Seva."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I convert Word, PowerPoint, Excel, and HTML files to PDF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Docuvate includes WORD to PDF (.docx/.txt), POWERPOINT to PDF (.pptx), EXCEL to PDF (.xlsx/.csv), HTML to PDF, and JPG to PDF—all processed locally in your browser without uploading files."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I convert PDFs back to Word, PowerPoint, Excel, JPG, or Markdown?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Use PDF to WORD (.doc), PDF to POWERPOINT (.pptx), PDF to EXCEL (.csv), PDF to JPG/PNG (with ZIP export), PDF to PDF/A, Extract Text (.txt), Extract Images (ZIP), and PDF to Markdown (.md)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I edit, crop, sign, or fill forms in a PDF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use Edit PDF to stamp custom text annotations, Crop PDF to trim page margins, Rotate PDF to turn pages 90°/180°/270°, Add page numbers, Add watermark, Sign PDF for drawn signatures and official stamps, and PDF Forms to fill and flatten AcroForm fields."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do Unlock PDF, Protect PDF, Redact PDF, and Compare PDF work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Protect PDF encrypts PDFs with a password, Unlock PDF removes passwords you know, Redact PDF lets you draw permanent black boxes and rasterizes the page so hidden text is removed, and Compare PDF highlights pixel differences between two PDFs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does OCR PDF work without uploading my scans?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "OCR PDF runs Tesseract.js locally in your browser to recognize text from scanned PDFs and photos. You can copy the extracted text or export it as a .txt file with progress feedback."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What image editing and AI tools are included?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Docuvate includes Compress IMAGE, Upscale (2x–4x), Remove background, Meme generator, Photo editor (brightness, contrast, saturation, blur, grayscale, sepia), Resize IMAGE (exact pixels), Crop IMAGE, Rotate IMAGE, Convert to JPG, Convert from JPG, HTML to IMAGE, Watermark IMAGE, Blur face, Passport Photo, and AI Image Generator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I convert Apple iPhone HEIC/HEIF photos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Docuvate bundles a local HEIC decoder (heic2any.min.js) so iPhone and iPad photos can be resized, cropped, converted to JPG/PNG/WebP, or combined into PDFs directly in your browser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does AI Summarizer work if the AI endpoint is busy or offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. AI Summarizer calls Pollinations AI's free text endpoint first, and if the service is unreachable or rate-limited, it automatically falls back to a built-in local extractive summary algorithm."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are QR codes and barcodes generated offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Both QR Code (URLs, plain text, Wi-Fi, and India UPI payment links) and Barcode (Code-128 with checksums) render 100% locally in your browser with zero tracking or external chart APIs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the Odisha e-District Certificate Downloader an official government site?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It is an independent convenience utility that routes your 8-character token directly to the public government endpoint (https://edistrict.odisha.gov.in/t/<TOKEN>). Docuvate does not store tokens or certificates. Please read the Disclaimers page for full details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the SHA-256 hash badge on studio pages?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When you load or generate a file, Docuvate computes its SHA-256 cryptographic checksum locally using the browser's WebCrypto API so you can verify file integrity with one click."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which devices and browsers are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Docuvate works on modern desktop, tablet, and mobile browsers including Google Chrome, Microsoft Edge, Mozilla Firefox, Safari, and Brave across Windows, macOS, Linux, Android, and iOS."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I read the Terms & Conditions and Disclaimers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All terms are consolidated in one page at terms.html and all disclaimers (general, privacy, Pollinations AI, and Odisha e-District Certificate Downloader) are consolidated in one page at disclaimer.html."
             }
           }
         ]
@@ -934,7 +1086,7 @@
     <div class="seo-faq-wrap" id="faq">
       <div style="text-align:center; margin-bottom:2rem;">
         <h3 style="font-size:1.5rem; font-weight:800; color:var(--text-main);">Frequently Asked Questions</h3>
-        <p style="font-size:0.875rem; color:var(--text-muted);">Learn how Docuvate combines local browser privacy with direct no-key AI tools</p>
+        <p style="font-size:0.875rem; color:var(--text-muted);">Everything you need to know about all 58 Docuvate PDF, Image, AI, and Utility tools</p>
       </div>
 
       <div class="seo-faq-item active">
@@ -943,7 +1095,7 @@
           <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
         </button>
         <div class="seo-faq-body">
-          Traditional PDF and image websites upload your documents to remote backend servers. Docuvate processes all PDF and photo edits locally in your browser memory—no uploads, no Docuvate backend storage, and no ads. For AI image generation, your browser connects directly to Pollinations AI with no API key required.
+          Traditional PDF and image websites upload your documents to remote backend servers. Docuvate processes all core PDF and image edits locally inside your browser memory with no Docuvate backend storage, no login, and no ads. For AI tools, your browser calls Pollinations AI directly with no API key required.
         </div>
       </div>
 
@@ -953,7 +1105,17 @@
           <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
         </button>
         <div class="seo-faq-body">
-          Yes! Docuvate is 100% free and open source under the MIT license, with no daily limits, paywalls, or account sign-ups. The AI Image Generator uses Pollinations AI's free anonymous tier, which may apply a short rate-limit cooldown between consecutive generations.
+          Yes. Docuvate is 100% free and open source under the MIT license, with no daily limits, paywalls, or account sign-ups. Online AI tools use Pollinations AI's free anonymous tier, which may apply a brief cooldown between consecutive requests.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>How many tools are included on Docuvate?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Docuvate includes 58 dedicated tools across PDF Organize, Optimize, Convert to PDF, Convert from PDF, Edit PDF, PDF security, PDF AI, Image Optimize, Create, Modify, Convert, Security, AI, and Utilities &amp; Govt.
         </div>
       </div>
 
@@ -963,17 +1125,17 @@
           <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
         </button>
         <div class="seo-faq-body">
-          Yes for all core PDF, image editing, QR, and barcode studios! Docuvate is an installable Progressive Web App (PWA) with locally bundled libraries. Online-powered tools—specifically the AI Image Generator (Pollinations AI) and Odisha e-District Certificate Downloader—require an internet connection.
+          Yes for all core PDF, image editing, QR, and barcode studios. Docuvate is an installable Progressive Web App (PWA) with locally bundled libraries. Online-powered tools—AI Image Generator, AI Summarizer (with local fallback), Translate PDF, and Odisha e-District Certificate Downloader—require an internet connection.
         </div>
       </div>
 
       <div class="seo-faq-item">
         <button class="seo-faq-trigger">
-          <span>How does privacy work with local tools vs. AI image generation?</span>
+          <span>How does privacy work for local tools vs. AI tools?</span>
           <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
         </button>
         <div class="seo-faq-body">
-          Core PDF and image editing tools run strictly in local browser memory with zero file uploads, and you can inspect local operation counts and WebCrypto SHA-256 checksums via the Live Audit badge. For the AI Image Generator, your text prompt is sent directly from your browser to Pollinations AI, while format conversion (PNG, JPG, WebP) and session previews stay locally in your browser.
+          Core PDF and image tools process files strictly in your device's browser memory with zero file uploads to any server. For Pollinations AI tools (AI Image Generator, AI Summarizer, Translate PDF), your prompt or text snippet is sent directly from your browser to Pollinations AI. Docuvate itself stores nothing.
         </div>
       </div>
 
@@ -983,7 +1145,187 @@
           <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
         </button>
         <div class="seo-faq-body">
-          No! Docuvate's AI Image Generator uses Pollinations AI's public no-key image endpoint directly from your browser, so you can generate images right away with no login or API token.
+          No. Docuvate's AI Image Generator connects directly to Pollinations AI's public no-key image endpoint. You can pick styles, aspect ratios, seeds, and export generated images locally as PNG, JPG, or WebP without any key or sign-up.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Why does a cooldown countdown sometimes appear in the AI Image Generator?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Pollinations AI's free no-key tier enforces a per-network rate limit (around 1 image every 45 seconds). When active, Docuvate detects the Retry-After header, displays a live countdown, and automatically retries once the cooldown completes.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Does Docuvate support bulk / batch file processing?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Yes. Most PDF and image tools support selecting or dropping multiple files at once. When you add 2 or more files, a Bulk Mode queue panel appears with a progress bar, per-file status, and one-click Process All &amp; Download ZIP.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Which tools support merging, splitting, and organizing PDFs?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Use Merge PDF to combine multiple PDFs, Split PDF to slice ranges or pages, Remove pages to delete unwanted pages, Extract pages to isolate specific pages, Organize PDF to reorder and rotate visually, and Scan to PDF to turn document photos into clean A4 PDFs.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>How does strict Target KB compression work for PDFs and images?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Compress PDF, PDF to 100 KB, and Compress IMAGE use an iterative binary-search algorithm in browser memory to lower quality and scale only as much as needed to stay strictly under your target ceiling (such as 20 KB, 50 KB, 100 KB, or 200 KB) for exam and government portals.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Which government exam photo and document presets are supported?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          You can optimize photos, signatures, and certificates for common requirements including UPSC (20–50 KB photo, 10–20 KB sign), SSC, IBPS/SBI Bank exams, NEET, JEE, State PSCs, PAN Card, and Passport Seva.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Can I convert Word, PowerPoint, Excel, and HTML files to PDF?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Yes. Docuvate includes WORD to PDF (.docx/.txt), POWERPOINT to PDF (.pptx), EXCEL to PDF (.xlsx/.csv), HTML to PDF, and JPG to PDF—all processed locally in your browser without uploading files.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Can I convert PDFs back to Word, PowerPoint, Excel, JPG, or Markdown?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Yes. Use PDF to WORD (.doc), PDF to POWERPOINT (.pptx), PDF to EXCEL (.csv), PDF to JPG/PNG (with ZIP export), PDF to PDF/A, Extract Text (.txt), Extract Images (ZIP), and PDF to Markdown (.md).
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>How do I edit, crop, sign, or fill forms in a PDF?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Use Edit PDF to stamp custom text annotations, Crop PDF to trim page margins, Rotate PDF to turn pages 90°/180°/270°, Add page numbers, Add watermark, Sign PDF for drawn signatures and official stamps, and PDF Forms to fill and flatten AcroForm fields.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>How do Unlock PDF, Protect PDF, Redact PDF, and Compare PDF work?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Protect PDF encrypts PDFs with a password, Unlock PDF removes passwords you know, Redact PDF lets you draw permanent black boxes and rasterizes the page so hidden text is removed, and Compare PDF highlights pixel differences between two PDFs.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>How does OCR PDF work without uploading my scans?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          OCR PDF runs Tesseract.js locally in your browser to recognize text from scanned PDFs and photos. You can copy the extracted text or export it as a .txt file with progress feedback.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>What image editing and AI tools are included?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Docuvate includes Compress IMAGE, Upscale (2x–4x), Remove background, Meme generator, Photo editor (brightness, contrast, saturation, blur, grayscale, sepia), Resize IMAGE (exact pixels), Crop IMAGE, Rotate IMAGE, Convert to JPG, Convert from JPG, HTML to IMAGE, Watermark IMAGE, Blur face, Passport Photo, and AI Image Generator.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Can I convert Apple iPhone HEIC/HEIF photos?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Yes. Docuvate bundles a local HEIC decoder (heic2any.min.js) so iPhone and iPad photos can be resized, cropped, converted to JPG/PNG/WebP, or combined into PDFs directly in your browser.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Does AI Summarizer work if the AI endpoint is busy or offline?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Yes. AI Summarizer calls Pollinations AI's free text endpoint first, and if the service is unreachable or rate-limited, it automatically falls back to a built-in local extractive summary algorithm.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Are QR codes and barcodes generated offline?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Yes. Both QR Code (URLs, plain text, Wi-Fi, and India UPI payment links) and Barcode (Code-128 with checksums) render 100% locally in your browser with zero tracking or external chart APIs.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Is the Odisha e-District Certificate Downloader an official government site?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          No. It is an independent convenience utility that routes your 8-character token directly to the public government endpoint (https://edistrict.odisha.gov.in/t/&lt;TOKEN&gt;). Docuvate does not store tokens or certificates. Please read the Disclaimers page for full details.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>What is the SHA-256 hash badge on studio pages?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          When you load or generate a file, Docuvate computes its SHA-256 cryptographic checksum locally using the browser's WebCrypto API so you can verify file integrity with one click.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Which devices and browsers are supported?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Docuvate works on modern desktop, tablet, and mobile browsers including Google Chrome, Microsoft Edge, Mozilla Firefox, Safari, and Brave across Windows, macOS, Linux, Android, and iOS.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Where can I read the Terms &amp; Conditions and Disclaimers?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          All terms are consolidated in one page at terms.html and all disclaimers (general, privacy, Pollinations AI, and Odisha e-District Certificate Downloader) are consolidated in one page at disclaimer.html.
         </div>
       </div>
     </div>
