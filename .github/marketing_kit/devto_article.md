@@ -55,5 +55,5 @@ async function performOCR(imageFile: File, onProgress: (p: number) => void) {
 2. **Next.js SSR vs Client-Side WASM:** Since Next.js uses server-side rendering by default, we had to dynamically load our WASM-dependent modules with `ssr: false` to avoid build errors.
 
 ## Check It Out!
-Docuvate is completely open-source, free, and hosts 35+ browser utilities.
+Docuvate is completely free for end users and hosts browser-based PDF and image utilities.
 👉 [https://github.com/itsrkmahapatra/Docuvate](https://github.com/itsrkmahapatra/Docuvate)

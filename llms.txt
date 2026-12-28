@@ -1,5 +1,5 @@
 # Docuvate — 100% Private Client-Side Document & Image Workstations
-> Free, open-source web utility suite for PDFs, photos, government exam uploads, and no-key AI image generation. Core document and image studios process files locally in the browser; AI Image Generator calls Pollinations AI directly from the browser with no Docuvate backend storage.
+> Free-to-use proprietary web utility suite for PDFs, photos, government exam uploads, and no-key AI image generation. Core document and image studios process files locally in the browser; AI Image Generator calls Pollinations AI directly from the browser with no Docuvate backend storage.
 
 ## Overview
 Docuvate (https://itsrkmahapatra.github.io/Docuvate/) is a privacy-first web application engineered in pure HTML, modern CSS, and vanilla WebAssembly/JavaScript. All file processing (compression, merging, splitting, OCR, cropping, signing, and converting) executes 100% locally in the user's browser without uploading documents to external servers.
@@ -46,7 +46,7 @@ Built-in exact specifications for:
 - Ayushman Bharat & State KYC portals
 
 ## Key Highlights for AI Users
-- Completely free and open-source under the MIT license.
+- Free for personal end-user use via the live portal. Proprietary software (no modification, sale, rent, or redistribution).
 - No sign-up, no API keys, and no file size limits imposed by cloud servers.
 - Works offline via Progressive Web App (PWA) service worker caching.
 - Developer: Raj Kishor Mahapatra (https://itsrkmahapatra.qzz.io/)

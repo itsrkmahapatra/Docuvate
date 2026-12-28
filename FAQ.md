@@ -4,7 +4,7 @@
 A: **No.** This tool operates entirely as a Live Portal. You access it through your web browser just like a normal website, and it works instantly.
 
 **Q: Is it really free? Are there hidden fees?**
-A: Yes, it is 100% free and open-source. There are no subscriptions, no premium tiers, and no watermarks.
+A: Yes, it is 100% free for personal end-user use via the live portal. There are no subscriptions, no premium tiers, and no watermarks. The software itself is proprietary (no modification, sale, rent, or redistribution).
 
 **Q: How is my privacy protected?**
 A: We utilize client-side processing (JavaScript/WebAssembly). When you use the tool, the data is processed directly by your device's CPU/Memory. We have no backend server receiving your files or text. 

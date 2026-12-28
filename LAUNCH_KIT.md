@@ -20,7 +20,7 @@ Docuvate redefines document manipulation by executing **100% of all operations l
 * **Name:** Docuvate
 * **Tagline:** 100% Private Client-Side Document & Visual Workstations
 * **Primary Category:** Productivity, Developer Tools, Privacy, Design Tools
-* **Pricing Model:** 100% Free • Open Source (MIT) • No Sign-up Required
+* **Pricing Model:** 100% Free for End Users • Proprietary (No Modification / Sale / Rent) • No Sign-up Required
 * **Website URL:** `https://itsrkmahapatra.github.io/Docuvate/`
 * **Short Pitch (60 characters):** Private PDF, image & no-key AI generator studios in browser.
 
@@ -43,7 +43,7 @@ Docuvate provides dedicated, full-screen workstations for every essential docume
 • Full Offline PWA: Install on Windows, macOS, Android, and iOS. Operates completely in Airplane Mode with zero internet connection.
 • Zero external CDN dependencies: All engines (pdf-lib, pdf.js, Tesseract.js, lucide) are pre-bundled locally.
 
-No accounts, no subscriptions, no watermarks, and no servers. 100% free and open-source.
+No accounts, no subscriptions, no watermarks, and no Docuvate servers. 100% free for end-user use via the live portal.
 ```
 
 ### 💬 First Maker Comment (by Raj Kishor Mahapatra)
@@ -63,7 +63,7 @@ With Docuvate:
 ✅ Your files NEVER leave your device.
 ✅ You can disconnect your Wi-Fi or turn on Airplane mode and the entire suite continues running.
 ✅ Live Network Auditor shows you proof of zero bytes leaked in real-time.
-✅ It is completely free, open-source, and has no advertising trackers.
+✅ It is completely free for end users and has no advertising trackers.
 
 I'd love to hear your thoughts, feedback, and suggestions for new studios!
 ```
@@ -123,7 +123,7 @@ Don't trust my word? Verify it yourself:
 
 ### Tweet 6 (CTA & Links 🚀)
 ```text
-Docuvate is 100% free, MIT open-source, and has zero ads or signups.
+Docuvate is 100% free for end users and has zero ads or signups.
 
 Try it live: https://itsrkmahapatra.github.io/Docuvate/
 GitHub: https://github.com/itsrkmahapatra/Docuvate
@@ -142,7 +142,7 @@ If you care about privacy, please RT and share with your network! ❤️🔁
 ```text
 Hi HN,
 
-I built Docuvate (https://itsrkmahapatra.github.io/Docuvate/), an open-source, 100% client-side document and image workstation suite.
+I built Docuvate (https://itsrkmahapatra.github.io/Docuvate/), a privacy-first, client-side document and image workstation suite.
 
 The core motivation: Too many web utilities still upload user files to a backend server just to perform simple operations like merging two PDFs, resizing an image below 50KB, or extracting text. This is a privacy nightmare for confidential business documents, medical scans, and tax returns.
 
@@ -176,7 +176,7 @@ To solve this, I engineered **Docuvate**: https://itsrkmahapatra.github.io/Docuv
 - You can literally turn off your Wi-Fi after opening the page and everything works 100% offline.
 - Features a Live Network Auditor in the header showing transmitted bytes (0.00 KB).
 
-It's completely free and open-source under MIT: https://github.com/itsrkmahapatra/Docuvate
+It's completely free for end-user use via the live portal: https://itsrkmahapatra.github.io/Docuvate/
 
 Would love to get feedback from privacy advocates!
 ```
@@ -214,7 +214,7 @@ I engineered Docuvate to give individuals, students, and enterprises a military-
 🔹 Civic Utility: Precision tools tailored for government exam aspirants (UPSC, SSC) needing photos compressed to strict target KB thresholds.
 
 🌐 Experience the platform live: https://itsrkmahapatra.github.io/Docuvate/
-💻 Explore the open-source repository: https://github.com/itsrkmahapatra/Docuvate
+🌐 Try Docuvate live: https://itsrkmahapatra.github.io/Docuvate/
 
-#WebDevelopment #DataPrivacy #CyberSecurity #OpenSource #JavaScript #PWA #WebAssembly #Docuvate
+#WebDevelopment #DataPrivacy #CyberSecurity #JavaScript #PWA #WebAssembly #Docuvate
 ```
