@@ -210,6 +210,7 @@
     { title: 'Crop, Rotate & Filter', sub: 'Crop image, adjust aspect ratio, rotate & flip', cat: 'Image Tools', icon: 'crop', url: 'crop-image.html' },
     { title: 'Biometric Passport Photo', sub: 'Official crown/eye/chin guide overlay & photo sheet', cat: 'Image Tools', icon: 'user-check', url: 'passport-photo.html' },
     { title: 'Convert Image Formats', sub: 'Convert JPG, PNG, WebP, and Apple HEIC', cat: 'Image Tools', icon: 'refresh-cw', url: 'convert-image.html' },
+    { title: 'AI Image Generator', sub: 'Create AI art & visuals free with no API key (Pollinations AI)', cat: 'Image Tools', icon: 'sparkles', url: 'ai-image-generator.html' },
     { title: 'InkScribe Handwriting', sub: 'Digital text to realistic human handwriting', cat: 'Handwriting', icon: 'pen-tool', url: 'inkscribe.html' },
     { title: 'Odisha e-District Downloader', sub: '1-click certificate downloader with 8-char token', cat: 'Govt Services', icon: 'award', url: 'certificate-downloader.html' },
     { title: 'Live Privacy Audit', sub: 'Inspect local sandbox & zero-leak proof', cat: 'Security', icon: 'shield-check', action: () => PrivacyMonitor.showAuditModal() },
@@ -3624,6 +3625,572 @@
             btnDownloadZip.disabled = false;
             btnDownloadZip.innerHTML = `<i data-lucide="archive"></i> Download All as ZIP`;
             if (window.lucide) window.lucide.createIcons();
+          }
+        });
+      }
+    }
+
+    // 7.29 AI IMAGE GENERATOR STUDIO (POLLINATIONS AI - NO KEY)
+    if (pageId === 'ai-image-generator') {
+      const promptInput = document.getElementById('aiPromptInput');
+      const promptCount = document.getElementById('aiPromptCount');
+      const btnInspire = document.getElementById('btnAiInspire');
+      const btnClearPrompt = document.getElementById('btnAiClearPrompt');
+      const customDimsRow = document.getElementById('aiCustomDimsRow');
+      const widthInput = document.getElementById('aiWidthInput');
+      const heightInput = document.getElementById('aiHeightInput');
+      const modelSelect = document.getElementById('aiModelSelect');
+      const seedInput = document.getElementById('aiSeedInput');
+      const btnRandomSeed = document.getElementById('btnAiRandomSeed');
+      const enhanceToggle = document.getElementById('aiEnhanceToggle');
+      const safeToggle = document.getElementById('aiSafeToggle');
+      const noLogoToggle = document.getElementById('aiNoLogoToggle');
+      const btnGenerate = document.getElementById('btnAiGenerate');
+      const btnCancel = document.getElementById('btnAiCancel');
+
+      const emptyState = document.getElementById('aiEmptyState');
+      const loadingState = document.getElementById('aiLoadingState');
+      const loadingTitle = document.getElementById('aiLoadingTitle');
+      const loadingSub = document.getElementById('aiLoadingSub');
+      const cooldownBox = document.getElementById('aiCooldownBox');
+      const cooldownMsg = document.getElementById('aiCooldownMsg');
+      const btnRetryNow = document.getElementById('btnAiRetryNow');
+      const btnSwitchAutoFree = document.getElementById('btnAiSwitchAutoFree');
+
+      const resultState = document.getElementById('aiResultState');
+      const previewImg = document.getElementById('aiPreviewImg');
+      const resultPromptLabel = document.getElementById('aiResultPrompt');
+      const resultMetaDetails = document.getElementById('aiResultMetaDetails');
+      const metaPillsEl = document.getElementById('aiResultMetaPills');
+
+      const btnDownloadPng = document.getElementById('btnAiDownloadPng');
+      const btnDownloadJpg = document.getElementById('btnAiDownloadJpg');
+      const btnDownloadWebp = document.getElementById('btnAiDownloadWebp');
+      const btnCopyImage = document.getElementById('btnAiCopyImage');
+      const btnRegenerate = document.getElementById('btnAiRegenerate');
+      const btnCopySeed = document.getElementById('btnAiCopySeed');
+      const btnCopyUrl = document.getElementById('btnAiCopyUrl');
+
+      const historySection = document.getElementById('aiHistorySection');
+      const historyGrid = document.getElementById('aiHistoryGrid');
+      const historyCount = document.getElementById('aiHistoryCount');
+      const btnClearHistory = document.getElementById('btnAiClearHistory');
+
+      const lightbox = document.getElementById('aiLightbox');
+      const lightboxImg = document.getElementById('aiLightboxImg');
+      const btnCloseLightbox = document.getElementById('btnAiCloseLightbox');
+
+      const STYLE_SUFFIXES = {
+        none: '',
+        photorealistic: 'photorealistic, ultra detailed, 8k uhd, natural lighting, sharp focus',
+        cinematic: 'cinematic film still, dramatic lighting, shallow depth of field, color graded',
+        'digital-art': 'vibrant digital illustration, concept art, crisp composition, rich colors',
+        anime: 'anime key visual style, clean lineart, expressive lighting, studio quality',
+        '3d-render': '3d isometric render, octane render, soft global illumination, smooth materials',
+        cyberpunk: 'cyberpunk neon aesthetic, atmospheric rain reflections, futuristic synthwave',
+        watercolor: 'delicate watercolor painting on textured paper, soft pigment washes',
+        minimalist: 'clean minimalist flat vector graphic, geometric balance, modern icon design'
+      };
+
+      const SAMPLE_PROMPTS = [
+        'A serene Himalayan mountain monastery at golden sunrise with prayer flags fluttering in crisp mist',
+        'Futuristic eco-friendly glass greenhouse library floating over calm turquoise ocean waters',
+        'Cozy isometric miniature coffee shop inside a vintage ceramic teapot, warm studio lighting',
+        'Minimalist geometric emerald peacock emblem logo on clean ivory background, flat vector art',
+        'Bioluminescent ancient forest at midnight with glowing crystal mushrooms and fireflies',
+        'Macro studio photograph of dew drops on a vibrant lotus petal at dawn, bokeh background'
+      ];
+
+      let selectedStyle = 'none';
+      let selectedWidth = 768;
+      let selectedHeight = 768;
+      let sampleCursor = 0;
+      let activeController = null;
+      let cooldownTimerId = null;
+      let elapsedTimerId = null;
+      let currentItem = null;
+      const MAX_HISTORY = 12;
+      const historyItems = [];
+
+      function updateCharCount() {
+        if (promptCount && promptInput) {
+          promptCount.textContent = `${promptInput.value.length} chars`;
+        }
+      }
+
+      function clearTimers() {
+        if (cooldownTimerId) {
+          clearInterval(cooldownTimerId);
+          cooldownTimerId = null;
+        }
+        if (elapsedTimerId) {
+          clearInterval(elapsedTimerId);
+          elapsedTimerId = null;
+        }
+      }
+
+      function setStage(view) {
+        if (emptyState) emptyState.style.display = view === 'empty' ? 'flex' : 'none';
+        if (loadingState) loadingState.style.display = view === 'loading' ? 'flex' : 'none';
+        if (resultState) resultState.style.display = view === 'result' ? 'flex' : 'none';
+      }
+
+      function setBusy(busy) {
+        if (btnGenerate) {
+          btnGenerate.disabled = busy;
+          btnGenerate.innerHTML = busy
+            ? `<i data-lucide="loader" class="spin" style="width:18px; height:18px;"></i><span>Generating...</span>`
+            : `<i data-lucide="sparkles" style="width:18px; height:18px;"></i><span>Generate AI Image</span>`;
+        }
+        if (btnCancel) btnCancel.style.display = busy ? 'inline-flex' : 'none';
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      function buildPollinationsRequest(overrideSeed = null) {
+        const rawPrompt = (promptInput?.value || '').trim();
+        const styleSuffix = STYLE_SUFFIXES[selectedStyle] || '';
+        const fullPrompt = styleSuffix ? `${rawPrompt}, ${styleSuffix}` : rawPrompt;
+
+        const w = Math.max(256, Math.min(1536, parseInt(widthInput?.value || selectedWidth, 10) || 768));
+        const h = Math.max(256, Math.min(1536, parseInt(heightInput?.value || selectedHeight, 10) || 768));
+        if (widthInput) widthInput.value = w;
+        if (heightInput) heightInput.value = h;
+
+        const seedVal = overrideSeed !== null
+          ? overrideSeed
+          : ((seedInput?.value || '').trim() !== ''
+            ? Math.max(0, parseInt(seedInput.value, 10) || 0)
+            : Math.floor(Math.random() * 999999999));
+
+        const params = new URLSearchParams();
+        params.set('width', String(w));
+        params.set('height', String(h));
+        params.set('seed', String(seedVal));
+
+        const model = modelSelect?.value || 'auto';
+        if (model !== 'auto') params.set('model', model);
+        if (noLogoToggle?.checked) params.set('nologo', 'true');
+        if (enhanceToggle?.checked) params.set('enhance', 'true');
+        if (safeToggle?.checked) params.set('safe', 'true');
+
+        const url = `https://image.pollinations.ai/prompt/${encodeURIComponent(fullPrompt)}?${params.toString()}`;
+        return { rawPrompt, fullPrompt, width: w, height: h, seed: seedVal, model, url };
+      }
+
+      async function convertBlobViaCanvas(blob, targetMime, quality = 0.94) {
+        if (blob.type === targetMime && targetMime === 'image/jpeg') return blob;
+        const tempUrl = URL.createObjectURL(blob);
+        try {
+          const img = new Image();
+          img.src = tempUrl;
+          await new Promise((res, rej) => {
+            img.onload = res;
+            img.onerror = () => rej(new Error('Failed to decode generated image'));
+          });
+          const canvas = document.createElement('canvas');
+          canvas.width = img.naturalWidth;
+          canvas.height = img.naturalHeight;
+          const ctx = canvas.getContext('2d');
+          if (targetMime === 'image/jpeg') {
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+          }
+          ctx.drawImage(img, 0, 0);
+          const out = await new Promise(res => canvas.toBlob(res, targetMime, quality));
+          if (!out) throw new Error('Canvas export failed');
+          return out;
+        } finally {
+          URL.revokeObjectURL(tempUrl);
+        }
+      }
+
+      function renderHistory() {
+        if (!historySection || !historyGrid) return;
+        if (historyItems.length === 0) {
+          historySection.style.display = 'none';
+          return;
+        }
+        historySection.style.display = 'flex';
+        if (historyCount) historyCount.textContent = `${historyItems.length} in session`;
+        historyGrid.innerHTML = '';
+
+        historyItems.forEach((item) => {
+          const card = document.createElement('button');
+          card.type = 'button';
+          card.className = `ai-history-item ${currentItem?.id === item.id ? 'active' : ''}`;
+          card.title = item.rawPrompt;
+          const thumb = document.createElement('img');
+          thumb.src = item.objectUrl;
+          thumb.alt = item.rawPrompt;
+          const cap = document.createElement('div');
+          cap.className = 'ai-history-caption';
+          cap.textContent = item.rawPrompt;
+          card.appendChild(thumb);
+          card.appendChild(cap);
+          card.addEventListener('click', () => displayGeneratedItem(item));
+          historyGrid.appendChild(card);
+        });
+      }
+
+      function displayGeneratedItem(item) {
+        currentItem = item;
+        setStage('result');
+        if (previewImg) {
+          previewImg.src = item.objectUrl;
+          previewImg.alt = item.rawPrompt;
+        }
+        if (resultPromptLabel) {
+          resultPromptLabel.textContent = item.rawPrompt.length > 72
+            ? item.rawPrompt.slice(0, 72) + '...'
+            : item.rawPrompt;
+          resultPromptLabel.title = item.rawPrompt;
+        }
+        if (resultMetaDetails) {
+          resultMetaDetails.textContent = `${item.naturalWidth}×${item.naturalHeight}px • ${UI.formatBytes(item.blob.size)}`;
+        }
+        if (metaPillsEl) {
+          metaPillsEl.innerHTML = `
+            <span class="ai-meta-pill"><i data-lucide="cpu" style="width:12px; height:12px;"></i> ${UI.escapeHtml(item.modelUsed)}</span>
+            <span class="ai-meta-pill"><i data-lucide="hash" style="width:12px; height:12px;"></i> Seed: ${item.seed}</span>
+            <span class="ai-meta-pill"><i data-lucide="maximize-2" style="width:12px; height:12px;"></i> ${item.naturalWidth}×${item.naturalHeight}</span>
+            <span class="ai-meta-pill"><i data-lucide="hard-drive" style="width:12px; height:12px;"></i> ${UI.formatBytes(item.blob.size)}</span>
+          `;
+        }
+        UI.updateShaBadge(item.blob);
+        renderHistory();
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      async function generateImage(overrideSeed = null, retryCount = 0) {
+        const rawPrompt = (promptInput?.value || '').trim();
+        if (!rawPrompt) {
+          UI.toast('Please enter an image prompt first');
+          promptInput?.focus();
+          return;
+        }
+
+        if (activeController) activeController.abort();
+        clearTimers();
+
+        const req = buildPollinationsRequest(overrideSeed);
+        activeController = new AbortController();
+        setBusy(true);
+        setStage('loading');
+        if (cooldownBox) cooldownBox.style.display = 'none';
+        if (btnSwitchAutoFree) btnSwitchAutoFree.style.display = 'none';
+        if (loadingTitle) loadingTitle.textContent = 'Synthesizing AI Artwork...';
+
+        const startMs = Date.now();
+        if (loadingSub) loadingSub.textContent = `Connecting directly to Pollinations AI (No-Key API) • 0.0s`;
+        elapsedTimerId = setInterval(() => {
+          const sec = ((Date.now() - startMs) / 1000).toFixed(1);
+          if (loadingSub) loadingSub.textContent = `Rendering ${req.width}×${req.height} via Pollinations AI (No-Key) • ${sec}s`;
+        }, 200);
+
+        try {
+          const response = await fetch(req.url, { mode: 'cors', signal: activeController.signal });
+          clearTimers();
+
+          if (response.status === 402 || response.status === 429) {
+            let errJson = null;
+            try { errJson = await response.json(); } catch {}
+            const retryHdr = parseInt(response.headers.get('Retry-After') || '', 10);
+            const msgText = errJson?.error?.message || '';
+            const msgSecMatch = msgText.match(/(\d+)\s*s/i);
+            const parsedSec = !Number.isNaN(retryHdr) ? retryHdr : (msgSecMatch ? parseInt(msgSecMatch[1], 10) : 15);
+            const isFreeLimit = errJson?.error?.code === 'FREE_LIMIT' || response.status === 429 || parsedSec > 0;
+
+            if (req.model !== 'auto' && !isFreeLimit) {
+              if (loadingTitle) loadingTitle.textContent = `Model "${req.model}" requires Pollen credits`;
+              if (loadingSub) loadingSub.textContent = 'Pollinations free no-key access works best with Auto Free (Sana).';
+              if (cooldownBox) cooldownBox.style.display = 'flex';
+              if (cooldownMsg) cooldownMsg.textContent = msgText || 'Selected model is not available on the anonymous free tier.';
+              if (btnSwitchAutoFree) btnSwitchAutoFree.style.display = 'inline-flex';
+              setBusy(false);
+              return;
+            }
+
+            if (retryCount < 2) {
+              let remaining = Math.max(3, Math.min(60, parsedSec + 1));
+              if (loadingTitle) loadingTitle.textContent = 'Free No-Key Rate Limit Cooldown';
+              if (loadingSub) loadingSub.textContent = 'Pollinations free tier allows ~1 image every 45s per network.';
+              if (cooldownBox) cooldownBox.style.display = 'flex';
+              if (cooldownMsg) cooldownMsg.textContent = `Automatically retrying in ${remaining}s...`;
+
+              cooldownTimerId = setInterval(() => {
+                remaining -= 1;
+                if (remaining <= 0) {
+                  clearTimers();
+                  generateImage(req.seed, retryCount + 1);
+                } else if (cooldownMsg) {
+                  cooldownMsg.textContent = `Automatically retrying in ${remaining}s...`;
+                }
+              }, 1000);
+              return;
+            }
+
+            throw new Error(msgText || 'Pollinations free tier rate limit active. Please wait a few seconds and try again.');
+          }
+
+          if (!response.ok) {
+            let errDetail = `HTTP ${response.status}`;
+            try {
+              const j = await response.json();
+              if (j?.error?.message) errDetail = j.error.message;
+            } catch {}
+            throw new Error(errDetail);
+          }
+
+          const contentType = (response.headers.get('content-type') || '').toLowerCase();
+          if (!contentType.startsWith('image/')) {
+            throw new Error('Unexpected response from Pollinations AI (not an image).');
+          }
+
+          const blob = await response.blob();
+          if (!blob || blob.size < 100) {
+            throw new Error('Received empty image payload.');
+          }
+
+          const objectUrl = URL.createObjectURL(blob);
+          const dims = await new Promise((resolve) => {
+            const probe = new Image();
+            probe.onload = () => resolve({ w: probe.naturalWidth || req.width, h: probe.naturalHeight || req.height });
+            probe.onerror = () => resolve({ w: req.width, h: req.height });
+            probe.src = objectUrl;
+          });
+
+          const modelUsed = response.headers.get('x-model-used') || (req.model === 'auto' ? 'sana (auto free)' : req.model);
+          const item = {
+            id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+            rawPrompt: req.rawPrompt,
+            fullPrompt: req.fullPrompt,
+            style: selectedStyle,
+            width: req.width,
+            height: req.height,
+            naturalWidth: dims.w,
+            naturalHeight: dims.h,
+            seed: req.seed,
+            modelUsed,
+            url: req.url,
+            blob,
+            objectUrl
+          };
+
+          historyItems.unshift(item);
+          if (historyItems.length > MAX_HISTORY) {
+            const removed = historyItems.pop();
+            if (removed?.objectUrl) URL.revokeObjectURL(removed.objectUrl);
+          }
+
+          PrivacyMonitor.recordOperation();
+          displayGeneratedItem(item);
+          setBusy(false);
+          UI.toast('AI image generated successfully!');
+        } catch (err) {
+          clearTimers();
+          setBusy(false);
+          if (err.name === 'AbortError') {
+            setStage(currentItem ? 'result' : 'empty');
+            UI.toast('Generation cancelled');
+            return;
+          }
+          setStage(currentItem ? 'result' : 'empty');
+          UI.toast('Pollinations AI error: ' + err.message, 4500);
+        } finally {
+          activeController = null;
+        }
+      }
+
+      if (promptInput) {
+        promptInput.addEventListener('input', updateCharCount);
+        promptInput.addEventListener('keydown', (e) => {
+          if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+            e.preventDefault();
+            generateImage();
+          }
+        });
+        updateCharCount();
+      }
+
+      if (btnInspire) {
+        btnInspire.addEventListener('click', () => {
+          if (!promptInput) return;
+          promptInput.value = SAMPLE_PROMPTS[sampleCursor % SAMPLE_PROMPTS.length];
+          sampleCursor++;
+          updateCharCount();
+        });
+      }
+
+      if (btnClearPrompt) {
+        btnClearPrompt.addEventListener('click', () => {
+          if (!promptInput) return;
+          promptInput.value = '';
+          updateCharCount();
+          promptInput.focus();
+        });
+      }
+
+      document.querySelectorAll('.ai-style-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          document.querySelectorAll('.ai-style-chip').forEach(c => c.classList.remove('active'));
+          chip.classList.add('active');
+          selectedStyle = chip.dataset.style || 'none';
+        });
+      });
+
+      document.querySelectorAll('.ai-aspect-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          document.querySelectorAll('.ai-aspect-chip').forEach(c => c.classList.remove('active'));
+          chip.classList.add('active');
+          const ratio = chip.dataset.ratio;
+          if (ratio === 'custom') {
+            if (customDimsRow) customDimsRow.style.display = 'grid';
+          } else {
+            if (customDimsRow) customDimsRow.style.display = 'none';
+            const w = parseInt(chip.dataset.w || '768', 10);
+            const h = parseInt(chip.dataset.h || '768', 10);
+            selectedWidth = w;
+            selectedHeight = h;
+            if (widthInput) widthInput.value = w;
+            if (heightInput) heightInput.value = h;
+          }
+        });
+      });
+
+      if (btnRandomSeed && seedInput) {
+        btnRandomSeed.addEventListener('click', () => {
+          seedInput.value = String(Math.floor(Math.random() * 999999999));
+        });
+      }
+
+      document.querySelectorAll('.ai-starter-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const sample = card.dataset.prompt || '';
+          const style = card.dataset.style || 'none';
+          if (promptInput) {
+            promptInput.value = sample;
+            updateCharCount();
+          }
+          selectedStyle = style;
+          document.querySelectorAll('.ai-style-chip').forEach(c => {
+            c.classList.toggle('active', c.dataset.style === style);
+          });
+          generateImage();
+        });
+      });
+
+      if (btnGenerate) btnGenerate.addEventListener('click', () => generateImage());
+      if (btnCancel) {
+        btnCancel.addEventListener('click', () => {
+          clearTimers();
+          if (activeController) activeController.abort();
+          setBusy(false);
+          setStage(currentItem ? 'result' : 'empty');
+        });
+      }
+
+      if (btnRetryNow) {
+        btnRetryNow.addEventListener('click', () => {
+          clearTimers();
+          generateImage(null, 0);
+        });
+      }
+
+      if (btnSwitchAutoFree) {
+        btnSwitchAutoFree.addEventListener('click', () => {
+          if (modelSelect) modelSelect.value = 'auto';
+          clearTimers();
+          generateImage(null, 0);
+        });
+      }
+
+      async function downloadInFormat(mime, ext) {
+        if (!currentItem) return UI.toast('Generate an image first');
+        try {
+          const outBlob = await convertBlobViaCanvas(currentItem.blob, mime, 0.94);
+          const slug = currentItem.rawPrompt
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, '-')
+            .replace(/^-|-$/g, '')
+            .slice(0, 32) || 'ai-image';
+          UI.downloadBlob(outBlob, `Docuvate-AI-${slug}-${currentItem.seed}.${ext}`);
+        } catch (err) {
+          UI.toast('Export error: ' + err.message);
+        }
+      }
+
+      if (btnDownloadPng) btnDownloadPng.addEventListener('click', () => downloadInFormat('image/png', 'png'));
+      if (btnDownloadJpg) btnDownloadJpg.addEventListener('click', () => downloadInFormat('image/jpeg', 'jpg'));
+      if (btnDownloadWebp) btnDownloadWebp.addEventListener('click', () => downloadInFormat('image/webp', 'webp'));
+
+      if (btnCopyImage) {
+        btnCopyImage.addEventListener('click', async () => {
+          if (!currentItem) return;
+          try {
+            if (!window.ClipboardItem || !navigator.clipboard?.write) {
+              throw new Error('Clipboard image write not supported in this browser');
+            }
+            const pngBlob = await convertBlobViaCanvas(currentItem.blob, 'image/png', 1.0);
+            await navigator.clipboard.write([new ClipboardItem({ 'image/png': pngBlob })]);
+            UI.toast('Image copied to clipboard!');
+          } catch (err) {
+            UI.toast('Copy failed: ' + err.message);
+          }
+        });
+      }
+
+      if (btnRegenerate) {
+        btnRegenerate.addEventListener('click', () => {
+          const newSeed = Math.floor(Math.random() * 999999999);
+          if (seedInput && seedInput.value.trim() !== '') seedInput.value = String(newSeed);
+          generateImage(newSeed, 0);
+        });
+      }
+
+      if (btnCopySeed) {
+        btnCopySeed.addEventListener('click', () => {
+          if (!currentItem) return;
+          if (seedInput) seedInput.value = String(currentItem.seed);
+          navigator.clipboard?.writeText(String(currentItem.seed));
+          UI.toast(`Seed ${currentItem.seed} locked & copied!`);
+        });
+      }
+
+      if (btnCopyUrl) {
+        btnCopyUrl.addEventListener('click', () => {
+          if (!currentItem) return;
+          navigator.clipboard?.writeText(currentItem.url);
+          UI.toast('Pollinations API URL copied to clipboard!');
+        });
+      }
+
+      if (btnClearHistory) {
+        btnClearHistory.addEventListener('click', () => {
+          while (historyItems.length > 0) {
+            const item = historyItems.pop();
+            if (item?.objectUrl) URL.revokeObjectURL(item.objectUrl);
+          }
+          currentItem = null;
+          setStage('empty');
+          renderHistory();
+          UI.toast('Session gallery cleared from RAM');
+        });
+      }
+
+      if (previewImg && lightbox && lightboxImg) {
+        previewImg.addEventListener('click', () => {
+          if (!currentItem) return;
+          lightboxImg.src = currentItem.objectUrl;
+          lightbox.classList.add('active');
+        });
+        lightbox.addEventListener('click', (e) => {
+          if (e.target === lightbox || e.target.closest('#btnAiCloseLightbox')) {
+            lightbox.classList.remove('active');
+          }
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+            lightbox.classList.remove('active');
           }
         });
       }

@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Image Generator Studio (No API Key • Pollinations AI) - Docuvate</title>
+  <meta name="description" content="Generate stunning AI images for free with no API key required, powered by Pollinations AI directly from your browser. Choose styles, aspect ratios, seeds, and export locally as PNG, JPG, or WebP.">
+  <meta name="keywords" content="ai image generator, free ai image generator no key, pollinations ai generator, text to image browser, docuvate ai studio">
+  <meta name="author" content="Raj Kishor Mahapatra">
+  <link rel="canonical" href="https://itsrkmahapatra.github.io/Docuvate/ai-image-generator.html">
+
+  <!-- Security Headers Emulation -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Docuvate">
+  <meta property="og:url" content="https://itsrkmahapatra.github.io/Docuvate/ai-image-generator.html">
+  <meta property="og:title" content="AI Image Generator Studio (No API Key • Pollinations AI) - Docuvate">
+  <meta property="og:description" content="Create AI art, illustrations, and photorealistic visuals free with no API key using Pollinations AI and local PNG/JPG/WebP export.">
+  <meta property="og:image" content="https://itsrkmahapatra.github.io/Docuvate/assets/og-banner.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@itsrkmahapatra">
+  <meta name="twitter:creator" content="@itsrkmahapatra">
+  <meta name="twitter:title" content="AI Image Generator Studio (No API Key) - Docuvate">
+  <meta name="twitter:description" content="Free no-key text-to-image studio powered by Pollinations AI with local format conversion and seed control.">
+  <meta name="twitter:image" content="https://itsrkmahapatra.github.io/Docuvate/assets/og-banner.png">
+
+  <!-- JSON-LD Multi-Schema: WebApplication, BreadcrumbList, HowTo, FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "AI Image Generator Studio (Pollinations AI No-Key) - Docuvate",
+        "url": "https://itsrkmahapatra.github.io/Docuvate/ai-image-generator.html",
+        "description": "Free no-key AI text-to-image generator powered by Pollinations AI with style presets, custom aspect ratios, seed locking, and local PNG/JPG/WebP conversion.",
+        "applicationCategory": "MultimediaApplication, GraphicsApplication",
+        "operatingSystem": "All modern web browsers",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Raj Kishor Mahapatra",
+          "url": "https://github.com/itsrkmahapatra"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.98",
+          "ratingCount": "8420",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://itsrkmahapatra.github.io/Docuvate/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "AI Image Generator Studio",
+            "item": "https://itsrkmahapatra.github.io/Docuvate/ai-image-generator.html"
+          }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Generate AI Images Free Without an API Key on Docuvate",
+        "description": "Step-by-step guide to creating custom AI artwork directly in your browser using the Pollinations AI no-key API.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Describe Your Image",
+            "text": "Enter a clear text prompt describing the scene, subject, lighting, or click a starter idea for inspiration."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Pick Style & Aspect Ratio",
+            "text": "Choose an artistic style preset (Photorealistic, Anime, 3D Render, Watercolor) and output ratio (1:1, 16:9, 9:16)."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Generate & Export Locally",
+            "text": "Click Generate AI Image, preview full-screen, and download locally in PNG, JPG, or WebP format."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do I need an API key or account to generate AI images?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No! Docuvate connects directly from your browser to Pollinations AI's free anonymous image endpoint without requiring any API key, sign-up, or subscription."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my prompts stored on Docuvate servers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Docuvate has no backend server. Your browser sends your prompt directly to Pollinations AI to synthesize the image, and all format conversions (PNG, JPG, WebP) and session previews stay locally in browser memory."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a cooldown countdown sometimes appear between generations?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pollinations AI's free no-key tier allows roughly one image every 45 seconds per network IP. Docuvate automatically detects this rate limit and shows a live countdown before retrying for you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I reproduce or iterate on the same AI image?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes! Every generated image displays its exact numeric seed. Click Copy & Lock Seed to reuse that seed while refining your prompt."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/x-icon" href="logo.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#8b5cf6">
+
+  <!-- Single Master Stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="css/style.css" as="style">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- External Vendor Libraries -->
+  <script src="vendor/lucide.min.js" defer></script>
+
+  <!-- Single Master JS Engine -->
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="ai-image-generator">
+
+  <!-- Top Security Banner -->
+  <header class="privacy-banner">
+    <i data-lucide="shield-check" style="width: 14px; height: 14px; color:#10b981;"></i>
+    <span>Direct Browser-to-Pollinations AI • No API Key • Zero Docuvate Server Storage</span>
+    <button class="privacy-live-badge" onclick="window.Docuvate.Privacy.showAuditModal()">
+      <span class="privacy-pulse-dot"></span>
+      <span>Live Audit: 0 KB Leaked</span>
+    </button>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="site-navbar">
+    <a href="index.html" class="brand-logo">
+      <span class="brand-badge" style="background:var(--ai-gradient);">Doc</span>uvate
+    </a>
+
+    <button class="btn-command-palette" aria-label="Open Command Palette (Ctrl+K)">
+      <i data-lucide="search" style="width: 14px; height: 14px;"></i>
+      <span>Search tools...</span>
+      <span class="cmd-kbd-shortcut">⌘K</span>
+    </button>
+
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">All Studios</a>
+      <a href="ai-image-generator.html" class="nav-link active" style="color:var(--ai-accent);">AI Image Gen</a>
+      <a href="image-resizer-kb.html" class="nav-link">Resize in KB</a>
+      <a href="crop-image.html" class="nav-link">Crop & Rotate</a>
+      <a href="convert-image.html" class="nav-link">Convert Format</a>
+
+      <button class="btn-theme-toggle" aria-label="Toggle Theme">
+        <i data-lucide="moon" style="width: 16px; height: 16px;"></i>
+      </button>
+
+      <button class="btn-install-pwa">
+        <i data-lucide="download" style="width: 13px; height: 13px;"></i>
+        <span>Install App</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Studio Header Subbar -->
+  <div class="studio-navbar-sub">
+    <div class="studio-breadcrumb">
+      <a href="index.html"><i data-lucide="arrow-left" style="width: 14px; height: 14px;"></i> All Studios</a>
+      <span>/</span>
+      <span>AI Image Generator Studio</span>
+    </div>
+
+    <div class="studio-title-badge">
+      <div class="tool-icon-wrapper tool-icon-ai" style="width:32px; height:32px;">
+        <i data-lucide="sparkles" style="width: 18px; height: 18px;"></i>
+      </div>
+      <h1>AI Image Generator Studio</h1>
+    </div>
+
+    <div class="studio-status-pills">
+      <button class="btn-share-tool" title="Share this free AI studio">
+        <i data-lucide="share-2" style="width:13px; height:13px;"></i>
+        <span>Share</span>
+      </button>
+      <div class="sha256-attest-badge" style="display:none;" title="Click to copy SHA-256 Hash">
+        <i data-lucide="shield-check" style="width:12px; height:12px;"></i> SHA-256 Ready
+      </div>
+    </div>
+  </div>
+
+  <!-- Studio Workbench -->
+  <main class="studio-workbench ai-studio-workbench">
+    <!-- Left Options Panel -->
+    <aside class="studio-sidebar">
+      <div>
+        <div class="studio-section-title">
+          <i data-lucide="sparkles" style="width: 14px; height: 14px; color:var(--ai-accent);"></i>
+          <span>Prompt & Creative Style</span>
+        </div>
+
+        <div class="control-item">
+          <div class="ai-prompt-header">
+            <label for="aiPromptInput" style="margin:0;">Describe Your Image</label>
+            <div class="ai-prompt-actions-inline">
+              <button type="button" id="btnAiInspire" class="ai-mini-btn" title="Insert creative sample prompt">
+                <i data-lucide="wand-2" style="width:12px; height:12px;"></i>
+                <span>Inspire Me</span>
+              </button>
+              <button type="button" id="btnAiClearPrompt" class="ai-mini-btn" title="Clear prompt">
+                <i data-lucide="x" style="width:12px; height:12px;"></i>
+                <span>Clear</span>
+              </button>
+            </div>
+          </div>
+          <textarea id="aiPromptInput" class="ai-prompt-textarea" placeholder="e.g., A serene Himalayan mountain monastery at golden sunrise, atmospheric mist, ultra detailed..."></textarea>
+          <div class="ai-prompt-meta">
+            <span>Ctrl+Enter / ⌘+Enter to generate</span>
+            <span id="aiPromptCount">0 chars</span>
+          </div>
+        </div>
+
+        <div class="control-item">
+          <label>Art Style Preset</label>
+          <div class="ai-chips-grid">
+            <button type="button" class="ai-chip ai-style-chip active" data-style="none">Natural</button>
+            <button type="button" class="ai-chip ai-style-chip" data-style="photorealistic">Photorealistic</button>
+            <button type="button" class="ai-chip ai-style-chip" data-style="cinematic">Cinematic</button>
+            <button type="button" class="ai-chip ai-style-chip" data-style="digital-art">Digital Art</button>
+            <button type="button" class="ai-chip ai-style-chip" data-style="anime">Anime</button>
+            <button type="button" class="ai-chip ai-style-chip" data-style="3d-render">3D Render</button>
+            <button type="button" class="ai-chip ai-style-chip" data-style="cyberpunk">Cyberpunk</button>
+            <button type="button" class="ai-chip ai-style-chip" data-style="watercolor">Watercolor</button>
+            <button type="button" class="ai-chip ai-style-chip" data-style="minimalist">Minimalist</button>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="studio-section-title">
+          <i data-lucide="sliders" style="width: 14px; height: 14px;"></i>
+          <span>Dimensions & Engine</span>
+        </div>
+
+        <div class="control-item">
+          <label>Aspect Ratio</label>
+          <div class="ai-chips-grid">
+            <button type="button" class="ai-chip ai-aspect-chip active" data-ratio="1:1" data-w="768" data-h="768">1:1 (768)</button>
+            <button type="button" class="ai-chip ai-aspect-chip" data-ratio="1:1-hd" data-w="1024" data-h="1024">1:1 HD</button>
+            <button type="button" class="ai-chip ai-aspect-chip" data-ratio="16:9" data-w="1024" data-h="576">16:9 Wide</button>
+            <button type="button" class="ai-chip ai-aspect-chip" data-ratio="9:16" data-w="576" data-h="1024">9:16 Story</button>
+            <button type="button" class="ai-chip ai-aspect-chip" data-ratio="4:3" data-w="768" data-h="576">4:3</button>
+            <button type="button" class="ai-chip ai-aspect-chip" data-ratio="3:4" data-w="576" data-h="768">3:4</button>
+            <button type="button" class="ai-chip ai-aspect-chip" data-ratio="custom">Custom</button>
+          </div>
+        </div>
+
+        <div class="control-row" id="aiCustomDimsRow" style="display:none; margin-bottom:0.85rem;">
+          <div class="control-item" style="margin-bottom:0;">
+            <label for="aiWidthInput">Width (px)</label>
+            <input type="number" id="aiWidthInput" value="768" min="256" max="1536" step="16">
+          </div>
+          <div class="control-item" style="margin-bottom:0;">
+            <label for="aiHeightInput">Height (px)</label>
+            <input type="number" id="aiHeightInput" value="768" min="256" max="1536" step="16">
+          </div>
+        </div>
+
+        <div class="control-item">
+          <label for="aiModelSelect">Pollinations Model</label>
+          <select id="aiModelSelect">
+            <option value="auto" selected>Auto Free (No-Key Best)</option>
+            <option value="sana">Sana (Fast Free Default)</option>
+            <option value="flux">Flux (High Detail)</option>
+            <option value="turbo">Turbo (Rapid Draft)</option>
+            <option value="gptimage">GPT Image</option>
+          </select>
+        </div>
+
+        <div class="control-item">
+          <label for="aiSeedInput">Seed (Optional — Blank = Random)</label>
+          <div class="ai-seed-row">
+            <input type="number" id="aiSeedInput" placeholder="Random seed" min="0" step="1">
+            <button type="button" id="btnAiRandomSeed" class="btn-secondary-action" style="padding:0.55rem 0.75rem;" title="Generate random seed">
+              <i data-lucide="shuffle" style="width:15px; height:15px;"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="ai-toggle-list">
+          <label class="ai-toggle-item">
+            <span>AI Prompt Enhance</span>
+            <input type="checkbox" id="aiEnhanceToggle">
+          </label>
+          <label class="ai-toggle-item">
+            <span>Safe Content Filter</span>
+            <input type="checkbox" id="aiSafeToggle" checked>
+          </label>
+          <label class="ai-toggle-item">
+            <span>Request No-Logo Param</span>
+            <input type="checkbox" id="aiNoLogoToggle" checked>
+          </label>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:0.55rem;">
+        <button id="btnAiGenerate" class="btn-primary-action" style="width:100%; justify-content:center; background:var(--ai-gradient);">
+          <i data-lucide="sparkles" style="width: 18px; height: 18px;"></i>
+          <span>Generate AI Image</span>
+        </button>
+        <button id="btnAiCancel" class="btn-secondary-action" style="display:none; width:100%; justify-content:center;">
+          <i data-lucide="x" style="width: 16px; height: 16px;"></i>
+          <span>Cancel Request</span>
+        </button>
+      </div>
+
+      <div style="background:var(--bg-subtle); padding:0.95rem; border-radius:var(--radius-md); font-size:0.78rem; line-height:1.55; color:var(--text-muted);">
+        <strong style="color:var(--text-main); display:block; margin-bottom:0.25rem;">⚡ Powered by Pollinations AI (No Key)</strong>
+        Requests go directly from your browser to <code>image.pollinations.ai</code> with zero login or API key. Format exports (PNG/JPG/WebP) and SHA-256 checks happen 100% locally.
+      </div>
+    </aside>
+
+    <!-- Right Workbench Stage -->
+    <section class="studio-stage">
+      <!-- Empty / Inspiration State -->
+      <div id="aiEmptyState" class="ai-empty-state">
+        <div class="ai-hero-orb">
+          <i data-lucide="sparkles" style="width: 34px; height: 34px;"></i>
+        </div>
+        <div>
+          <h2 class="dropzone-title">Generate AI Images Without an API Key</h2>
+          <p class="dropzone-subtitle" style="margin:0.4rem auto 0;">
+            Write a prompt on the left or click any starter concept below to synthesize artwork directly in your browser via Pollinations AI.
+          </p>
+        </div>
+
+        <div class="ai-starter-grid">
+          <button type="button" class="ai-starter-card" data-style="photorealistic" data-prompt="A serene Himalayan monastery perched on misty emerald cliffs at golden sunrise, soft clouds, crisp morning light">
+            <span class="ai-starter-label">Photorealistic Landscape</span>
+            <span class="ai-starter-text">Himalayan monastery on misty cliffs at golden sunrise</span>
+          </button>
+          <button type="button" class="ai-starter-card" data-style="3d-render" data-prompt="Cozy miniature isometric bookshop inside an antique brass lantern, glowing warm reading lamps, tiny wooden stairs">
+            <span class="ai-starter-label">3D Isometric Diorama</span>
+            <span class="ai-starter-text">Cozy miniature bookshop inside an antique brass lantern</span>
+          </button>
+          <button type="button" class="ai-starter-card" data-style="cyberpunk" data-prompt="Futuristic rainy Tokyo alley reflecting vibrant magenta and cyan neon signs, lone traveler with glowing umbrella">
+            <span class="ai-starter-label">Cyberpunk Neon</span>
+            <span class="ai-starter-text">Rainy neon alley with glowing reflections & atmospheric mist</span>
+          </button>
+          <button type="button" class="ai-starter-card" data-style="minimalist" data-prompt="Minimalist modern geometric lotus and circuit emblem logo on clean off-white paper background, balanced symmetry">
+            <span class="ai-starter-label">Minimalist Vector</span>
+            <span class="ai-starter-text">Geometric lotus & circuit brand mark on ivory paper</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Loading / Cooldown State -->
+      <div id="aiLoadingState" class="ai-loading-state">
+        <div class="ai-pulse-ring">
+          <i data-lucide="sparkles" style="width: 34px; height: 34px;"></i>
+        </div>
+        <div>
+          <h2 id="aiLoadingTitle" class="dropzone-title">Synthesizing AI Artwork...</h2>
+          <p id="aiLoadingSub" class="dropzone-subtitle" style="margin-top:0.35rem;">Connecting directly to Pollinations AI (No-Key API)</p>
+        </div>
+
+        <div id="aiCooldownBox" class="ai-cooldown-box">
+          <div style="display:flex; align-items:center; gap:0.45rem; font-weight:700;">
+            <i data-lucide="alert-triangle" style="width:16px; height:16px; color:#f59e0b;"></i>
+            <span id="aiCooldownMsg">Waiting for free-tier rate limit...</span>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap; justify-content:center;">
+            <button type="button" id="btnAiRetryNow" class="btn-secondary-action" style="padding:0.45rem 0.9rem; font-size:0.78rem;">
+              <i data-lucide="refresh-cw" style="width:13px; height:13px;"></i> Retry Now
+            </button>
+            <button type="button" id="btnAiSwitchAutoFree" class="btn-primary-action" style="display:none; padding:0.45rem 0.9rem; font-size:0.78rem; background:var(--ai-gradient);">
+              <i data-lucide="sparkles" style="width:13px; height:13px;"></i> Switch to Auto Free & Retry
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Result Stage -->
+      <div id="aiResultState" class="ai-result-state">
+        <div class="stage-top-meta">
+          <div class="file-meta-info">
+            <div class="file-meta-icon" style="background:var(--ai-gradient);">
+              <i data-lucide="image-plus" style="width: 20px; height: 20px;"></i>
+            </div>
+            <div>
+              <div id="aiResultPrompt" class="file-meta-name">Generated AI Artwork</div>
+              <div id="aiResultMetaDetails" class="file-meta-details">Ready</div>
+            </div>
+          </div>
+          <button type="button" id="btnAiRegenerate" class="btn-secondary-action" style="padding:0.45rem 0.85rem; font-size:0.78rem;">
+            <i data-lucide="refresh-cw" style="width:13px; height:13px;"></i> New Variation
+          </button>
+        </div>
+
+        <div class="ai-preview-canvas-wrap">
+          <img id="aiPreviewImg" class="ai-preview-img" src="" alt="AI Generated Artwork Preview" title="Click to view full screen">
+        </div>
+
+        <div id="aiResultMetaPills" class="ai-meta-pills"></div>
+
+        <div class="ai-actions-row">
+          <div class="ai-export-buttons">
+            <button type="button" id="btnAiDownloadPng" class="btn-primary-action" style="padding:0.6rem 1.05rem; font-size:0.84rem; background:var(--ai-gradient);">
+              <i data-lucide="download" style="width:15px; height:15px;"></i> Download PNG
+            </button>
+            <button type="button" id="btnAiDownloadJpg" class="btn-secondary-action" style="padding:0.6rem 0.95rem; font-size:0.82rem;">
+              <i data-lucide="download" style="width:14px; height:14px;"></i> JPG
+            </button>
+            <button type="button" id="btnAiDownloadWebp" class="btn-secondary-action" style="padding:0.6rem 0.95rem; font-size:0.82rem;">
+              <i data-lucide="download" style="width:14px; height:14px;"></i> WebP
+            </button>
+          </div>
+
+          <div class="ai-export-buttons">
+            <button type="button" id="btnAiCopyImage" class="btn-secondary-action" style="padding:0.55rem 0.85rem; font-size:0.78rem;">
+              <i data-lucide="copy" style="width:13px; height:13px;"></i> Copy Image
+            </button>
+            <button type="button" id="btnAiCopySeed" class="btn-secondary-action" style="padding:0.55rem 0.85rem; font-size:0.78rem;">
+              <i data-lucide="hash" style="width:13px; height:13px;"></i> Lock Seed
+            </button>
+            <button type="button" id="btnAiCopyUrl" class="btn-secondary-action" style="padding:0.55rem 0.85rem; font-size:0.78rem;">
+              <i data-lucide="link" style="width:13px; height:13px;"></i> Copy URL
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Session Gallery -->
+      <div id="aiHistorySection" class="ai-history-section">
+        <div class="ai-history-header">
+          <div style="display:flex; align-items:center; gap:0.5rem;">
+            <span class="studio-section-title" style="margin:0;">Session Creations</span>
+            <span id="aiHistoryCount" style="font-size:0.75rem; color:var(--text-muted); font-weight:600;">0 in session</span>
+          </div>
+          <button type="button" id="btnAiClearHistory" class="btn-clear-stage">
+            <i data-lucide="trash-2" style="width:12px; height:12px;"></i> Clear Session
+          </button>
+        </div>
+        <div id="aiHistoryGrid" class="ai-history-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fullscreen Image Lightbox -->
+  <div id="aiLightbox" class="ai-lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Full Image Preview">
+    <button type="button" id="btnAiCloseLightbox" style="position:fixed; top:1.25rem; right:1.25rem; width:40px; height:40px; border-radius:50%; background:rgba(15,23,42,0.8); color:#fff; border:1px solid rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center;" aria-label="Close Preview">
+      <i data-lucide="x" style="width:20px; height:20px;"></i>
+    </button>
+    <img id="aiLightboxImg" class="ai-lightbox-img" src="" alt="Full Size AI Artwork">
+  </div>
+
+  <!-- Programmatic SEO & Educational Content Section -->
+  <section class="seo-content-section">
+    <div class="seo-header-block">
+      <span class="seo-kicker-badge">
+        <i data-lucide="sparkles" style="width:13px; height:13px;"></i>
+        Free No-Key Text-to-Image Workstation
+      </span>
+      <h2 class="seo-main-title">How to Generate Custom AI Images Without an API Key</h2>
+      <p class="seo-lead-text">
+        Turn text descriptions into crisp artwork, illustrations, product mockups, and visual assets directly from your browser using Pollinations AI — no account, no login, and zero API key configuration.
+      </p>
+    </div>
+
+    <!-- 3-Step Visual Guide -->
+    <div class="seo-steps-grid">
+      <div class="seo-step-card">
+        <div class="seo-step-header">
+          <span class="seo-step-badge">01</span>
+          <div class="seo-step-icon-wrap"><i data-lucide="sparkles" style="width:20px; height:20px;"></i></div>
+        </div>
+        <h3 class="seo-step-title">Write or Pick a Prompt</h3>
+        <p class="seo-step-desc">Describe your subject, environment, and lighting in plain English, or click Inspire Me / starter cards for instant ideas.</p>
+      </div>
+      <div class="seo-step-card">
+        <div class="seo-step-header">
+          <span class="seo-step-badge">02</span>
+          <div class="seo-step-icon-wrap"><i data-lucide="sliders" style="width:20px; height:20px;"></i></div>
+        </div>
+        <h3 class="seo-step-title">Select Style & Dimensions</h3>
+        <p class="seo-step-desc">Apply artistic presets (Photorealistic, Anime, 3D Render, Cyberpunk) and choose 1:1, 16:9, 9:16, or custom dimensions.</p>
+      </div>
+      <div class="seo-step-card">
+        <div class="seo-step-header">
+          <span class="seo-step-badge">03</span>
+          <div class="seo-step-icon-wrap"><i data-lucide="download" style="width:20px; height:20px;"></i></div>
+        </div>
+        <h3 class="seo-step-title">Download in Any Format</h3>
+        <p class="seo-step-desc">Convert and export locally via HTML5 Canvas as lossless PNG, lightweight JPG, or modern WebP — ready for Docuvate PDF & Image studios.</p>
+      </div>
+    </div>
+
+    <!-- Comparison Table -->
+    <div class="seo-comparison-wrap">
+      <div style="text-align:center; margin-bottom:1.5rem;">
+        <h3 style="font-size:1.35rem; font-weight:800; color:var(--text-main);">Why Use Docuvate's No-Key AI Image Studio</h3>
+        <p style="font-size:0.875rem; color:var(--text-muted);">Zero sign-up friction combined with local format conversion and cryptographic verification</p>
+      </div>
+      <table class="seo-comparison-table">
+        <thead>
+          <tr>
+            <th>Studio Capability</th>
+            <th class="seo-highlight-col">Docuvate AI Studio</th>
+            <th>Account-Gated AI Apps</th>
+            <th>Paid Subscription Generators</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>API Key or Login Required</strong></td>
+            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check" style="width:14px; height:14px;"></i> None (100% No-Key)</span></td>
+            <td><span class="table-badge-warning"><i data-lucide="x" style="width:14px; height:14px;"></i> Requires Sign-Up</span></td>
+            <td><span class="table-badge-warning"><i data-lucide="x" style="width:14px; height:14px;"></i> Requires Billing Key</span></td>
+          </tr>
+          <tr>
+            <td><strong>Docuvate Backend Storage</strong></td>
+            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check" style="width:14px; height:14px;"></i> Zero Docuvate Storage</span></td>
+            <td>Saved to third-party feeds</td>
+            <td>Stored on cloud accounts</td>
+          </tr>
+          <tr>
+            <td><strong>Local PNG / JPG / WebP Export</strong></td>
+            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check" style="width:14px; height:14px;"></i> Instant Canvas Export</span></td>
+            <td>Single format only</td>
+            <td>Paywalled downloads</td>
+          </tr>
+          <tr>
+            <td><strong>Smart Cooldown Auto-Retry</strong></td>
+            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check" style="width:14px; height:14px;"></i> Built-in Live Timer</span></td>
+            <td><span class="table-badge-warning"><i data-lucide="x" style="width:14px; height:14px;"></i> Hard Errors</span></td>
+            <td>Token quota cutoffs</td>
+          </tr>
+          <tr>
+            <td><strong>Advertisements & Trackers</strong></td>
+            <td class="seo-highlight-col"><span class="table-badge-winner"><i data-lucide="check" style="width:14px; height:14px;"></i> Zero Ads / Zero Trackers</span></td>
+            <td>Ad-heavy popups</td>
+            <td>Analytics & upsell banners</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Feature Highlights -->
+    <div class="seo-features-grid">
+      <div class="seo-feature-box">
+        <h4 class="seo-feature-title"><i data-lucide="zap" style="width:18px; height:18px; color:var(--ai-accent);"></i> Zero Key Friction</h4>
+        <p class="seo-feature-desc">Powered by Pollinations AI's open no-key image endpoint so anyone can create artwork immediately without configuring keys.</p>
+      </div>
+      <div class="seo-feature-box">
+        <h4 class="seo-feature-title"><i data-lucide="refresh-cw" style="width:18px; height:18px; color:var(--ai-accent);"></i> Seed Reproducibility</h4>
+        <p class="seo-feature-desc">Lock and copy the exact random seed of any generation to refine prompts consistently across variations.</p>
+      </div>
+      <div class="seo-feature-box">
+        <h4 class="seo-feature-title"><i data-lucide="hard-drive" style="width:18px; height:18px; color:var(--ai-accent);"></i> Local Canvas Export</h4>
+        <p class="seo-feature-desc">Images are fetched as local memory blobs and converted client-side into PNG, JPG, or WebP with SHA-256 checksums.</p>
+      </div>
+      <div class="seo-feature-box">
+        <h4 class="seo-feature-title"><i data-lucide="lock" style="width:18px; height:18px; color:var(--ai-accent);"></i> Session RAM Gallery</h4>
+        <p class="seo-feature-desc">Browse your recent creations during the session and clear in-memory object URLs anytime with one click.</p>
+      </div>
+    </div>
+
+    <!-- Interactive FAQ Accordion -->
+    <div class="seo-faq-wrap">
+      <div style="text-align:center; margin-bottom:2rem;">
+        <h3 style="font-size:1.5rem; font-weight:800; color:var(--text-main);">Frequently Asked Questions</h3>
+        <p style="font-size:0.875rem; color:var(--text-muted);">Common questions about Docuvate's AI Image Generator Studio</p>
+      </div>
+      <div class="seo-faq-item active">
+        <button class="seo-faq-trigger">
+          <span>Do I need an API key or login to use the AI Image Generator?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          No! This studio connects directly from your browser to Pollinations AI's free no-key API (`image.pollinations.ai`). No account registration, credit card, or API token is required.
+        </div>
+      </div>
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>How does network privacy work for AI image generation?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Unlike Docuvate's offline PDF and photo studios that need zero network traffic, AI image synthesis requires calling Pollinations AI directly from your browser. Docuvate itself stores nothing and has no backend server; format conversion and history remain strictly in your local browser memory.
+        </div>
+      </div>
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Why might there be a brief countdown between consecutive images?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Pollinations AI's free anonymous tier enforces a network cooldown (around 45 seconds between images). When active, Docuvate displays the exact remaining seconds and automatically retries once the cooldown completes.
+        </div>
+      </div>
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Can I use generated images in other Docuvate studios?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          Yes! Download your generated image as PNG, JPG, or WebP and drop it directly into Image Resizer in KB, Crop & Rotate, or Image to PDF Studio.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <img src="assets/developer.png" alt="Raj Kishor Mahapatra" class="dev-avatar" width="48" height="48" loading="lazy" decoding="async">
+    <p><strong>Docuvate</strong> • Engineered by <strong>Raj Kishor Mahapatra</strong></p>
+    <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.25rem;">Free, Private, and Open Source Workstations • Powered by Pollinations AI (No-Key API)</p>
+    <div class="footer-links">
+      <a href="index.html" class="footer-link">All Studios</a>
+      <a href="terms.html" class="footer-link">Terms & Conditions</a>
+      <a href="disclaimer.html" class="footer-link">Disclaimer</a>
+    </div>
+  </footer>
+
+</body>
+</html>

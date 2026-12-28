@@ -6,7 +6,7 @@
  * ============================================================================
  */
 
-const CACHE_NAME = 'docuvate-v3.5.0-enterprise';
+const CACHE_NAME = 'docuvate-v3.6.0-enterprise';
 
 const STATIC_ASSETS = [
   './',
@@ -25,6 +25,7 @@ const STATIC_ASSETS = [
   './crop-image.html',
   './passport-photo.html',
   './convert-image.html',
+  './ai-image-generator.html',
   './inkscribe.html',
   './certificate-downloader.html',
   './certificate-disclaimer.html',
@@ -94,6 +95,7 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
+  if (req.url.includes('pollinations.ai')) return;
 
   event.respondWith(
     caches.match(req).then((cachedResponse) => {

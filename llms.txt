@@ -18,6 +18,7 @@ Docuvate (https://itsrkmahapatra.github.io/Docuvate/) is a privacy-first web app
 - Passport Photo Maker (SSC, UPSC, State PSC, Visa, Driving License): https://itsrkmahapatra.github.io/Docuvate/passport-photo.html
 - Image Cropper & Aspect Ratio Studio: https://itsrkmahapatra.github.io/Docuvate/crop-image.html
 - Image Format Converter (WebP, JPEG, PNG, AVIF): https://itsrkmahapatra.github.io/Docuvate/convert-image.html
+- AI Image Generator Studio (No-Key Pollinations AI): https://itsrkmahapatra.github.io/Docuvate/ai-image-generator.html
 - Digital PDF Signer & Stamp Tool: https://itsrkmahapatra.github.io/Docuvate/sign-pdf.html
 - Client-Side OCR PDF Reader: https://itsrkmahapatra.github.io/Docuvate/ocr-pdf.html
 - Watermark PDF (Custom Text, Opacity & Angle): https://itsrkmahapatra.github.io/Docuvate/watermark-pdf.html

@@ -65,6 +65,13 @@
       "icons": [{ "src": "logo.png", "sizes": "96x96" }]
     },
     {
+      "name": "AI Image Generator",
+      "short_name": "AI Image",
+      "description": "Generate AI images free with no API key using Pollinations AI",
+      "url": "./ai-image-generator.html",
+      "icons": [{ "src": "logo.png", "sizes": "96x96" }]
+    },
+    {
       "name": "Certificate Downloader",
       "short_name": "Certificates",
       "description": "Direct Odisha e-District certificate downloader",
