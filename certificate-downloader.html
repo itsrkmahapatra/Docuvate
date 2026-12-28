@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+
   <title>Odisha e-District Certificate Downloader - Docuvate</title>
-  <meta name="description" content="Independent 1-click gateway to download issued Odisha e-District certificates (Caste, Residence, Income, Legal Heir) with your 8-character token using public routing. 100% client-side privacy.">
-  <meta name="keywords" content="odisha edistrict certificate download, edistrict odisha token download, caste certificate download odisha, income certificate odisha, residence certificate odisha, docuvate">
+  <meta name="description"
+    content="Independent 1-click gateway to download issued Odisha e-District certificates (Caste, Residence, Income, Legal Heir) with your 8-character token using public routing. 100% client-side privacy.">
+  <meta name="keywords"
+    content="odisha edistrict certificate download, edistrict odisha token download, caste certificate download odisha, income certificate odisha, residence certificate odisha, docuvate">
   <meta name="author" content="Raj Kishor Mahapatra">
 
   <link rel="canonical" href="https://itsrkmahapatra.github.io/Docuvate/certificate-downloader.html">
@@ -16,7 +19,8 @@
   <meta property="og:site_name" content="Docuvate">
   <meta property="og:url" content="https://itsrkmahapatra.github.io/Docuvate/certificate-downloader.html">
   <meta property="og:title" content="Odisha e-District Certificate Downloader - Docuvate">
-  <meta property="og:description" content="Independent client-side utility to download issued Odisha e-District certificates with your 8-character token.">
+  <meta property="og:description"
+    content="Independent client-side utility to download issued Odisha e-District certificates with your 8-character token.">
   <meta property="og:image" content="https://itsrkmahapatra.github.io/Docuvate/assets/og-banner.png">
 
   <!-- Twitter Card -->
@@ -24,7 +28,8 @@
   <meta name="twitter:site" content="@itsrkmahapatra">
   <meta name="twitter:creator" content="@itsrkmahapatra">
   <meta name="twitter:title" content="Odisha e-District Certificate Downloader - Docuvate">
-  <meta name="twitter:description" content="Direct client-side gateway for official certificate PDF retrieval using application tokens.">
+  <meta name="twitter:description"
+    content="Direct client-side gateway for official certificate PDF retrieval using application tokens.">
   <meta name="twitter:image" content="https://itsrkmahapatra.github.io/Docuvate/assets/og-banner.png">
 
   <!-- JSON-LD Structured Data Schema -->
@@ -78,24 +83,15 @@
   <!-- Lucide Icons -->
   <script src="vendor/lucide.min.js"></script>
 </head>
+
 <body>
 
   <!-- Maintenance & New Tools Coming Soon Notice -->
   <div class="maintenance-notice-banner" role="status" aria-live="polite">
     <i data-lucide="sparkles" style="width: 14px; height: 14px; flex-shrink: 0;"></i>
-    <span><strong>Pardon the dust!</strong> We&#39;re currently performing scheduled maintenance to improve your experience &mdash; exciting new tools are coming soon. Thank you for your patience and support!</span>
+    <span><strong>Pardon the dust!</strong> We&#39;re currently performing scheduled maintenance to improve your
+      experience &mdash; exciting new tools are coming soon. Thank you for your patience and support!</span>
   </div>
-
-
-  <!-- Top Security Banner -->
-  <header class="privacy-banner" style="background:#ecfdf5; color:#065f46; border-bottom:1px solid #a7f3d0;">
-    <i data-lucide="shield-check" style="width: 14px; height: 14px;"></i>
-    <span>100% Client-Side Sandboxed Processing • Direct Public Gateway</span>
-    <button class="privacy-live-badge" onclick="window.DocuvatePrivacy.showAuditModal()" title="View Sandbox Security Audit">
-      <span class="privacy-pulse-dot"></span>
-      <span>Live Audit: 0 KB Leaked</span>
-    </button>
-  </header>
 
   <!-- Navigation Bar -->
   <nav class="site-navbar">
@@ -112,7 +108,8 @@
 
     <!-- Breadcrumb / Back Link -->
     <div style="margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: space-between;">
-      <a href="index.html" style="font-size: 0.875rem; font-weight: 700; color: #64748b; display: inline-flex; align-items: center; gap: 0.35rem; transition: color 0.15s;">
+      <a href="index.html"
+        style="font-size: 0.875rem; font-weight: 700; color: #64748b; display: inline-flex; align-items: center; gap: 0.35rem; transition: color 0.15s;">
         <i data-lucide="arrow-left" style="width: 16px; height: 16px;"></i> Back to Docuvate Home
       </a>
       <button class="btn-share-tool" title="Share this utility">
@@ -127,9 +124,9 @@
       <div class="cert-card-header">
         <svg class="cert-header-pattern" fill="none" viewBox="0 0 100 100" preserveAspectRatio="none">
           <pattern id="certGrid" width="10" height="10" patternUnits="userSpaceOnUse">
-            <path d="M 10 0 L 0 0 0 10" fill="none" stroke="white" stroke-width="0.5"/>
+            <path d="M 10 0 L 0 0 0 10" fill="none" stroke="white" stroke-width="0.5" />
           </pattern>
-          <rect width="100" height="100" fill="url(#certGrid)"/>
+          <rect width="100" height="100" fill="url(#certGrid)" />
         </svg>
 
         <div class="cert-icon-wrapper">
@@ -141,15 +138,20 @@
 
       <!-- Card Body -->
       <div class="cert-card-body">
-        
+
         <!-- Form Section -->
         <div id="certFormSection" style="width: 100%; transition: opacity 0.3s ease;">
-          
+
           <!-- Disclaimer & Fair Use Notice -->
-          <div style="background: #fffbeb; border: 1px solid #fef3c7; border-left: 4px solid #f59e0b; border-radius: var(--radius-sm); padding: 0.875rem 1rem; margin-bottom: 1.5rem; display: flex; gap: 0.75rem; align-items: flex-start; text-align: left;">
-            <i data-lucide="alert-triangle" style="width: 18px; height: 18px; color: #d97706; flex-shrink: 0; margin-top: 2px;"></i>
+          <div
+            style="background: #fffbeb; border: 1px solid #fef3c7; border-left: 4px solid #f59e0b; border-radius: var(--radius-sm); padding: 0.875rem 1rem; margin-bottom: 1.5rem; display: flex; gap: 0.75rem; align-items: flex-start; text-align: left;">
+            <i data-lucide="alert-triangle"
+              style="width: 18px; height: 18px; color: #d97706; flex-shrink: 0; margin-top: 2px;"></i>
             <div style="font-size: 0.8125rem; color: #92400e; line-height: 1.5;">
-              <strong>Important Notice:</strong> This is an independent utility referencing publicly accessible endpoints. It is <strong>NOT</strong> an authorized government service. <strong>Do not spam or automate requests; use strictly when required.</strong> <a href="disclaimer.html#certificate" style="color: #b45309; font-weight: 700; text-decoration: underline;">Read Full Disclaimer & Policy</a>
+              <strong>Important Notice:</strong> This is an independent utility referencing publicly accessible
+              endpoints. It is <strong>NOT</strong> an authorized government service. <strong>Do not spam or automate
+                requests; use strictly when required.</strong> <a href="disclaimer.html#certificate"
+                style="color: #b45309; font-weight: 700; text-decoration: underline;">Read Full Disclaimer & Policy</a>
             </div>
           </div>
 
@@ -162,17 +164,8 @@
             </div>
 
             <div class="token-input-wrapper">
-              <input 
-                type="text" 
-                id="tokenInput" 
-                name="tokenInput" 
-                class="token-input" 
-                placeholder="e.g. AB12CD34" 
-                maxlength="8" 
-                autocomplete="off" 
-                spellcheck="false"
-                autofocus
-              />
+              <input type="text" id="tokenInput" name="tokenInput" class="token-input" placeholder="e.g. AB12CD34"
+                maxlength="8" autocomplete="off" spellcheck="false" autofocus />
               <div class="token-input-icon">
                 <i data-lucide="key" style="width: 20px; height: 20px;"></i>
               </div>
@@ -248,7 +241,8 @@
           Where is my Token ID?
         </h3>
         <p class="cert-info-desc">
-          Your 8-character alphanumeric token (e.g. <code>AB12CD34</code>) is printed on your official Odisha e-District acknowledgement receipt or sent via SMS upon application approval.
+          Your 8-character alphanumeric token (e.g. <code>AB12CD34</code>) is printed on your official Odisha e-District
+          acknowledgement receipt or sent via SMS upon application approval.
         </p>
       </div>
 
@@ -258,7 +252,8 @@
           Supported Certificates
         </h3>
         <p class="cert-info-desc">
-          Resident / Domicile Certificate, Caste Certificate (SC/ST/OBC/SEBC), Income Certificate, Legal Heir Certificate, and Guardianship Certificates.
+          Resident / Domicile Certificate, Caste Certificate (SC/ST/OBC/SEBC), Income Certificate, Legal Heir
+          Certificate, and Guardianship Certificates.
         </p>
       </div>
 
@@ -268,7 +263,8 @@
           Privacy Guarantee
         </h3>
         <p class="cert-info-desc">
-          This client-side utility queries the official Odisha e-District endpoint directly. No personal data, tokens, or documents are ever logged or uploaded to external servers.
+          This client-side utility queries the official Odisha e-District endpoint directly. No personal data, tokens,
+          or documents are ever logged or uploaded to external servers.
         </p>
       </div>
     </div>
@@ -282,10 +278,12 @@
   <footer class="site-footer">
     <img src="assets/developer.png" alt="Raj Kishor Mahapatra" class="dev-avatar" />
     <p><strong>Docuvate</strong> • Engineered by <strong>Raj Kishor Mahapatra</strong></p>
-    <p style="font-size: 0.75rem; color: #94a3b8; margin-top: 0.25rem;">Free, Private, and Open Source Client-Side Workstations</p>
+    <p style="font-size: 0.75rem; color: #94a3b8; margin-top: 0.25rem;">Free, Private, and Open Source Client-Side
+      Workstations</p>
     <div class="footer-links">
       <a href="index.html" class="footer-link">Home</a>
-      <a href="disclaimer.html#certificate" class="footer-link" style="color: #d97706; font-weight: 700;">Disclaimers</a>
+      <a href="disclaimer.html#certificate" class="footer-link"
+        style="color: #d97706; font-weight: 700;">Disclaimers</a>
       <a href="terms.html" class="footer-link">Terms & Conditions</a>
       <a href="disclaimer.html" class="footer-link">General Disclaimer</a>
     </div>
@@ -325,7 +323,7 @@
       }
 
       // Format input dynamically: uppercase and alphanumeric only
-      tokenInput.addEventListener('input', function() {
+      tokenInput.addEventListener('input', function () {
         this.value = this.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
         charCount.textContent = `${this.value.length}/8`;
         if (this.value.length === 8) {
@@ -340,7 +338,7 @@
         }
       });
 
-      tokenInput.addEventListener('keypress', function(e) {
+      tokenInput.addEventListener('keypress', function (e) {
         if (e.key === 'Enter') {
           verifyBtn.click();
         }
@@ -458,4 +456,5 @@
   <!-- Support Widget -->
   <script src="js/upi-widget.js" defer></script>
 </body>
+
 </html>
