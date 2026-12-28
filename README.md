@@ -4,7 +4,7 @@
 > *Local Browser File Processing • Bulk Queue & ZIP Downloads • No-Key AI via Pollinations AI • Offline-Ready PWA*
 
 [![Live Production](https://img.shields.io/badge/Production-Live%20on%20GitHub%20Pages-brightgreen.svg?style=flat-square)](https://itsrkmahapatra.github.io/Docuvate/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+[![License: Proprietary](https://img.shields.io/badge/License-Proprietary%20%2F%20End--User%20Only-red.svg?style=flat-square)](LICENSE)
 [![Tools](https://img.shields.io/badge/Studios-58%20Dedicated%20Tools-blue.svg?style=flat-square)](https://itsrkmahapatra.github.io/Docuvate/)
 [![PWA Ready](https://img.shields.io/badge/PWA-Core%20Tools%20Offline%20Ready-emerald.svg?style=flat-square)](https://itsrkmahapatra.github.io/Docuvate/)
 [![Built By](https://img.shields.io/badge/Author-Raj%20Kishor%20Mahapatra-purple.svg?style=flat-square)](https://itsrkmahapatra.qzz.io/)
@@ -13,7 +13,7 @@
 
 ## 🌟 What is Docuvate?
 
-**Docuvate** is a free, open-source, privacy-first web suite offering **58 dedicated PDF, Image, AI, and Utility studios** (61 pages including homepage, [Terms](terms.html), and [Disclaimer](disclaimer.html)).
+**Docuvate** is a free-to-use, privacy-first web suite offering **58 dedicated PDF, Image, AI, and Utility studios** (61 pages including homepage, [Terms](terms.html), and [Disclaimer](disclaimer.html)), published strictly for end-user use through the official live website.
 
 Unlike cloud document sites that upload your sensitive files to remote servers, **Docuvate processes core PDF, image, OCR, QR, and barcode tasks locally inside your browser's memory** using locally bundled engines (`pdf-lib`, `pdf.js`, `tesseract.js`, `heic2any`, `jszip`, `mammoth`, `html2canvas`, `jspdf`, `qrcode`, `lucide`) — with **no Docuvate backend, no accounts, no ads, and no paywalls**.
 
@@ -105,29 +105,12 @@ graph TD
 
 ---
 
-## 💻 Local Development
-
-Docuvate is a static site with zero build dependencies. Clone and serve it locally with any static HTTP server:
-
-```bash
-git clone https://github.com/itsrkmahapatra/Docuvate.git
-cd Docuvate
-# Using Python
-python -m http.server 8000
-# Or using Node.js
-npx serve .
-```
-
-Then open `http://localhost:8000` in your browser.
-
----
-
 ## 📚 Project Links
 
-* **Contributing Guide:** [CONTRIBUTING.md](CONTRIBUTING.md)
+* **Feedback & Bug Reports:** [CONTRIBUTING.md](CONTRIBUTING.md)
 * **Code of Conduct:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 * **Security Policy:** [SECURITY.md](SECURITY.md)
-* **License:** [MIT License](LICENSE)
+* **License:** [Proprietary License (End-User Use Only)](LICENSE)
 * **Terms & Conditions:** [terms.html](terms.html)
 * **Disclaimers:** [disclaimer.html](disclaimer.html)
 
@@ -136,4 +119,4 @@ Then open `http://localhost:8000` in your browser.
 ## 👨‍💻 Author
 
 **Docuvate** is designed and maintained by **[Raj Kishor Mahapatra](https://itsrkmahapatra.qzz.io/)**.  
-Licensed under the [MIT License](LICENSE).
+Published for end-user use via the live portal only — no modification, sale, rent, or redistribution permitted. See [LICENSE](LICENSE).
