@@ -22,7 +22,7 @@ Docuvate redefines document manipulation by executing **100% of all operations l
 * **Primary Category:** Productivity, Developer Tools, Privacy, Design Tools
 * **Pricing Model:** 100% Free • Open Source (MIT) • No Sign-up Required
 * **Website URL:** `https://itsrkmahapatra.github.io/Docuvate/`
-* **Short Pitch (60 characters):** 100% client-side private PDF, image & handwriting studios.
+* **Short Pitch (60 characters):** Private PDF, image & no-key AI generator studios in browser.
 
 ### 📝 Detailed Description (Product Hunt Story)
 ```markdown
@@ -35,7 +35,7 @@ Docuvate provides dedicated, full-screen workstations for every essential docume
 ✨ Key Studios Included:
 • 📑 PDF Workstations: Merge, Split & Extract, Compress (Adaptive + Target KB), Sign & Stamp with cryptographic attestation, PDF to Image, Image to PDF, Organize/Rotate pages, AES Password Protect, and WASM OCR Text Extractor.
 • 🖼️ Visual Studios: Image Resizer strictly under target KB (20KB/50KB/100KB for government job portals like UPSC, SSC, IBPS), Precision Crop with aspect locks, Biometric Passport Photo Maker with ICAO overlays, and Lossless Image Converter (including Apple HEIC/HEIF).
-• ✒️ InkScribe Studio: Transform digital text and notes into natural, organic human handwriting with authentic ink bleeding, ruled papers, and instant PDF download.
+• ✨ AI Image Generator: Create AI art and visuals free with no API key using Pollinations AI, with local PNG/JPG/WebP export.
 • 🏛️ Civic Gateway: 1-click token downloader for Odisha e-District citizen certificates.
 
 🔒 True Zero-Leak Architecture:
@@ -106,13 +106,11 @@ Docuvate's Image Resizer KB engine uses client-side binary search compression to
 Plus, an official ICAO Biometric Passport Photo Maker with 6×4 print grids!
 ```
 
-### Tweet 4 (InkScribe Handwriting Simulator ✍️)
+### Tweet 4 (No-Key AI Image Generator ✨)
 ```text
-Need handwritten assignments or notes?
+Need custom visuals or artwork fast?
 
-InkScribe converts digital text, notes, and DOCX/PDF files into natural human handwriting with organic tilt jitter, ink bleeding, ruled paper presets, and custom font uploads.
-
-Export to high-res PDF in 1 click!
+Docuvate's AI Image Generator creates images directly from your browser via Pollinations AI with no API key or login, plus local PNG, JPG, and WebP export!
 ```
 
 ### Tweet 5 (Zero-Leak Proof & Airplane Mode ✈️)
