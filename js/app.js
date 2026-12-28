@@ -211,7 +211,6 @@
     { title: 'Biometric Passport Photo', sub: 'Official crown/eye/chin guide overlay & photo sheet', cat: 'Image Tools', icon: 'user-check', url: 'passport-photo.html' },
     { title: 'Convert Image Formats', sub: 'Convert JPG, PNG, WebP, and Apple HEIC', cat: 'Image Tools', icon: 'refresh-cw', url: 'convert-image.html' },
     { title: 'AI Image Generator', sub: 'Create AI art & visuals free with no API key (Pollinations AI)', cat: 'Image Tools', icon: 'sparkles', url: 'ai-image-generator.html' },
-    { title: 'InkScribe Handwriting', sub: 'Digital text to realistic human handwriting', cat: 'Handwriting', icon: 'pen-tool', url: 'inkscribe.html' },
     { title: 'Odisha e-District Downloader', sub: '1-click certificate downloader with 8-char token', cat: 'Govt Services', icon: 'award', url: 'certificate-downloader.html' },
     { title: 'Live Privacy Audit', sub: 'Inspect local sandbox & zero-leak proof', cat: 'Security', icon: 'shield-check', action: () => PrivacyMonitor.showAuditModal() },
     { title: 'Toggle Theme (Dark / Light)', sub: 'Switch Obsidian Dark & Apple Light modes', cat: 'Preferences', icon: 'moon', action: () => Theme.toggle() },

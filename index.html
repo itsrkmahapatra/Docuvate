@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <title>Docuvate - Private Document & Image Studios (100% Client-Side)</title>
-  <meta name="description" content="Dedicated private client-side workstations for PDF, image, and handwriting workflows. Merge, split, compress to target KB, sign, stamp, and convert with 0 bytes uploaded to any cloud.">
-  <meta name="keywords" content="docuvate, pdf tools, image resizer kb, compress pdf 100kb, sign pdf, merge pdf, split pdf, inkscribe, private document workstation">
+  <meta name="description" content="Dedicated private client-side workstations for PDF and image workflows. Merge, split, compress to target KB, sign, stamp, convert, and generate AI visuals with zero Docuvate server storage.">
+  <meta name="keywords" content="docuvate, pdf tools, image resizer kb, compress pdf 100kb, sign pdf, merge pdf, split pdf, ai image generator, private document workstation">
   <meta name="author" content="Raj Kishor Mahapatra">
 
   <link rel="canonical" href="https://itsrkmahapatra.github.io/Docuvate/">
@@ -16,7 +16,7 @@
   <meta property="og:site_name" content="Docuvate">
   <meta property="og:url" content="https://itsrkmahapatra.github.io/Docuvate/">
   <meta property="og:title" content="Docuvate - Private Document & Image Studios (100% Client-Side)">
-  <meta property="og:description" content="100% Client-Side Private Document & Image Workstations. Zero Cloud Uploads. Merge, split, compress to KB, sign, crop, convert, and simulate handwriting locally.">
+  <meta property="og:description" content="100% Client-Side Private Document & Image Workstations. Zero Cloud Uploads. Merge, split, compress to KB, sign, crop, convert, and generate AI visuals.">
   <meta property="og:image" content="https://itsrkmahapatra.github.io/Docuvate/assets/og-banner.png">
 
   <!-- Twitter Card -->
@@ -36,7 +36,7 @@
         "@type": "WebApplication",
         "name": "Docuvate - 100% Private Document & Image Workstations",
         "url": "https://itsrkmahapatra.github.io/Docuvate/",
-        "description": "Dedicated private client-side workstations for PDF, image, and handwriting workflows. Merge, split, compress to target KB, sign, stamp, and convert with 0 bytes uploaded to any cloud.",
+        "description": "Dedicated private client-side workstations for PDF and image workflows. Merge, split, compress to target KB, sign, stamp, and convert with 0 bytes uploaded to any cloud.",
         "applicationCategory": "ProductivityApplication, MultimediaApplication",
         "operatingSystem": "All modern web browsers (Chrome, Firefox, Safari, Edge)",
         "offers": {
@@ -87,7 +87,7 @@
             "name": "What makes Docuvate different from iLovePDF, Smallpdf, and Adobe Acrobat Web?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Unlike iLovePDF, Smallpdf, and other cloud-based tools that upload your confidential files to remote servers, Docuvate executes 100% of all PDF, image, and handwriting tasks locally inside your browser's RAM sandbox. Zero bytes ever leave your device."
+              "text": "Unlike iLovePDF, Smallpdf, and other cloud-based tools that upload your confidential files to remote servers, Docuvate executes 100% of all PDF and image processing tasks locally inside your browser's RAM sandbox. Zero bytes ever leave your device."
             }
           },
           {
@@ -149,6 +149,13 @@
 </head>
 <body data-page="catalog">
 
+  <!-- Maintenance & New Tools Coming Soon Notice -->
+  <div class="maintenance-notice-banner" role="status" aria-live="polite">
+    <i data-lucide="sparkles" style="width: 14px; height: 14px; flex-shrink: 0;"></i>
+    <span><strong>Pardon the dust!</strong> We&#39;re currently performing scheduled maintenance to improve your experience &mdash; exciting new tools are coming soon. Thank you for your patience and support!</span>
+  </div>
+
+
   <!-- Top Security & Sandbox Banner -->
   <header class="privacy-banner">
     <i data-lucide="shield-check" style="width: 14px; height: 14px; color:#10b981;"></i>
@@ -177,7 +184,6 @@
       <a href="merge-pdf.html" class="nav-link">PDF Tools</a>
       <a href="image-resizer-kb.html" class="nav-link">Image Tools</a>
       <a href="ai-image-generator.html" class="nav-link">AI Image</a>
-      <a href="inkscribe.html" class="nav-link">InkScribe</a>
       <a href="certificate-downloader.html" class="nav-link">Govt Portal</a>
       
       <!-- Theme Switcher -->
@@ -205,7 +211,7 @@
         <span class="gradient-text">Zero Cloud Uploads.</span>
       </h1>
       <p class="hero-subtext">
-        Every tool has its own dedicated full-featured studio. Process PDFs, optimize exam photos, simulate realistic digital handwriting, and attest documents directly inside your browser's RAM.
+        Every tool has its own dedicated full-featured studio. Process PDFs, optimize exam photos, generate AI visuals, and attest documents directly from your browser.
       </p>
 
       <div class="hero-stats-row">
@@ -219,10 +225,9 @@
     <!-- Interactive Filter Controls -->
     <section class="catalog-controls">
       <div class="catalog-tabs">
-        <button class="catalog-tab active" data-category="all">All Studios (31)</button>
+        <button class="catalog-tab active" data-category="all">All Studios (30)</button>
         <button class="catalog-tab" data-category="pdf">PDF Studios</button>
         <button class="catalog-tab" data-category="image">Image Studios</button>
-        <button class="catalog-tab" data-category="handwriting">Handwriting</button>
         <button class="catalog-tab" data-category="govt">Govt & Utilities</button>
       </div>
 
@@ -525,27 +530,6 @@
         </div>
         <a href="ai-image-generator.html" class="btn-open-tool btn-open-ai">
           <span>Launch AI Generator</span>
-          <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i>
-        </a>
-      </div>
-
-      <!-- 14. InkScribe Digital Handwriting -->
-      <div class="tool-card" data-category="handwriting">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-ink">
-            <i data-lucide="pen-tool" style="width: 24px; height: 24px;"></i>
-          </div>
-          <span class="tool-card-badge badge-ink">Flagship</span>
-        </div>
-        <h3 class="tool-title">InkScribe Handwriting</h3>
-        <p class="tool-desc">Convert digital text, notes, and DOCX/PDF into organic human handwriting with realistic drift, textures, and custom fonts.</p>
-        <div class="tool-tags">
-          <span class="tool-tag">Organic Drift</span>
-          <span class="tool-tag">Parchment & Legal</span>
-          <span class="tool-tag">Custom Font (.ttf)</span>
-        </div>
-        <a href="inkscribe.html" class="btn-open-tool btn-open-ink">
-          <span>Launch InkScribe Studio</span>
           <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i>
         </a>
       </div>

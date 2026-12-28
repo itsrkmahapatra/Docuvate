@@ -34,12 +34,10 @@ graph TD
         LocalRAM --> EnginePDF["PDF Engine (PDF-Lib & PDF.js WASM)"]
         LocalRAM --> EngineImg["Canvas 2D & HEIC Decoder"]
         LocalRAM --> EngineOCR["Neural OCR (Tesseract WASM)"]
-        LocalRAM --> EngineInk["InkScribe Handwriting Simulator"]
         
         EnginePDF --> CryptoAudit["WebCrypto SHA-256 Attestation"]
         EngineImg --> CryptoAudit
         EngineOCR --> CryptoAudit
-        EngineInk --> CryptoAudit
     end
     
     CryptoAudit --> LiveAuditor["Live Network Auditor (0.00 KB Leaked)"]
@@ -71,8 +69,7 @@ Docuvate provides dedicated, full-screen studio pages with tailored controls and
 * **[Convert Image Formats](convert-image.html):** Batch convert between JPG, PNG, WEBP, and Apple iPhone HEIC/HEIF camera photos.
 * **[AI Image Generator Studio](ai-image-generator.html):** Generate custom AI images free without any API key using Pollinations AI, with style presets, aspect ratios, seed locking, and local PNG/JPG/WebP export.
 
-### ✒️ Digital Handwriting & Govt Utilities
-* **[InkScribe Handwriting Studio](inkscribe.html):** Convert digital text, notes, and DOCX/PDF assignments into natural human handwriting with organic tilt drift, authentic paper textures (ruled, graph, vintage parchment, legal yellow pad), and custom font uploads.
+### 🏛️ Govt Utilities
 * **[Odisha e-District Downloader](certificate-downloader.html):** Independent public gateway for citizens to download issued government certificates (Caste, Residence, Income, Legal Heir) with 8-character token routing.
 
 ---

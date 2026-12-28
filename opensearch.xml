@@ -2,7 +2,7 @@
 <OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
   <ShortName>Docuvate</ShortName>
   <Description>Search 100% private client-side document and image workstations on Docuvate</Description>
-  <Tags>pdf image resizer handwriting ocr compress convert</Tags>
+  <Tags>pdf image resizer ai ocr compress convert</Tags>
   <Contact>itsrkmahapatra@gmail.com</Contact>
   <Url type="text/html" template="https://itsrkmahapatra.github.io/Docuvate/?q={searchTerms}"/>
   <Image height="16" width="16" type="image/x-icon">https://itsrkmahapatra.github.io/Docuvate/logo.png</Image>

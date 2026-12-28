@@ -1,7 +1,7 @@
 {
   "name": "Docuvate - Private Document & Image Studios",
   "short_name": "Docuvate",
-  "description": "100% Client-Side Private Document & Image Studios, InkScribe Handwriting Studio, and Certificate Downloader. Zero Cloud Uploads.",
+  "description": "100% Client-Side Private Document & Image Studios, AI Image Generator, and Certificate Downloader. Zero Docuvate Server Storage.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -55,13 +55,6 @@
       "short_name": "Passport Photo",
       "description": "Generate print-ready passport photo sheet with borders & dimensions",
       "url": "./passport-photo.html",
-      "icons": [{ "src": "logo.png", "sizes": "96x96" }]
-    },
-    {
-      "name": "InkScribe Studio",
-      "short_name": "InkScribe",
-      "description": "Convert digital text to realistic handwriting",
-      "url": "./inkscribe.html",
       "icons": [{ "src": "logo.png", "sizes": "96x96" }]
     },
     {

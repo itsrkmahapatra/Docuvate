@@ -35,7 +35,6 @@ Docuvate (https://itsrkmahapatra.github.io/Docuvate/) is a privacy-first web app
 - Offline Barcode Studio (Code-128 Shipping & Retail Barcodes): https://itsrkmahapatra.github.io/Docuvate/barcode-generator.html
 - Repair & Rebuild PDF (Fix Corrupted XRef & Structure): https://itsrkmahapatra.github.io/Docuvate/repair-pdf.html
 - Extract Images from PDF (Bulk Image XObject Ripper to ZIP): https://itsrkmahapatra.github.io/Docuvate/extract-images-pdf.html
-- InkScribe (Realistic Handwriting Generator): https://itsrkmahapatra.github.io/Docuvate/inkscribe.html
 - Certificate Downloader: https://itsrkmahapatra.github.io/Docuvate/certificate-downloader.html
 
 ## Exam & Compliance Presets

@@ -6,7 +6,7 @@
  * ============================================================================
  */
 
-const CACHE_NAME = 'docuvate-v3.6.0-enterprise';
+const CACHE_NAME = 'docuvate-v3.7.0-enterprise';
 
 const STATIC_ASSETS = [
   './',
@@ -26,7 +26,6 @@ const STATIC_ASSETS = [
   './passport-photo.html',
   './convert-image.html',
   './ai-image-generator.html',
-  './inkscribe.html',
   './certificate-downloader.html',
   './certificate-disclaimer.html',
   './watermark-pdf.html',
@@ -47,7 +46,6 @@ const STATIC_ASSETS = [
   './disclaimer.html',
   './css/style.css',
   './js/app.js',
-  './js/inkscribe.js',
   './js/upi-widget.js',
   './vendor/lucide.min.js',
   './vendor/pdf-lib.min.js',
