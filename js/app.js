@@ -196,40 +196,43 @@
   // 3. UNIVERSAL COMMAND PALETTE (Ctrl+K / ⌘K)
   // ==========================================================================
   const COMMANDS = [
-    // PDF Tools
-    { title: 'Merge PDF', sub: 'Combine multiple PDF files into one', cat: 'PDF', icon: 'layers', url: 'merge-pdf.html' },
-    { title: 'Split PDF', sub: 'Split PDF into individual pages or ranges', cat: 'PDF', icon: 'scissors', url: 'split-pdf.html' },
-    { title: 'Compress PDF', sub: 'Compress PDF to target KB (100KB, 200KB, 500KB)', cat: 'PDF', icon: 'file-check-2', url: 'compress-pdf.html' },
-    { title: 'PDF to 100 KB', sub: 'Strict <100KB compression for exam & job portals', cat: 'PDF', icon: 'file-down', url: 'compress-pdf-to-100kb.html' },
-    { title: 'Organize PDF', sub: 'Reorder, rotate, and remove pages visually', cat: 'PDF', icon: 'layout-grid', url: 'organize-pdf.html' },
-    { title: 'Rotate PDF', sub: 'Rotate all or specific pages 90°, 180°, 270°', cat: 'PDF', icon: 'rotate-cw', url: 'rotate-pdf.html' },
-    { title: 'Delete PDF Pages', sub: 'Remove unwanted pages or ranges permanently', cat: 'PDF', icon: 'trash-2', url: 'delete-pages-pdf.html' },
-    { title: 'Extract PDF Pages', sub: 'Extract selected pages into a new PDF', cat: 'PDF', icon: 'copy', url: 'extract-pages-pdf.html' },
-    { title: 'Sign PDF', sub: 'Draw signatures and apply official stamps', cat: 'PDF', icon: 'stamp', url: 'sign-pdf.html' },
-    { title: 'Watermark PDF', sub: 'Add diagonal or horizontal text watermarks', cat: 'PDF', icon: 'stamp', url: 'watermark-pdf.html' },
-    { title: 'Page Numbers', sub: 'Number PDF pages with custom position & format', cat: 'PDF', icon: 'hash', url: 'page-numbers-pdf.html' },
-    { title: 'Protect PDF', sub: 'Encrypt with password or unlock protected PDFs', cat: 'PDF', icon: 'lock', url: 'protect-pdf.html' },
-    { title: 'PDF Metadata', sub: 'Inspect, edit, or purge tracking metadata', cat: 'PDF', icon: 'shield-alert', url: 'pdf-metadata.html' },
-    { title: 'Repair PDF', sub: 'Rebuild broken XRef tables and corrupt PDFs', cat: 'PDF', icon: 'wrench', url: 'repair-pdf.html' },
-    { title: 'Extract Images', sub: 'Extract embedded images from PDF into ZIP', cat: 'PDF', icon: 'image-down', url: 'extract-images-pdf.html' },
-    // Convert Tools
-    { title: 'PDF to Image', sub: 'Convert PDF pages to high-res JPG/PNG', cat: 'Convert', icon: 'file-image', url: 'pdf-to-image.html' },
-    { title: 'Image to PDF', sub: 'Convert photos & scans into a clean PDF', cat: 'Convert', icon: 'file-plus', url: 'image-to-pdf.html' },
-    { title: 'Convert Image', sub: 'Convert JPG, PNG, WebP, and Apple HEIC', cat: 'Convert', icon: 'refresh-cw', url: 'convert-image.html' },
-    { title: 'PDF OCR', sub: 'Convert scanned PDFs & photos to text locally', cat: 'Convert', icon: 'scan-text', url: 'ocr-pdf.html' },
-    { title: 'Extract Text', sub: 'Convert PDF text layer to .TXT file', cat: 'Convert', icon: 'file-text', url: 'extract-text-pdf.html' },
-    { title: 'Grayscale PDF', sub: 'Convert color PDFs to B&W for printing', cat: 'Convert', icon: 'printer', url: 'grayscale-pdf.html' },
-    { title: 'Invert PDF', sub: 'Convert white PDFs to dark mode reading', cat: 'Convert', icon: 'sun-medium', url: 'invert-pdf.html' },
-    { title: 'File to Base64', sub: 'Encode files to Base64 Data URI or decode', cat: 'Convert', icon: 'code-2', url: 'base64-pdf.html' },
-    // Image Tools
-    { title: 'Resize Image', sub: 'Resize photo & signature to exact target KB', cat: 'Image', icon: 'image', url: 'image-resizer-kb.html' },
-    { title: 'Crop Image', sub: 'Crop, rotate, and adjust aspect ratios', cat: 'Image', icon: 'crop', url: 'crop-image.html' },
-    { title: 'Passport Photo', sub: 'Biometric guide overlay & printable photo sheet', cat: 'Image', icon: 'user-check', url: 'passport-photo.html' },
-    { title: 'AI Image Generator', sub: 'Create AI images free with no API key (Pollinations AI)', cat: 'Image', icon: 'sparkles', url: 'ai-image-generator.html' },
-    // Utilities
-    { title: 'QR Code', sub: 'Offline QR codes for URLs, Wi-Fi & UPI payments', cat: 'Utilities', icon: 'qr-code', url: 'qr-code.html' },
-    { title: 'Barcode', sub: 'Offline Code-128 shipping & retail barcodes', cat: 'Utilities', icon: 'barcode', url: 'barcode-generator.html' },
-    { title: 'e-District Cert', sub: 'Odisha e-District certificate token downloader', cat: 'Utilities', icon: 'award', url: 'certificate-downloader.html' },
+    // Convert to PDF
+    { title: 'Image to PDF', sub: 'Convert photos & scans into a clean PDF', cat: 'Convert to PDF', icon: 'file-plus', url: 'image-to-pdf.html' },
+    { title: 'Convert Image', sub: 'Convert JPG, PNG, WebP, and Apple HEIC', cat: 'Convert to PDF', icon: 'refresh-cw', url: 'convert-image.html' },
+    { title: 'Passport Photo', sub: 'Biometric guide overlay & printable photo sheet', cat: 'Convert to PDF', icon: 'user-check', url: 'passport-photo.html' },
+    { title: 'QR Code', sub: 'Offline QR codes for URLs, Wi-Fi & UPI payments', cat: 'Convert to PDF', icon: 'qr-code', url: 'qr-code.html' },
+    { title: 'Barcode', sub: 'Offline Code-128 shipping & retail barcodes', cat: 'Convert to PDF', icon: 'barcode', url: 'barcode-generator.html' },
+    // Convert from PDF
+    { title: 'PDF to Image', sub: 'Convert PDF pages to high-res JPG/PNG', cat: 'Convert from PDF', icon: 'file-image', url: 'pdf-to-image.html' },
+    { title: 'Extract Text', sub: 'Convert PDF text layer to .TXT file', cat: 'Convert from PDF', icon: 'file-text', url: 'extract-text-pdf.html' },
+    { title: 'Extract Images', sub: 'Extract embedded images from PDF into ZIP', cat: 'Convert from PDF', icon: 'image-down', url: 'extract-images-pdf.html' },
+    { title: 'File to Base64', sub: 'Encode files to Base64 Data URI or decode', cat: 'Convert from PDF', icon: 'code-2', url: 'base64-pdf.html' },
+    { title: 'e-District Cert', sub: 'Odisha e-District certificate token downloader', cat: 'Convert from PDF', icon: 'award', url: 'certificate-downloader.html' },
+    // Organize PDF
+    { title: 'Merge PDF', sub: 'Combine multiple PDF files into one', cat: 'Organize PDF', icon: 'layers', url: 'merge-pdf.html' },
+    { title: 'Split PDF', sub: 'Split PDF into individual pages or ranges', cat: 'Organize PDF', icon: 'scissors', url: 'split-pdf.html' },
+    { title: 'Organize PDF', sub: 'Reorder, rotate, and remove pages visually', cat: 'Organize PDF', icon: 'layout-grid', url: 'organize-pdf.html' },
+    { title: 'Delete PDF Pages', sub: 'Remove unwanted pages or ranges permanently', cat: 'Organize PDF', icon: 'trash-2', url: 'delete-pages-pdf.html' },
+    { title: 'Extract PDF Pages', sub: 'Extract selected pages into a new PDF', cat: 'Organize PDF', icon: 'copy', url: 'extract-pages-pdf.html' },
+    { title: 'Rotate PDF', sub: 'Rotate all or specific pages 90°, 180°, 270°', cat: 'Organize PDF', icon: 'rotate-cw', url: 'rotate-pdf.html' },
+    // Optimize PDF
+    { title: 'Compress PDF', sub: 'Compress PDF to target KB (100KB, 200KB, 500KB)', cat: 'Optimize PDF', icon: 'file-check-2', url: 'compress-pdf.html' },
+    { title: 'PDF to 100 KB', sub: 'Strict <100KB compression for exam & job portals', cat: 'Optimize PDF', icon: 'file-down', url: 'compress-pdf-to-100kb.html' },
+    { title: 'Resize Image', sub: 'Resize photo & signature to exact target KB', cat: 'Optimize PDF', icon: 'image', url: 'image-resizer-kb.html' },
+    { title: 'Repair PDF', sub: 'Rebuild broken XRef tables and corrupt PDFs', cat: 'Optimize PDF', icon: 'wrench', url: 'repair-pdf.html' },
+    { title: 'Grayscale PDF', sub: 'Convert color PDFs to B&W for printing', cat: 'Optimize PDF', icon: 'printer', url: 'grayscale-pdf.html' },
+    // Edit PDF
+    { title: 'Sign PDF', sub: 'Draw signatures and apply official stamps', cat: 'Edit PDF', icon: 'stamp', url: 'sign-pdf.html' },
+    { title: 'Watermark PDF', sub: 'Add diagonal or horizontal text watermarks', cat: 'Edit PDF', icon: 'droplet', url: 'watermark-pdf.html' },
+    { title: 'Page Numbers', sub: 'Number PDF pages with custom position & format', cat: 'Edit PDF', icon: 'hash', url: 'page-numbers-pdf.html' },
+    { title: 'Crop Image', sub: 'Crop, rotate, and adjust aspect ratios', cat: 'Edit PDF', icon: 'crop', url: 'crop-image.html' },
+    { title: 'Invert PDF', sub: 'Convert white PDFs to dark mode reading', cat: 'Edit PDF', icon: 'sun-medium', url: 'invert-pdf.html' },
+    // PDF security
+    { title: 'Protect PDF', sub: 'Encrypt with password or unlock protected PDFs', cat: 'PDF security', icon: 'lock', url: 'protect-pdf.html' },
+    { title: 'PDF Metadata', sub: 'Inspect, edit, or purge tracking metadata', cat: 'PDF security', icon: 'shield-alert', url: 'pdf-metadata.html' },
+    // PDF AI
+    { title: 'PDF OCR', sub: 'Convert scanned PDFs & photos to text locally', cat: 'PDF AI', icon: 'scan-text', url: 'ocr-pdf.html' },
+    { title: 'AI Image Generator', sub: 'Create AI images free with no API key (Pollinations AI)', cat: 'PDF AI', icon: 'sparkles', url: 'ai-image-generator.html' },
     // Actions
     { title: 'Live Privacy Audit', sub: 'Inspect local operation counts & sandbox', cat: 'Security', icon: 'shield-check', action: () => PrivacyMonitor.showAuditModal() },
     { title: 'Toggle Theme (Dark / Light)', sub: 'Switch Obsidian Dark & Apple Light modes', cat: 'Preferences', icon: 'moon', action: () => Theme.toggle() },
