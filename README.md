@@ -1,7 +1,7 @@
 # ✍️ Docuvate (v3.1.0 Release)
 
 > **The 100% Private, Client-Side Document & Visual Workstation Suite**  
-> *Zero Server Uploads • Zero Third-Party CDN Dependencies • WebAssembly & WebCrypto Powered • Installable Offline PWA*
+> *Local Browser File Processing • No Docuvate Backend Storage • Direct No-Key AI via Pollinations AI • Installable PWA*
 
 [![Live Production](https://img.shields.io/badge/Production-Live%20on%20GitHub%20Pages-brightgreen.svg?style=flat-square)](https://itsrkmahapatra.github.io/Docuvate/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
@@ -17,7 +17,7 @@
 
 Unlike traditional document tools that upload your sensitive documents (passports, tax statements, medical records, contracts) to remote cloud servers, **Docuvate processes 100% of your data locally in your browser's RAM** using WebAssembly, Web Workers, WebCrypto, and HTML5 Canvas.
 
-* **Zero Cloud Uploads:** No server receives or stores your files.
+* **Zero Docuvate Server Uploads:** Core PDF and image studios process files strictly in local browser memory. Online tools (AI Image Generator via Pollinations AI and Odisha e-District Downloader) call their respective public endpoints directly from your browser without storing anything on Docuvate.
 * **Zero Third-Party Dependencies:** All required engines (`pdf-lib`, `pdf.js`, `tesseract.js`, `lucide`, `jszip`, `heic2any`) are downloaded and bundled directly inside the local `vendor/` directory. No external CDNs, no tracking, and no external points of failure.
 * **100% Airplane-Mode Capable:** Pre-cached by a Service Worker (`sw.js`) so the entire workstation operates seamlessly with zero internet connectivity.
 * **Global Launch Kit:** Complete marketing and launch collateral available in [LAUNCH_KIT.md](LAUNCH_KIT.md).
@@ -74,7 +74,7 @@ Docuvate provides dedicated, full-screen studio pages with tailored controls and
 
 ---
 
-## 🔒 Military-Grade Privacy & Live Network Auditor
+## 🔒 Privacy Architecture & Live Network Auditor
 
 Docuvate includes an active **Live Network Auditor** with an interactive security badge:
 * **Zero Cloud Uploads:** Intercepts external requests to guarantee zero user file bytes leave your computer.
