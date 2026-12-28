@@ -189,7 +189,7 @@
     <!-- Interactive Filter Controls -->
     <section class="catalog-controls">
       <div class="catalog-tabs">
-        <button class="catalog-tab active" data-category="all">All (46)</button>
+        <button class="catalog-tab active" data-category="all">All (58)</button>
         <button class="catalog-tab" data-category="organize-pdf">Organize PDF</button>
         <button class="catalog-tab" data-category="optimize-pdf">Optimize PDF</button>
         <button class="catalog-tab" data-category="convert-to-pdf">Convert to PDF</button>
@@ -202,6 +202,10 @@
         <button class="catalog-tab" data-category="img-modify">Image: Modify</button>
         <button class="catalog-tab" data-category="img-convert">Image: Convert</button>
         <button class="catalog-tab" data-category="img-security">Image: Security</button>
+        <button class="catalog-tab" data-category="img-ai">Image: AI</button>
+        <button class="catalog-tab" data-category="pdf-extract">PDF: Extract &amp; Convert</button>
+        <button class="catalog-tab" data-category="pdf-exam">PDF: Security &amp; Exam</button>
+        <button class="catalog-tab" data-category="utilities">Utilities &amp; Govt</button>
       </div>
 
       <div class="catalog-search-box">
@@ -670,6 +674,134 @@
         <h3 class="tool-title">Blur face</h3>
         <p class="tool-desc">Blur faces or private regions locally.</p>
         <a href="blur-face.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <!-- ===== IMAGE: AI (1) ===== -->
+
+      <div class="tool-card" data-category="img-ai">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-ai"><i data-lucide="sparkles" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-ai">Image: AI</span>
+        </div>
+        <h3 class="tool-title">AI Image Generator</h3>
+        <p class="tool-desc">Generate AI artwork free with no API key via Pollinations AI; export PNG/JPG/WebP.</p>
+        <a href="ai-image-generator.html" class="btn-open-tool btn-open-ai"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <!-- ===== PDF: EXTRACT & CONVERT (5) ===== -->
+
+      <div class="tool-card" data-category="pdf-extract">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="file-text" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Extract &amp; Convert</span>
+        </div>
+        <h3 class="tool-title">Extract Text</h3>
+        <p class="tool-desc">Extract digital text from PDF documents with word count and .TXT export.</p>
+        <a href="extract-text-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="pdf-extract">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="image-down" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Extract &amp; Convert</span>
+        </div>
+        <h3 class="tool-title">Extract Images</h3>
+        <p class="tool-desc">Scan and extract embedded raster images from PDFs into PNGs or a ZIP archive.</p>
+        <a href="extract-images-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="pdf-extract">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="printer" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Extract &amp; Convert</span>
+        </div>
+        <h3 class="tool-title">Grayscale PDF</h3>
+        <p class="tool-desc">Convert color PDFs into crisp black-and-white documents for printing.</p>
+        <a href="grayscale-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="pdf-extract">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="sun-medium" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Extract &amp; Convert</span>
+        </div>
+        <h3 class="tool-title">Invert PDF</h3>
+        <p class="tool-desc">Convert bright white PDFs into high-contrast dark mode for night reading.</p>
+        <a href="invert-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="pdf-extract">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="code-2" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Extract &amp; Convert</span>
+        </div>
+        <h3 class="tool-title">File to Base64</h3>
+        <p class="tool-desc">Encode PDFs and files to Base64 Data URIs or decode Base64 back to PDF.</p>
+        <a href="base64-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <!-- ===== PDF: SECURITY & EXAM (2) ===== -->
+
+      <div class="tool-card" data-category="pdf-exam">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="file-down" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-pdf">Security &amp; Exam</span>
+        </div>
+        <h3 class="tool-title">PDF to 100 KB</h3>
+        <p class="tool-desc">Strict under-100KB PDF compression built for exam and government portals.</p>
+        <a href="compress-pdf-to-100kb.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="pdf-exam">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="shield-alert" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-pdf">Security &amp; Exam</span>
+        </div>
+        <h3 class="tool-title">PDF Metadata</h3>
+        <p class="tool-desc">Inspect, edit, or 1-click purge tracking metadata from sensitive PDFs.</p>
+        <a href="pdf-metadata.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <!-- ===== UTILITIES & GOVT (4) ===== -->
+
+      <div class="tool-card" data-category="utilities">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-cert"><i data-lucide="user-check" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-govt">Utilities &amp; Govt</span>
+        </div>
+        <h3 class="tool-title">Passport Photo</h3>
+        <p class="tool-desc">Align portraits with ICAO biometric guides for passport, visa, and ID photos.</p>
+        <a href="passport-photo.html" class="btn-open-tool btn-open-cert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="utilities">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-cert"><i data-lucide="qr-code" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-govt">Utilities &amp; Govt</span>
+        </div>
+        <h3 class="tool-title">QR Code</h3>
+        <p class="tool-desc">Generate offline high-res QR codes for URLs, text, Wi-Fi, and UPI payments.</p>
+        <a href="qr-code.html" class="btn-open-tool btn-open-cert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="utilities">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-cert"><i data-lucide="barcode" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-govt">Utilities &amp; Govt</span>
+        </div>
+        <h3 class="tool-title">Barcode</h3>
+        <p class="tool-desc">Generate standard Code-128 shipping and retail barcodes offline with checksums.</p>
+        <a href="barcode-generator.html" class="btn-open-tool btn-open-cert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="utilities">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-cert"><i data-lucide="award" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-govt">Utilities &amp; Govt</span>
+        </div>
+        <h3 class="tool-title">e-District Cert</h3>
+        <p class="tool-desc">Independent gateway to download Odisha e-District certificates via 8-char token.</p>
+        <a href="certificate-downloader.html" class="btn-open-tool btn-open-cert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
     </section>
   </main>
