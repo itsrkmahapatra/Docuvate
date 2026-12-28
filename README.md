@@ -1,114 +1,139 @@
-# ✍️ Docuvate (v3.1.0 Release)
+# 📄 Docuvate (v4.1.0)
 
-> **The 100% Private, Client-Side Document & Visual Workstation Suite**  
-> *Local Browser File Processing • No Docuvate Backend Storage • Direct No-Key AI via Pollinations AI • Installable PWA*
+> **Privacy-First PDF, Image & AI Workstation Suite — 58 Dedicated Studios in Your Browser**  
+> *Local Browser File Processing • Bulk Queue & ZIP Downloads • No-Key AI via Pollinations AI • Offline-Ready PWA*
 
 [![Live Production](https://img.shields.io/badge/Production-Live%20on%20GitHub%20Pages-brightgreen.svg?style=flat-square)](https://itsrkmahapatra.github.io/Docuvate/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
-[![PWA Ready](https://img.shields.io/badge/PWA-Airplane%20Mode%20Ready-blue.svg?style=flat-square)](https://itsrkmahapatra.github.io/Docuvate/)
-[![Privacy Audit](https://img.shields.io/badge/Privacy-0%20KB%20Cloud%20Leaks-emerald.svg?style=flat-square)](https://itsrkmahapatra.github.io/Docuvate/)
-[![Built By](https://img.shields.io/badge/Architect-Raj%20Kishor%20Mahapatra-purple.svg?style=flat-square)](https://itsrkmahapatra.qzz.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+[![Tools](https://img.shields.io/badge/Studios-58%20Dedicated%20Tools-blue.svg?style=flat-square)](https://itsrkmahapatra.github.io/Docuvate/)
+[![PWA Ready](https://img.shields.io/badge/PWA-Core%20Tools%20Offline%20Ready-emerald.svg?style=flat-square)](https://itsrkmahapatra.github.io/Docuvate/)
+[![Built By](https://img.shields.io/badge/Author-Raj%20Kishor%20Mahapatra-purple.svg?style=flat-square)](https://itsrkmahapatra.qzz.io/)
 
 ---
 
 ## 🌟 What is Docuvate?
 
-**Docuvate** is a world-class, privacy-first web application providing 16 dedicated document and visual engineering studios directly inside your web browser.
+**Docuvate** is a free, open-source, privacy-first web suite offering **58 dedicated PDF, Image, AI, and Utility studios** (61 pages including homepage, [Terms](terms.html), and [Disclaimer](disclaimer.html)).
 
-Unlike traditional document tools that upload your sensitive documents (passports, tax statements, medical records, contracts) to remote cloud servers, **Docuvate processes 100% of your data locally in your browser's RAM** using WebAssembly, Web Workers, WebCrypto, and HTML5 Canvas.
+Unlike cloud document sites that upload your sensitive files to remote servers, **Docuvate processes core PDF, image, OCR, QR, and barcode tasks locally inside your browser's memory** using locally bundled engines (`pdf-lib`, `pdf.js`, `tesseract.js`, `heic2any`, `jszip`, `mammoth`, `html2canvas`, `jspdf`, `qrcode`, `lucide`) — with **no Docuvate backend, no accounts, no ads, and no paywalls**.
 
-* **Zero Docuvate Server Uploads:** Core PDF and image studios process files strictly in local browser memory. Online tools (AI Image Generator via Pollinations AI and Odisha e-District Downloader) call their respective public endpoints directly from your browser without storing anything on Docuvate.
-* **Zero Third-Party Dependencies:** All required engines (`pdf-lib`, `pdf.js`, `tesseract.js`, `lucide`, `jszip`, `heic2any`) are downloaded and bundled directly inside the local `vendor/` directory. No external CDNs, no tracking, and no external points of failure.
-* **100% Airplane-Mode Capable:** Pre-cached by a Service Worker (`sw.js`) so the entire workstation operates seamlessly with zero internet connectivity.
-* **Global Launch Kit:** Complete marketing and launch collateral available in [LAUNCH_KIT.md](LAUNCH_KIT.md).
+For online features, your browser communicates directly with their respective public endpoints:
+* **AI Image Generator** — calls [Pollinations AI](https://pollinations.ai/) directly (`image.pollinations.ai`) with **no API key required**.
+* **AI Summarizer & Translate PDF** — calls [Pollinations AI](https://pollinations.ai/) directly (`text.pollinations.ai`) with automatic local extractive fallback for summarization.
+* **Odisha e-District Downloader** — connects directly to its public gateway endpoint for citizen certificate retrieval.
 
 ---
 
-## 🏗️ Architecture & Sandboxed Processing Flow
+## 🏗️ Architecture & Processing Flow
 
 ```mermaid
 graph TD
-    UserFile["Sensitive File (PDF / Image / Notes)"] --> LocalRAM["In-Memory Buffer (Client RAM)"]
-    
-    subgraph BrowserSandbox["Local Browser Sandbox (Zero Cloud Uploads)"]
-        LocalRAM --> EnginePDF["PDF Engine (PDF-Lib & PDF.js WASM)"]
+    UserFile["User File (PDF / Image / Doc)"] --> LocalRAM["Client Browser RAM"]
+
+    subgraph BrowserSandbox["Local Browser Processing (Core Tools)"]
+        LocalRAM --> EnginePDF["PDF Engines (PDF-Lib & PDF.js)"]
         LocalRAM --> EngineImg["Canvas 2D & HEIC Decoder"]
-        LocalRAM --> EngineOCR["Neural OCR (Tesseract WASM)"]
-        
-        EnginePDF --> CryptoAudit["WebCrypto SHA-256 Attestation"]
+        LocalRAM --> EngineOCR["OCR Engine (Tesseract.js)"]
+        LocalRAM --> BulkQueue["Universal Bulk Queue & ZIP Exporter"]
+        EnginePDF --> CryptoAudit["WebCrypto SHA-256 Checksum"]
         EngineImg --> CryptoAudit
         EngineOCR --> CryptoAudit
     end
-    
-    CryptoAudit --> LiveAuditor["Live Network Auditor (0.00 KB Leaked)"]
-    CryptoAudit --> DownloadBlob["Direct Instant Blob Download (.pdf / .png / .zip)"]
+
+    subgraph DirectAPIs["Direct Public Endpoints (Online Tools Only)"]
+        PollinationsImg["Pollinations AI Image (No Key)"]
+        PollinationsTxt["Pollinations AI Text (No Key)"]
+        ODishaGov["Odisha e-District Public Endpoint"]
+    end
+
+    CryptoAudit --> DownloadBlob["Direct Blob Download (.pdf / .png / .jpg / .webp / .zip)"]
+    LocalRAM -.-> DirectAPIs
 ```
 
 ---
 
-## 🚀 Dedicated Tool Studios & Workstations
+## 🧰 Complete Studio Catalog (58 Tools)
 
-Docuvate provides dedicated, full-screen studio pages with tailored controls and live interactive canvases:
+### 📑 PDF Tools (40 Studios)
+* **Organize PDF (6):** [Merge PDF](merge-pdf.html) • [Split PDF](split-pdf.html) • [Remove Pages](delete-pages-pdf.html) • [Extract Pages](extract-pages-pdf.html) • [Organize PDF](organize-pdf.html) • [Scan to PDF](scan-to-pdf.html)
+* **Optimize PDF (3):** [Compress PDF](compress-pdf.html) • [Repair PDF](repair-pdf.html) • [OCR PDF](ocr-pdf.html)
+* **Convert to PDF (5):** [JPG to PDF](image-to-pdf.html) • [Word to PDF](word-to-pdf.html) • [PowerPoint to PDF](powerpoint-to-pdf.html) • [Excel to PDF](excel-to-pdf.html) • [HTML to PDF](html-to-pdf.html)
+* **Convert from PDF (5):** [PDF to JPG](pdf-to-image.html) • [PDF to Word](pdf-to-word.html) • [PDF to PowerPoint](pdf-to-powerpoint.html) • [PDF to Excel](pdf-to-excel.html) • [PDF to PDF/A](pdf-to-pdfa.html)
+* **Edit PDF (6):** [Rotate PDF](rotate-pdf.html) • [Add Page Numbers](page-numbers-pdf.html) • [Add Watermark](watermark-pdf.html) • [Crop PDF](crop-pdf.html) • [Edit PDF](edit-pdf.html) • [PDF Forms](pdf-forms.html)
+* **PDF Security (5):** [Unlock PDF](unlock-pdf.html) • [Protect PDF](protect-pdf.html) • [Sign PDF](sign-pdf.html) • [Redact PDF](redact-pdf.html) • [Compare PDF](compare-pdf.html)
+* **PDF AI (3):** [AI Summarizer](ai-summarizer.html) • [Translate PDF](translate-pdf.html) • [PDF to Markdown](pdf-to-markdown.html)
+* **PDF Extract & Convert (5):** [Extract Images](extract-images-pdf.html) • [Extract Text](extract-text-pdf.html) • [Base64 PDF](base64-pdf.html) • [Grayscale PDF](grayscale-pdf.html) • [Invert PDF](invert-pdf.html)
+* **PDF Security & Exam (2):** [Compress PDF to 100KB](compress-pdf-to-100kb.html) • [PDF Metadata](pdf-metadata.html)
 
-### 📑 PDF Workstations
-* **[Merge PDF Studio](merge-pdf.html):** Multi-file drag-and-drop workbench with visual reordering.
-* **[Split & Extract PDF Studio](split-pdf.html):** Visual thumbnail grid with custom page range slicing (`1-3, 5`) and All/Odd/Even quick selectors.
-* **[Compress PDF Studio](compress-pdf.html):** Iterative target KB ceiling compression (50KB, 100KB, 200KB, 500KB).
-* **[Compress PDF to 100KB](compress-pdf-to-100kb.html):** Dedicated high-speed portal for government job applications.
-* **[Sign & Stamp PDF Studio](sign-pdf.html):** Official vector status stamps (`APPROVED`, `CONFIDENTIAL`, `DRAFT`, `VERIFIED`, `ATTESTED`), drawn signature pad, ink color selection, and multi-page signing.
-* **[PDF to Image Converter](pdf-to-image.html):** Render PDF pages into 150/300 DPI high-definition JPG/PNG images with 1-click batch ZIP download.
-* **[Image to PDF Converter](image-to-pdf.html):** Combine photos, receipts, and scans into a clean formatted A4 PDF.
-* **[Organize & Rotate PDF](organize-pdf.html):** Visual page cards to rotate 90° clockwise/counter-clockwise, delete pages, and reorganize document structure.
-* **[Protect & Unlock PDF](protect-pdf.html):** Password encryption and permission locks directly in your browser.
-* **[OCR Text Extractor](ocr-pdf.html):** Extract text from scanned PDFs and photos using client-side Tesseract.js neural models with live progress and `.txt` export.
+### 🖼️ Image Tools (14 Studios)
+* **Image AI (1):** [AI Image Generator](ai-image-generator.html)
+* **Optimize (3):** [Compress Image](image-resizer-kb.html) • [Upscale](upscale-image.html) • [Remove Background](remove-background.html)
+* **Create (2):** [Meme Generator](meme-generator.html) • [Photo Editor](photo-editor.html)
+* **Modify (3):** [Resize Image](resize-image.html) • [Crop Image](crop-image.html) • [Rotate Image](rotate-image.html)
+* **Convert (3):** [Convert to JPG](convert-image.html) • [Convert from JPG](convert-from-jpg.html) • [HTML to Image](html-to-image.html)
+* **Security (2):** [Watermark Image](watermark-image.html) • [Blur Face](blur-face.html)
 
-### 🖼️ Visual & Image Workstations
-* **[Image Resizer in KB](image-resizer-kb.html):** Binary-search compression strictly under 20KB, 50KB, or 100KB for UPSC, SSC, IBPS, and state PSC application portals.
-* **[Precision Image Cropper](crop-image.html):** Interactive crop tool with preset aspect ratios (1:1, 16:9, 4:3, 3:2, Circular) and instant lossless export.
-* **[Biometric Passport Photo Studio](passport-photo.html):** Official ICAO biometric facial guide overlay (Crown boundary, Eye Line 50%–69%, Chin baseline) and printable 6×4 photo sheets.
-* **[Convert Image Formats](convert-image.html):** Batch convert between JPG, PNG, WEBP, and Apple iPhone HEIC/HEIF camera photos.
-* **[AI Image Generator Studio](ai-image-generator.html):** Generate custom AI images free without any API key using Pollinations AI, with style presets, aspect ratios, seed locking, and local PNG/JPG/WebP export.
-
-### 🏛️ Govt Utilities
-* **[Odisha e-District Downloader](certificate-downloader.html):** Independent public gateway for citizens to download issued government certificates (Caste, Residence, Income, Legal Heir) with 8-character token routing.
+### 🛠️ Utilities & Govt (4 Studios)
+* [Passport Photo](passport-photo.html) • [QR Code Generator](qr-code.html) • [Barcode Generator](barcode-generator.html) • [Odisha e-District Downloader](certificate-downloader.html)
 
 ---
 
-## 🔒 Privacy Architecture & Live Network Auditor
+## ⚡ Key Features
 
-Docuvate includes an active **Live Network Auditor** with an interactive security badge:
-* **Zero Cloud Uploads:** Intercepts external requests to guarantee zero user file bytes leave your computer.
-* **WebCrypto SHA-256 Checksums:** Calculates native cryptographic hashes in real time to verify document integrity.
-* **Live Audit Modal:** Click the **Live Audit** badge in the header anytime to view real-time transmission metrics (0.00 KB leaked).
-* **Session Purge & RAM Wiper:** Instantly wipe in-memory buffers and revoke blob URLs with 1 click.
-
----
-
-## 📱 Progressive Web App (PWA) & True Offline Support
-
-Docuvate is a certified **Progressive Web App**:
-* Installable on **Windows, macOS, Linux, ChromeOS, iOS, and Android**.
-* Backed by **Service Worker (`sw.js`)** pre-caching all app shells, local styles, and local `vendor/` libraries.
-* Operates 100% offline with zero internet connectivity.
+* **Universal Bulk Processing (`js/bulk-processor.js`):** Batch-process multiple files across 35+ studios with a live progress queue and 1-click ZIP archive download (plus native multi-file workflows in Merge PDF, JPG to PDF, and Scan to PDF).
+* **Strict Target-KB Compression:** Binary-search compression presets (20KB, 50KB, 100KB, 200KB, 500KB) tailored for UPSC, SSC, IBPS, and state PSC portals.
+* **Direct No-Key AI Studios:** Generate artwork with Pollinations AI (with automatic cooldown handling and local PNG/JPG/WebP export), summarize PDFs, and translate PDFs without API keys or accounts.
+* **WebCrypto SHA-256 Integrity:** Client-side SHA-256 checksums and local PDF password protection.
+* **Responsive & Themeable:** Fully responsive across mobile, tablet, and desktop with light/dark theme toggle.
+* **Offline-Ready PWA (`sw.js`):** Pre-cached (`docuvate-v4.1.0-enterprise`) so core PDF, image, QR, and barcode studios work offline once loaded.
+* **Consolidated Legal Docs:** Unified [Terms & Conditions](terms.html) and [Disclaimers](disclaimer.html) (covering local tools, AI image generation, and the Odisha e-District utility).
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Layer | Technologies & Bundled Vendor Libraries |
+| Layer | Files / Libraries |
 | :--- | :--- |
-| **Core Architecture** | Pure Vanilla HTML5, Modern CSS3, ECMAScript 2022+ |
-| **Design System** | Single master stylesheet `css/style.css` (Obsidian Dark & Apple Light theme system) |
-| **Application Engine** | Single master script `js/app.js` (Unified router, state, crypto, and studio engines) |
-| **PDF Engineering** | `vendor/pdf-lib.min.js`, `vendor/pdf.min.js`, `vendor/pdf.worker.min.js` |
-| **Vision & Neural OCR** | `vendor/tesseract.min.js` (Client-side WebAssembly OCR engine) |
-| **Image & Format Engine** | `vendor/heic2any.min.js` (Apple HEIC decoder), HTML5 Canvas 2D |
-| **Packaging & Export** | `vendor/jszip.min.js`, `vendor/jspdf.umd.min.js`, `vendor/html2canvas.min.js`, `vendor/qrcode.min.js` |
-| **Iconography** | `vendor/lucide.min.js` (Bundled locally) |
+| **Core** | Pure HTML5, CSS3, Vanilla JavaScript (no build step required) |
+| **Styling & Logic** | `css/style.css`, `js/app.js`, `js/extra-studios.js`, `js/bulk-processor.js`, `js/upi-widget.js` |
+| **PDF Processing** | `vendor/pdf-lib.min.js`, `vendor/pdf.min.js`, `vendor/pdf.worker.min.js` |
+| **Office & Documents** | `vendor/mammoth.browser.min.js` |
+| **OCR & Vision** | `vendor/tesseract.min.js` |
+| **Images & Export** | `vendor/heic2any.min.js`, `vendor/jszip.min.js`, `vendor/jspdf.umd.min.js`, `vendor/html2canvas.min.js`, `vendor/qrcode.min.js`, HTML5 Canvas 2D |
+| **Icons** | `vendor/lucide.min.js` |
+| **CI/CD** | GitHub Actions syntax checks (`node -c`) & GitHub Pages deployment |
 
 ---
 
-## 👨‍💻 Author & Lead Architect
+## 💻 Local Development
 
-**Docuvate** is designed and engineered by **[Raj Kishor Mahapatra](https://itsrkmahapatra.qzz.io/)**.  
+Docuvate is a static site with zero build dependencies. Clone and serve it locally with any static HTTP server:
+
+```bash
+git clone https://github.com/itsrkmahapatra/Docuvate.git
+cd Docuvate
+# Using Python
+python -m http.server 8000
+# Or using Node.js
+npx serve .
+```
+
+Then open `http://localhost:8000` in your browser.
+
+---
+
+## 📚 Project Links
+
+* **Contributing Guide:** [CONTRIBUTING.md](CONTRIBUTING.md)
+* **Code of Conduct:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+* **Security Policy:** [SECURITY.md](SECURITY.md)
+* **License:** [MIT License](LICENSE)
+* **Terms & Conditions:** [terms.html](terms.html)
+* **Disclaimers:** [disclaimer.html](disclaimer.html)
+
+---
+
+## 👨‍💻 Author
+
+**Docuvate** is designed and maintained by **[Raj Kishor Mahapatra](https://itsrkmahapatra.qzz.io/)**.  
 Licensed under the [MIT License](LICENSE).
