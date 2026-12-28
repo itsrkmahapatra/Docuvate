@@ -84,34 +84,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What makes Docuvate different from iLovePDF, Smallpdf, and Adobe Acrobat Web?",
+            "name": "What makes Docuvate different from other document and AI tools?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Unlike iLovePDF, Smallpdf, and other cloud-based tools that upload your confidential files to remote servers, Docuvate executes 100% of all PDF and image processing tasks locally inside your browser's RAM sandbox. Zero bytes ever leave your device."
+              "text": "Traditional PDF and image websites upload your documents to remote backend servers. Docuvate processes all PDF and photo edits locally in your browser memory with no uploads, no Docuvate backend storage, and no ads. For AI image generation, your browser connects directly to Pollinations AI with no API key required."
             }
           },
           {
             "@type": "Question",
-            "name": "Is Docuvate completely free to use?",
+            "name": "Is Docuvate completely free and open source?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes! Docuvate is 100% free and open-source under the MIT license. There are no daily usage limits, no paywalls, and no hidden subscriptions."
+              "text": "Yes! Docuvate is 100% free and open source under the MIT license, with no daily limits, paywalls, or account sign-ups. The AI Image Generator uses Pollinations AI's free anonymous tier, which may apply a short rate-limit cooldown between consecutive generations."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I use Docuvate offline without an internet connection?",
+            "name": "Can I use Docuvate offline?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes! Docuvate is an installable Progressive Web App (PWA). All core PDF and image editing libraries are bundled locally, so once loaded you can use those studios offline. Note that online-powered features like the AI Image Generator (Pollinations AI) and e-District Certificate Downloader require an internet connection."
+              "text": "Yes for all core PDF, image editing, QR, and barcode studios! Docuvate is an installable Progressive Web App (PWA) with locally bundled libraries. Online-powered tools—specifically the AI Image Generator (Pollinations AI) and Odisha e-District Certificate Downloader—require an internet connection."
             }
           },
           {
             "@type": "Question",
-            "name": "How does Docuvate prove that no files are uploaded to the cloud?",
+            "name": "How does privacy work with local tools vs. AI image generation?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Docuvate includes an active Live Network Auditor in the header. You can click the Live Audit badge at any time to inspect network telemetry, confirming 0.00 KB uploaded and verified client-side WebCrypto SHA-256 calculation."
+              "text": "Core PDF and image editing tools run strictly in local browser memory with zero file uploads, and you can inspect local operation counts and WebCrypto SHA-256 checksums via the Live Audit badge. For the AI Image Generator, your text prompt is sent directly from your browser to Pollinations AI, while format conversion (PNG, JPG, WebP) and session previews stay locally in your browser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an API key or account for the AI Image Generator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No! Docuvate's AI Image Generator uses Pollinations AI's public no-key image endpoint directly from your browser, so you can generate images right away with no login or API token."
             }
           }
         ]
@@ -959,20 +967,20 @@
     <!-- Feature Highlights Grid -->
     <div class="seo-features-grid">
       <div class="seo-feature-box">
-        <h4 class="seo-feature-title"><i data-lucide="cpu" style="width:18px; height:18px; color:var(--pdf-accent);"></i> WebAssembly Core</h4>
-        <p class="seo-feature-desc">Engineered with local compiled C/C++ and JavaScript engines running at native execution speed directly inside your browser.</p>
+        <h4 class="seo-feature-title"><i data-lucide="cpu" style="width:18px; height:18px; color:var(--pdf-accent);"></i> Local Browser Processing</h4>
+        <p class="seo-feature-desc">Locally bundled PDF, OCR, and Canvas engines (PDF-Lib, PDF.js, Tesseract.js) run file edits directly inside your browser with no upload wait.</p>
       </div>
       <div class="seo-feature-box">
-        <h4 class="seo-feature-title"><i data-lucide="shield" style="width:18px; height:18px; color:var(--pdf-accent);"></i> WebCrypto Cryptography</h4>
-        <p class="seo-feature-desc">Hardware-accelerated SHA-256 integrity hashing and client-side password protection keeping your sensitive files safe.</p>
+        <h4 class="seo-feature-title"><i data-lucide="shield" style="width:18px; height:18px; color:var(--pdf-accent);"></i> WebCrypto Integrity & Security</h4>
+        <p class="seo-feature-desc">Client-side SHA-256 checksums and local password protection help verify and safeguard your sensitive documents directly on your device.</p>
       </div>
       <div class="seo-feature-box">
-        <h4 class="seo-feature-title"><i data-lucide="zap" style="width:18px; height:18px; color:var(--pdf-accent);"></i> Zero Server Latency</h4>
-        <p class="seo-feature-desc">Files never upload through slow internet connections. Processing begins and finishes instantaneously in local RAM.</p>
+        <h4 class="seo-feature-title"><i data-lucide="sparkles" style="width:18px; height:18px; color:var(--ai-accent);"></i> Direct No-Key AI Studio</h4>
+        <p class="seo-feature-desc">Generate AI artwork directly from your browser via Pollinations AI with no API key or login, then convert and export locally as PNG, JPG, or WebP.</p>
       </div>
       <div class="seo-feature-box">
         <h4 class="seo-feature-title"><i data-lucide="award" style="width:18px; height:18px; color:var(--pdf-accent);"></i> Open Source & Free Forever</h4>
-        <p class="seo-feature-desc">Licensed under the MIT license. Designed and engineered with passion by Raj Kishor Mahapatra for the global web community.</p>
+        <p class="seo-feature-desc">Licensed under the MIT license. Designed and maintained by Raj Kishor Mahapatra with zero Docuvate backend storage, ads, or paywalls.</p>
       </div>
     </div>
 
@@ -980,46 +988,56 @@
     <div class="seo-faq-wrap" id="faq">
       <div style="text-align:center; margin-bottom:2rem;">
         <h3 style="font-size:1.5rem; font-weight:800; color:var(--text-main);">Frequently Asked Questions</h3>
-        <p style="font-size:0.875rem; color:var(--text-muted);">Learn more about Docuvate's client-side private workstation technology</p>
+        <p style="font-size:0.875rem; color:var(--text-muted);">Learn how Docuvate combines local browser privacy with direct no-key AI tools</p>
       </div>
 
       <div class="seo-faq-item active">
         <button class="seo-faq-trigger">
-          <span>What makes Docuvate different from other document tools?</span>
+          <span>What makes Docuvate different from other document and AI tools?</span>
           <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
         </button>
         <div class="seo-faq-body">
-          Traditional document tools like iLovePDF, Smallpdf, and online converters upload your files across the internet to their backend servers. Docuvate operates 100% locally in your browser's RAM memory using WebAssembly, HTML5 Canvas, and WebCrypto. Your sensitive files never leave your computer or phone.
+          Traditional PDF and image websites upload your documents to remote backend servers. Docuvate processes all PDF and photo edits locally in your browser memory—no uploads, no Docuvate backend storage, and no ads. For AI image generation, your browser connects directly to Pollinations AI with no API key required.
         </div>
       </div>
 
       <div class="seo-faq-item">
         <button class="seo-faq-trigger">
-          <span>Is Docuvate completely free to use?</span>
+          <span>Is Docuvate completely free and open source?</span>
           <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
         </button>
         <div class="seo-faq-body">
-          Yes! Docuvate is 100% free and open-source under the MIT license. There are no daily usage limits, no paywalls, and no hidden subscriptions.
+          Yes! Docuvate is 100% free and open source under the MIT license, with no daily limits, paywalls, or account sign-ups. The AI Image Generator uses Pollinations AI's free anonymous tier, which may apply a short rate-limit cooldown between consecutive generations.
         </div>
       </div>
 
       <div class="seo-faq-item">
         <button class="seo-faq-trigger">
-          <span>Can I use Docuvate offline in Airplane Mode?</span>
+          <span>Can I use Docuvate offline?</span>
           <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
         </button>
         <div class="seo-faq-body">
-          Yes! Docuvate is an installable Progressive Web App (PWA). All core PDF and image editing libraries are bundled locally, so once loaded you can use those studios offline. Note that online-powered tools like the AI Image Generator (Pollinations AI) and Odisha e-District Certificate Downloader require an internet connection.
+          Yes for all core PDF, image editing, QR, and barcode studios! Docuvate is an installable Progressive Web App (PWA) with locally bundled libraries. Online-powered tools—specifically the AI Image Generator (Pollinations AI) and Odisha e-District Certificate Downloader—require an internet connection.
         </div>
       </div>
 
       <div class="seo-faq-item">
         <button class="seo-faq-trigger">
-          <span>How does Docuvate prove that no files are uploaded to the cloud?</span>
+          <span>How does privacy work with local tools vs. AI image generation?</span>
           <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
         </button>
         <div class="seo-faq-body">
-          Docuvate includes an active Live Network Auditor in the header. You can click the Live Audit badge at any time to inspect network telemetry, confirming 0.00 KB uploaded and verified client-side WebCrypto SHA-256 calculation.
+          Core PDF and image editing tools run strictly in local browser memory with zero file uploads, and you can inspect local operation counts and WebCrypto SHA-256 checksums via the Live Audit badge. For the AI Image Generator, your text prompt is sent directly from your browser to Pollinations AI, while format conversion (PNG, JPG, WebP) and session previews stay locally in your browser.
+        </div>
+      </div>
+
+      <div class="seo-faq-item">
+        <button class="seo-faq-trigger">
+          <span>Do I need an API key or account for the AI Image Generator?</span>
+          <i data-lucide="chevron-down" class="seo-faq-chevron" style="width:18px; height:18px;"></i>
+        </button>
+        <div class="seo-faq-body">
+          No! Docuvate's AI Image Generator uses Pollinations AI's public no-key image endpoint directly from your browser, so you can generate images right away with no login or API token.
         </div>
       </div>
     </div>
