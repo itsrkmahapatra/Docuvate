@@ -38,11 +38,13 @@
         });
       }
 
-      // PWA Install Prompt
+      // PWA Install Prompt (only intercept when a custom install button is present)
       window.addEventListener('beforeinstallprompt', (e) => {
+        const installBtns = document.querySelectorAll('.btn-install-pwa');
+        if (installBtns.length === 0) return;
         e.preventDefault();
         window.deferredPrompt = e;
-        document.querySelectorAll('.btn-install-pwa').forEach(btn => {
+        installBtns.forEach(btn => {
           btn.style.display = 'inline-flex';
           btn.onclick = async () => {
             if (window.deferredPrompt) {
