@@ -1849,55 +1849,64 @@ button {
 
 .seo-content-section {
   max-width: 1140px;
-  margin: 4.5rem auto 3rem auto;
-  padding: 0 1.5rem;
+  width: 100%;
+  margin: clamp(2.5rem, 6vw, 4.5rem) auto 3rem auto;
+  padding: 0 clamp(0.9rem, 3vw, 1.5rem);
   font-family: inherit;
+  box-sizing: border-box;
 }
 
 .seo-header-block {
   text-align: center;
-  margin-bottom: 2.75rem;
+  margin-bottom: clamp(1.75rem, 4vw, 2.75rem);
 }
 
 .seo-kicker-badge {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
   gap: 0.4rem;
-  font-size: 0.75rem;
+  font-size: clamp(0.68rem, 2vw, 0.75rem);
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   padding: 0.35rem 0.85rem;
   border-radius: 9999px;
   background: rgba(225, 29, 72, 0.08);
   color: var(--pdf-accent);
   border: 1px solid rgba(225, 29, 72, 0.2);
   margin-bottom: 0.85rem;
+  max-width: 100%;
+  text-align: center;
+  line-height: 1.35;
 }
 
 .seo-main-title {
-  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  font-size: clamp(1.35rem, 4vw, 2.25rem);
   font-weight: 900;
   color: var(--text-main);
-  letter-spacing: -0.03em;
+  letter-spacing: -0.025em;
   line-height: 1.25;
   margin-bottom: 0.75rem;
+  overflow-wrap: break-word;
 }
 
 .seo-lead-text {
-  font-size: clamp(0.92rem, 1.5vw, 1.05rem);
+  font-size: clamp(0.88rem, 2.2vw, 1.05rem);
   color: var(--text-muted);
   max-width: 780px;
   margin: 0 auto;
   line-height: 1.65;
+  overflow-wrap: break-word;
 }
 
 /* 3-Step Visual Process Guide */
 .seo-steps-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
-  margin-bottom: 3.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: clamp(1rem, 2.5vw, 1.5rem);
+  margin-bottom: clamp(2rem, 5vw, 3.5rem);
 }
 
 .seo-step-card {
@@ -1962,32 +1971,46 @@ button {
   background: var(--bg-card);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
-  padding: 2rem;
-  margin-bottom: 3.5rem;
+  padding: clamp(1.1rem, 3vw, 2rem);
+  margin-bottom: clamp(2rem, 5vw, 3.5rem);
   box-shadow: var(--shadow-sm);
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.seo-table-scroll {
+  width: 100%;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 0.35rem;
 }
 
 .seo-comparison-table {
   width: 100%;
   border-collapse: collapse;
   text-align: left;
-  font-size: 0.9rem;
+  font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+  min-width: 680px;
 }
 
 .seo-comparison-table th {
-  padding: 1rem 1.25rem;
+  padding: clamp(0.65rem, 1.5vw, 1rem) clamp(0.65rem, 1.5vw, 1.1rem);
   font-weight: 800;
   color: var(--text-main);
   border-bottom: 2px solid var(--border-light);
-  white-space: nowrap;
+  white-space: normal;
+  line-height: 1.3;
+  vertical-align: bottom;
 }
 
 .seo-comparison-table td {
-  padding: 1rem 1.25rem;
+  padding: clamp(0.65rem, 1.5vw, 0.95rem) clamp(0.65rem, 1.5vw, 1.1rem);
   border-bottom: 1px solid var(--border-light);
   color: var(--text-muted);
-  white-space: nowrap;
+  white-space: normal;
+  line-height: 1.4;
+  vertical-align: middle;
 }
 
 .seo-comparison-table tbody tr:hover td {
@@ -2019,37 +2042,47 @@ button {
 /* Feature Grid */
 .seo-features-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 1.5rem;
-  margin-bottom: 3.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: clamp(0.9rem, 2.2vw, 1.5rem);
+  margin-bottom: clamp(2rem, 5vw, 3.5rem);
+  width: 100%;
 }
 
 .seo-feature-box {
   background: var(--bg-card);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-md);
-  padding: 1.5rem;
+  padding: clamp(1.1rem, 2.5vw, 1.5rem);
+  min-width: 0;
 }
 
 .seo-feature-title {
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  font-size: 1rem;
+  font-size: clamp(0.95rem, 1.8vw, 1rem);
   font-weight: 800;
   color: var(--text-main);
   margin-bottom: 0.5rem;
+  line-height: 1.3;
+}
+
+.seo-feature-title svg,
+.seo-feature-title i {
+  flex-shrink: 0;
 }
 
 .seo-feature-desc {
-  font-size: 0.86rem;
+  font-size: clamp(0.84rem, 1.6vw, 0.88rem);
   color: var(--text-muted);
   line-height: 1.6;
+  overflow-wrap: break-word;
 }
 
 /* Interactive FAQ Accordion */
 .seo-faq-wrap {
-  margin-bottom: 4rem;
+  margin-bottom: clamp(2.25rem, 5vw, 4rem);
+  width: 100%;
 }
 
 .seo-faq-item {
@@ -2113,7 +2146,7 @@ button {
 }
 
 .seo-faq-item.active .seo-faq-body {
-  max-height: 500px;
+  max-height: 1000px;
   padding: 0 1.5rem 1.35rem 1.5rem;
 }
 
@@ -3101,15 +3134,6 @@ video {
 
 .pdf-pages-grid {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 118px), 1fr));
-}
-
-.seo-comparison-wrap {
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-}
-
-.seo-comparison-table {
-  min-width: 640px;
 }
 
 /* Site Footer Polish */
