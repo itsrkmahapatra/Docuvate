@@ -157,6 +157,8 @@
 
   <!-- Single Master JS Engine -->
   <script src="js/app.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="compress-pdf">
 
@@ -256,7 +258,7 @@
           <span class="format-pill">Govt Forms</span>
           <span class="format-pill">Zero Uploads</span>
         </div>
-        <input type="file" id="compressFileInput" accept=".pdf" style="display:none;">
+        <input type="file" id="compressFileInput" accept=".pdf" style="display:none;" multiple>
       </div>
 
       <!-- Active Stage -->

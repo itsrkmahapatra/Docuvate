@@ -35,6 +35,8 @@
   <script src="vendor/lucide.min.js" defer></script>
   <script src="js/app.js" defer></script>
   <script src="js/extra-studios.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="meme-generator">
 
@@ -79,7 +81,7 @@
   <main class="studio-workbench">
     <aside class="studio-sidebar">
       <div class="studio-section-title"><i data-lucide="smile" style="width:14px;height:14px;"></i><span>Meme Text</span></div>
-      <div id="memeDropzone" class="dropzone-unified" style="padding:1rem;flex:0;"><span style="font-size:0.82rem;font-weight:700;">Upload Meme Template</span><input type="file" id="memeFileInput" accept="image/*" style="display:none;"></div>
+      <div id="memeDropzone" class="dropzone-unified" style="padding:1rem;flex:0;"><span style="font-size:0.82rem;font-weight:700;">Upload Meme Template</span><input type="file" id="memeFileInput" accept="image/*" style="display:none;" multiple></div>
       <div class="control-item"><label>Top Text</label><input type="text" id="memeTopText" value="WHEN IT WORKS"></div>
       <div class="control-item"><label>Bottom Text</label><input type="text" id="memeBottomText" value="ON THE FIRST TRY"></div>
       <div class="control-row"><div class="control-item"><label>Size</label><input type="number" id="memeFontSize" value="48" min="18" max="96"></div><div class="control-item"><label>Color</label><input type="color" id="memeTextColor" value="#ffffff" style="height:40px;padding:2px;"></div></div>

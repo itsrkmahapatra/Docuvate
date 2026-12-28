@@ -145,6 +145,7 @@
 
   <!-- Single Master JS Engine -->
   <script src="js/app.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="pdf-to-image">
 
@@ -243,7 +244,7 @@
           <span class="format-pill">300 DPI</span>
           <span class="format-pill">ZIP Batch</span>
         </div>
-        <input type="file" id="pdfToImageFileInput" accept=".pdf" style="display:none;">
+        <input type="file" id="pdfToImageFileInput" accept=".pdf" style="display:none;" multiple>
       </div>
 
       <!-- Active Stage -->

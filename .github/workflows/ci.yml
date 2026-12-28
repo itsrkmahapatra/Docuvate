@@ -23,6 +23,7 @@ jobs:
           echo "Checking JavaScript syntax..."
           node -c js/app.js
           node -c js/extra-studios.js
+          node -c js/bulk-processor.js
           node -c js/upi-widget.js
           node -c sw.js
 

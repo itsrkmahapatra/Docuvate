@@ -36,6 +36,8 @@
   <script src="vendor/pdf.min.js" defer></script>
   <script src="js/app.js" defer></script>
   <script src="js/extra-studios.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="pdf-to-excel">
 
@@ -84,7 +86,7 @@
       <button id="btnPdfToExcel" class="btn-primary-action" style="width:100%;justify-content:center;background:var(--convert-gradient);"><i data-lucide="download" style="width:18px;height:18px;"></i><span>Download CSV (Excel)</span></button>
     </aside>
     <section class="studio-stage">
-      <div class="dropzone-unified" id="p2xDropzone"><div class="dropzone-icon" style="color:var(--convert-accent);"><i data-lucide="table" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop PDF to Extract Spreadsheet</h2><p class="dropzone-subtitle">Preview extracted CSV rows before downloading.</p><input type="file" id="p2xFileInput" accept=".pdf" style="display:none;"></div>
+      <div class="dropzone-unified" id="p2xDropzone"><div class="dropzone-icon" style="color:var(--convert-accent);"><i data-lucide="table" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop PDF to Extract Spreadsheet</h2><p class="dropzone-subtitle">Preview extracted CSV rows before downloading.</p><input type="file" id="p2xFileInput" accept=".pdf" style="display:none;" multiple></div>
       <div id="p2xActiveStage" class="stage-active-container"><div class="stage-top-meta"><strong id="p2xFileName">document.pdf</strong></div><textarea id="p2xPreview" rows="18" style="width:100%;background:var(--bg-subtle);color:var(--text-main);border:1px solid var(--border-light);border-radius:8px;padding:1rem;font-family:monospace;font-size:0.8rem;"></textarea></div>
     </section>
   </main>

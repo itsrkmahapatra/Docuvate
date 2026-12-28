@@ -38,6 +38,8 @@
   <script src="vendor/jspdf.umd.min.js" defer></script>
   <script src="js/app.js" defer></script>
   <script src="js/extra-studios.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="word-to-pdf">
 
@@ -86,7 +88,7 @@
       <button id="btnWordToPdf" class="btn-primary-action" style="width:100%;justify-content:center;background:var(--convert-gradient);"><i data-lucide="download" style="width:18px;height:18px;"></i><span>Download PDF</span></button>
     </aside>
     <section class="studio-stage">
-      <div class="dropzone-unified" id="wordDropzone"><div class="dropzone-icon" style="color:var(--convert-accent);"><i data-lucide="file-text" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop DOCX or TXT File</h2><p class="dropzone-subtitle">Processed 100% locally in browser memory.</p><input type="file" id="wordFileInput" accept=".docx,.txt" style="display:none;"></div>
+      <div class="dropzone-unified" id="wordDropzone"><div class="dropzone-icon" style="color:var(--convert-accent);"><i data-lucide="file-text" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop DOCX or TXT File</h2><p class="dropzone-subtitle">Processed 100% locally in browser memory.</p><input type="file" id="wordFileInput" accept=".docx,.txt" style="display:none;" multiple></div>
       <div id="wordActiveStage" class="stage-active-container"><div class="stage-top-meta"><strong id="wordFileName">document.docx</strong></div><div id="wordPreviewBox" style="background:#fff;color:#0f172a;padding:2rem;border-radius:8px;max-height:520px;overflow:auto;border:1px solid var(--border-light);"></div></div>
     </section>
   </main>

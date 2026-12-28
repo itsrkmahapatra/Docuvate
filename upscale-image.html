@@ -35,6 +35,8 @@
   <script src="vendor/lucide.min.js" defer></script>
   <script src="js/app.js" defer></script>
   <script src="js/extra-studios.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="upscale-image">
 
@@ -84,7 +86,7 @@
       <button id="btnUpscaleExport" class="btn-primary-action" style="width:100%;justify-content:center;background:var(--image-gradient);"><i data-lucide="download" style="width:18px;height:18px;"></i><span>Upscale &amp; Download PNG</span></button>
     </aside>
     <section class="studio-stage">
-      <div class="dropzone-unified" id="upscaleDropzone"><div class="dropzone-icon" style="color:var(--image-accent);"><i data-lucide="maximize-2" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop Image to Upscale</h2><p class="dropzone-subtitle">High-quality local enlargement with edge sharpening.</p><input type="file" id="upscaleFileInput" accept="image/*" style="display:none;"></div>
+      <div class="dropzone-unified" id="upscaleDropzone"><div class="dropzone-icon" style="color:var(--image-accent);"><i data-lucide="maximize-2" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop Image to Upscale</h2><p class="dropzone-subtitle">High-quality local enlargement with edge sharpening.</p><input type="file" id="upscaleFileInput" accept="image/*" style="display:none;" multiple></div>
       <div id="upscaleActiveStage" class="stage-active-container"><div class="stage-top-meta"><strong id="upscaleMeta">Image Loaded</strong></div><div style="text-align:center;background:var(--bg-subtle);padding:1rem;border-radius:8px;"><img id="upscalePreview" alt="Preview" style="max-width:100%;max-height:460px;object-fit:contain;border-radius:6px;"></div></div>
     </section>
   </main>

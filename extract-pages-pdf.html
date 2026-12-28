@@ -97,6 +97,8 @@
 
   <!-- Master JS Engine -->
   <script src="js/app.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="extract-pages-pdf">
 
@@ -186,7 +188,7 @@
           <span class="dropzone-privacy-pill">
             <i data-lucide="shield-check" style="width: 12px; height: 12px;"></i> 100% Local RAM Processing
           </span>
-          <input type="file" id="extractPagesFileInput" accept=".pdf" style="display: none;">
+          <input type="file" id="extractPagesFileInput" accept=".pdf" style="display: none;" multiple>
         </div>
       </div>
 

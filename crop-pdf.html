@@ -36,6 +36,8 @@
   <script src="vendor/pdf-lib.min.js" defer></script>
   <script src="js/app.js" defer></script>
   <script src="js/extra-studios.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="crop-pdf">
 
@@ -85,7 +87,7 @@
       <button id="btnCropPdf" class="btn-primary-action" style="width:100%;justify-content:center;background:var(--image-gradient);"><i data-lucide="download" style="width:18px;height:18px;"></i><span>Crop &amp; Download PDF</span></button>
     </aside>
     <section class="studio-stage">
-      <div class="dropzone-unified" id="cropPdfDropzone"><div class="dropzone-icon" style="color:var(--image-accent);"><i data-lucide="crop" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop PDF to Trim Margins</h2><p class="dropzone-subtitle">Set Top, Bottom, Left, and Right margins (in points) on the left.</p><input type="file" id="cropPdfFileInput" accept=".pdf" style="display:none;"></div>
+      <div class="dropzone-unified" id="cropPdfDropzone"><div class="dropzone-icon" style="color:var(--image-accent);"><i data-lucide="crop" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop PDF to Trim Margins</h2><p class="dropzone-subtitle">Set Top, Bottom, Left, and Right margins (in points) on the left.</p><input type="file" id="cropPdfFileInput" accept=".pdf" style="display:none;" multiple></div>
       <div id="cropPdfActiveStage" class="stage-active-container"><div class="stage-top-meta"><strong id="cropPdfFileName">document.pdf</strong></div><p style="color:var(--text-muted);">Ready to crop every page and export.</p></div>
     </section>
   </main>

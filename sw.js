@@ -6,7 +6,7 @@
  * ============================================================================
  */
 
-const CACHE_NAME = 'docuvate-v4.0.0-enterprise';
+const CACHE_NAME = 'docuvate-v4.1.0-enterprise';
 
 const STATIC_ASSETS = [
   './',
@@ -74,6 +74,7 @@ const STATIC_ASSETS = [
   './css/style.css',
   './js/app.js',
   './js/extra-studios.js',
+  './js/bulk-processor.js',
   './js/upi-widget.js',
   './vendor/lucide.min.js',
   './vendor/pdf-lib.min.js',

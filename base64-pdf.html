@@ -96,6 +96,8 @@
 
   <!-- Master JS Engine -->
   <script src="js/app.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="base64-pdf">
 
@@ -175,7 +177,7 @@
             </div>
             <h3>Drop Any File to Encode to Base64</h3>
             <p>PDF, images, or documents encoded instantly in browser RAM</p>
-            <input type="file" id="base64EncodeFileInput" style="display: none;">
+            <input type="file" id="base64EncodeFileInput" style="display: none;" multiple>
           </div>
         </div>
 

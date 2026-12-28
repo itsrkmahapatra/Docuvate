@@ -37,6 +37,8 @@
   <script src="vendor/pdf-lib.min.js" defer></script>
   <script src="js/app.js" defer></script>
   <script src="js/extra-studios.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="unlock-pdf">
 
@@ -85,7 +87,7 @@
       <button id="btnUnlockPdf" class="btn-primary-action" style="width:100%;justify-content:center;background:var(--pdf-gradient);"><i data-lucide="unlock" style="width:18px;height:18px;"></i><span>Unlock &amp; Download</span></button>
     </aside>
     <section class="studio-stage">
-      <div class="dropzone-unified" id="unlockDropzone"><div class="dropzone-icon" style="color:var(--pdf-accent);"><i data-lucide="unlock" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop Protected PDF</h2><p class="dropzone-subtitle">Enter the known password to export an unlocked copy locally.</p><input type="file" id="unlockFileInput" accept=".pdf" style="display:none;"></div>
+      <div class="dropzone-unified" id="unlockDropzone"><div class="dropzone-icon" style="color:var(--pdf-accent);"><i data-lucide="unlock" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop Protected PDF</h2><p class="dropzone-subtitle">Enter the known password to export an unlocked copy locally.</p><input type="file" id="unlockFileInput" accept=".pdf" style="display:none;" multiple></div>
       <div id="unlockActiveStage" class="stage-active-container"><div class="stage-top-meta"><strong id="unlockFileName">protected.pdf</strong></div><p style="color:var(--text-muted);">Enter the password on the left and click Unlock &amp; Download.</p></div>
     </section>
   </main>

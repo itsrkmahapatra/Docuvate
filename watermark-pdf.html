@@ -118,6 +118,8 @@
 
   <!-- Single Master JS Engine -->
   <script src="js/app.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="watermark-pdf">
 
@@ -249,7 +251,7 @@
         <p class="dropzone-text">Drop your PDF file here to apply watermark</p>
         <span class="dropzone-sub">Supports single or multi-page documents • 100% Private</span>
         <button class="btn-browse-file" onclick="document.getElementById('watermarkFileInput').click()">Browse Local File</button>
-        <input type="file" id="watermarkFileInput" accept="application/pdf" style="display:none;">
+        <input type="file" id="watermarkFileInput" accept="application/pdf" style="display:none;" multiple>
       </div>
 
       <!-- Active Stage -->

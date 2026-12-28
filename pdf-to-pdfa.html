@@ -36,6 +36,8 @@
   <script src="vendor/pdf-lib.min.js" defer></script>
   <script src="js/app.js" defer></script>
   <script src="js/extra-studios.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="pdf-to-pdfa">
 
@@ -84,7 +86,7 @@
       <button id="btnPdfToPdfa" class="btn-primary-action" style="width:100%;justify-content:center;background:var(--convert-gradient);"><i data-lucide="download" style="width:18px;height:18px;"></i><span>Export PDF/A</span></button>
     </aside>
     <section class="studio-stage">
-      <div class="dropzone-unified" id="pdfaDropzone"><div class="dropzone-icon" style="color:var(--convert-accent);"><i data-lucide="archive" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop PDF for Archival Export</h2><p class="dropzone-subtitle">Rebuild clean archival structure in browser RAM.</p><input type="file" id="pdfaFileInput" accept=".pdf" style="display:none;"></div>
+      <div class="dropzone-unified" id="pdfaDropzone"><div class="dropzone-icon" style="color:var(--convert-accent);"><i data-lucide="archive" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop PDF for Archival Export</h2><p class="dropzone-subtitle">Rebuild clean archival structure in browser RAM.</p><input type="file" id="pdfaFileInput" accept=".pdf" style="display:none;" multiple></div>
       <div id="pdfaActiveStage" class="stage-active-container"><div class="stage-top-meta"><strong id="pdfaFileName">document.pdf</strong></div><p style="color:var(--text-muted);">Ready to rebuild and export as PDF/A-friendly file.</p></div>
     </section>
   </main>

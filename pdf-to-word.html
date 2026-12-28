@@ -36,6 +36,8 @@
   <script src="vendor/pdf.min.js" defer></script>
   <script src="js/app.js" defer></script>
   <script src="js/extra-studios.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="pdf-to-word">
 
@@ -84,7 +86,7 @@
       <button id="btnPdfToWord" class="btn-primary-action" style="width:100%;justify-content:center;background:var(--convert-gradient);"><i data-lucide="download" style="width:18px;height:18px;"></i><span>Download Word (.doc)</span></button>
     </aside>
     <section class="studio-stage">
-      <div class="dropzone-unified" id="p2wDropzone"><div class="dropzone-icon" style="color:var(--convert-accent);"><i data-lucide="file-text" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop PDF to Convert to Word</h2><p class="dropzone-subtitle">Preview extracted text and download editable .doc file.</p><input type="file" id="p2wFileInput" accept=".pdf" style="display:none;"></div>
+      <div class="dropzone-unified" id="p2wDropzone"><div class="dropzone-icon" style="color:var(--convert-accent);"><i data-lucide="file-text" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop PDF to Convert to Word</h2><p class="dropzone-subtitle">Preview extracted text and download editable .doc file.</p><input type="file" id="p2wFileInput" accept=".pdf" style="display:none;" multiple></div>
       <div id="p2wActiveStage" class="stage-active-container"><div class="stage-top-meta"><strong id="p2wFileName">document.pdf</strong></div><textarea id="pdfToWordPreview" rows="18" style="width:100%;background:var(--bg-subtle);color:var(--text-main);border:1px solid var(--border-light);border-radius:8px;padding:1rem;font-family:monospace;font-size:0.82rem;"></textarea></div>
     </section>
   </main>

@@ -35,6 +35,8 @@
   <script src="vendor/lucide.min.js" defer></script>
   <script src="js/app.js" defer></script>
   <script src="js/extra-studios.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="remove-background">
 
@@ -85,7 +87,7 @@
       <button id="btnRmbgDownload" class="btn-primary-action" style="width:100%;justify-content:center;background:var(--image-gradient);"><i data-lucide="download" style="width:18px;height:18px;"></i><span>Download Transparent PNG</span></button>
     </aside>
     <section class="studio-stage">
-      <div class="dropzone-unified" id="rmbgDropzone"><div class="dropzone-icon" style="color:var(--image-accent);"><i data-lucide="eraser" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop Image to Remove Background</h2><p class="dropzone-subtitle">Click any background pixel on the image to sample its color.</p><input type="file" id="rmbgFileInput" accept="image/*" style="display:none;"></div>
+      <div class="dropzone-unified" id="rmbgDropzone"><div class="dropzone-icon" style="color:var(--image-accent);"><i data-lucide="eraser" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop Image to Remove Background</h2><p class="dropzone-subtitle">Click any background pixel on the image to sample its color.</p><input type="file" id="rmbgFileInput" accept="image/*" style="display:none;" multiple></div>
       <div id="rmbgActiveStage" class="stage-active-container"><div style="text-align:center;background:repeating-conic-gradient(#cbd5e1 0% 25%, transparent 0% 50%) 50% / 20px 20px;padding:1rem;border-radius:8px;overflow:auto;"><canvas id="rmbgCanvas" style="max-width:100%;height:auto;cursor:crosshair;"></canvas></div></div>
     </section>
   </main>

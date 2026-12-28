@@ -35,6 +35,8 @@
   <script src="vendor/lucide.min.js" defer></script>
   <script src="js/app.js" defer></script>
   <script src="js/extra-studios.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="rotate-image">
 
@@ -88,7 +90,7 @@
       <button id="btnRotDownload" class="btn-primary-action" style="width:100%;justify-content:center;background:var(--image-gradient);"><i data-lucide="download" style="width:18px;height:18px;"></i><span>Download PNG</span></button>
     </aside>
     <section class="studio-stage">
-      <div class="dropzone-unified" id="rotImgDropzone"><div class="dropzone-icon" style="color:var(--image-accent);"><i data-lucide="rotate-cw" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop Image to Rotate or Flip</h2><p class="dropzone-subtitle">Instant lossless canvas transforms in browser memory.</p><input type="file" id="rotImgFileInput" accept="image/*" style="display:none;"></div>
+      <div class="dropzone-unified" id="rotImgDropzone"><div class="dropzone-icon" style="color:var(--image-accent);"><i data-lucide="rotate-cw" style="width:32px;height:32px;"></i></div><h2 class="dropzone-title">Drop Image to Rotate or Flip</h2><p class="dropzone-subtitle">Instant lossless canvas transforms in browser memory.</p><input type="file" id="rotImgFileInput" accept="image/*" style="display:none;" multiple></div>
       <div id="rotImgActiveStage" class="stage-active-container"><div style="text-align:center;background:var(--bg-subtle);padding:1rem;border-radius:8px;"><canvas id="rotImgCanvas" style="max-width:100%;max-height:500px;object-fit:contain;border-radius:6px;"></canvas></div></div>
     </section>
   </main>

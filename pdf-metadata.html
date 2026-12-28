@@ -97,6 +97,8 @@
 
   <!-- Single Master JS Engine -->
   <script src="js/app.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 <body data-page="pdf-metadata">
 
@@ -198,7 +200,7 @@
         <p class="dropzone-text">Drop your PDF file here to inspect and sanitize metadata</p>
         <span class="dropzone-sub">Eliminates tracking tags, author names, and software traces • 100% Private</span>
         <button class="btn-browse-file" onclick="document.getElementById('metadataFileInput').click()">Browse Local File</button>
-        <input type="file" id="metadataFileInput" accept="application/pdf" style="display:none;">
+        <input type="file" id="metadataFileInput" accept="application/pdf" style="display:none;" multiple>
       </div>
 
       <!-- Active Stage -->

@@ -143,6 +143,8 @@
 
   <!-- Single Master JS Engine -->
   <script src="js/app.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 
 <body data-page="protect-pdf">
@@ -241,7 +243,7 @@
           <span class="format-pill">Password Encrypt</span>
           <span class="format-pill">100% Private</span>
         </div>
-        <input type="file" id="protectFileInput" accept=".pdf" style="display:none;">
+        <input type="file" id="protectFileInput" accept=".pdf" style="display:none;" multiple>
       </div>
 
       <!-- Active Stage -->

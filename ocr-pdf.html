@@ -142,6 +142,8 @@
 
   <!-- Single Master JS Engine -->
   <script src="js/app.js" defer></script>
+  <script src="vendor/jszip.min.js" defer></script>
+  <script src="js/bulk-processor.js" defer></script>
 </head>
 
 <body data-page="ocr-pdf">
@@ -253,7 +255,7 @@
           <span class="format-pill">PDF</span>
           <span class="format-pill">Local OCR</span>
         </div>
-        <input type="file" id="ocrFileInput" accept=".pdf,image/*" style="display:none;">
+        <input type="file" id="ocrFileInput" accept=".pdf,image/*" style="display:none;" multiple>
       </div>
 
       <!-- Active Stage -->
