@@ -6,7 +6,7 @@
  * ============================================================================
  */
 
-const CACHE_NAME = 'docuvate-v3.7.0-enterprise';
+const CACHE_NAME = 'docuvate-v3.8.0-enterprise';
 
 const STATIC_ASSETS = [
   './',
@@ -27,7 +27,6 @@ const STATIC_ASSETS = [
   './convert-image.html',
   './ai-image-generator.html',
   './certificate-downloader.html',
-  './certificate-disclaimer.html',
   './watermark-pdf.html',
   './page-numbers-pdf.html',
   './qr-code.html',
