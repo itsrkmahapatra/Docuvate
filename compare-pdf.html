@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compare PDF - Docuvate</title>
+  <meta name="description" content="Compare two PDF documents visually with pixel-diff highlighting locally.">
+  <meta name="author" content="Raj Kishor Mahapatra">
+  <link rel="canonical" href="https://itsrkmahapatra.github.io/Docuvate/compare-pdf.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Docuvate">
+  <meta property="og:url" content="https://itsrkmahapatra.github.io/Docuvate/compare-pdf.html">
+  <meta property="og:title" content="Compare PDF - Docuvate">
+  <meta property="og:description" content="Compare two PDF documents visually with pixel-diff highlighting locally.">
+  <meta property="og:image" content="https://itsrkmahapatra.github.io/Docuvate/assets/og-banner.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Compare PDF - Docuvate",
+    "url": "https://itsrkmahapatra.github.io/Docuvate/compare-pdf.html",
+    "description": "Compare two PDF documents visually with pixel-diff highlighting locally.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "All modern web browsers",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <link rel="icon" type="image/x-icon" href="logo.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#e11d48">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="css/style.css" as="style">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="vendor/lucide.min.js" defer></script>
+  <script src="vendor/pdf.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/extra-studios.js" defer></script>
+</head>
+<body data-page="compare-pdf">
+
+  <!-- Maintenance & New Tools Coming Soon Notice -->
+  <div class="maintenance-notice-banner" role="status" aria-live="polite">
+    <i data-lucide="sparkles" style="width: 14px; height: 14px; flex-shrink: 0;"></i>
+    <span><strong>Pardon the dust!</strong> We&#39;re currently performing scheduled maintenance to improve your experience &mdash; exciting new tools are coming soon. Thank you for your patience and support!</span>
+  </div>
+
+  <header class="privacy-banner">
+    <i data-lucide="shield-check" style="width: 14px; height: 14px; color:#10b981;"></i>
+    <span>100% Local Browser Processing • Zero File Uploads</span>
+    <button class="privacy-live-badge" onclick="window.Docuvate.Privacy.showAuditModal()">
+      <span class="privacy-pulse-dot"></span>
+      <span>Live Audit: 0 KB Leaked</span>
+    </button>
+  </header>
+
+  <nav class="site-navbar">
+    <a href="index.html" class="brand-logo">
+      <span class="brand-badge" style="background:var(--pdf-gradient);">Doc</span>uvate
+    </a>
+    <button class="btn-command-palette" aria-label="Open Command Palette (Ctrl+K)" title="Press Ctrl+K or ⌘K">
+      <i data-lucide="search" style="width: 14px; height: 14px;"></i>
+      <span>Search tools...</span>
+      <span class="cmd-kbd-shortcut">⌘K</span>
+    </button>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">All Tools</a>
+      <a href="merge-pdf.html" class="nav-link active" style="color:var(--pdf-accent);">PDF Tools</a>
+      <a href="image-resizer-kb.html" class="nav-link">Image Tools</a>
+      <button class="btn-theme-toggle" aria-label="Toggle Theme" title="Toggle Obsidian Dark / Light Mode">
+        <i data-lucide="moon" style="width: 16px; height: 16px;"></i>
+      </button>
+      <button class="btn-install-pwa" aria-label="Install Docuvate App">
+        <i data-lucide="download" style="width: 13px; height: 13px;"></i>
+        <span>Install App</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="studio-navbar-sub">
+    <div class="studio-breadcrumb">
+      <a href="index.html"><i data-lucide="arrow-left" style="width: 14px; height: 14px;"></i> All Tools</a>
+      <span>/</span>
+      <span>Compare PDF</span>
+    </div>
+    <div class="studio-title-badge">
+      <div class="tool-icon-wrapper" style="width:32px; height:32px; background:var(--pdf-gradient);">
+        <i data-lucide="git-compare" style="width: 18px; height: 18px;"></i>
+      </div>
+      <h1>Compare PDF</h1>
+    </div>
+    <div class="studio-status-pills">
+      <button class="btn-share-tool" title="Share this tool">
+        <i data-lucide="share-2" style="width:13px; height:13px;"></i>
+        <span>Share</span>
+      </button>
+      <div class="sha256-attest-badge" style="display:none;" title="Click to copy SHA-256 Hash">
+        <i data-lucide="shield-check" style="width:12px; height:12px;"></i> SHA-256 Ready
+      </div>
+    </div>
+  </div>
+
+  <main class="studio-workbench">
+    <aside class="studio-sidebar">
+      <div class="studio-section-title"><i data-lucide="git-compare" style="width:14px;height:14px;"></i><span>Compare PDFs</span></div>
+      <div id="compareDropA" class="dropzone-unified" style="padding:1rem;flex:0;"><strong id="compareLabelA" style="font-size:0.82rem;">Select PDF A (Original)</strong><input type="file" id="compareInputA" accept=".pdf" style="display:none;"></div>
+      <div id="compareDropB" class="dropzone-unified" style="padding:1rem;flex:0;"><strong id="compareLabelB" style="font-size:0.82rem;">Select PDF B (Modified)</strong><input type="file" id="compareInputB" accept=".pdf" style="display:none;"></div>
+      <button id="btnComparePdfs" class="btn-primary-action" style="width:100%;justify-content:center;background:var(--pdf-gradient);"><i data-lucide="git-compare" style="width:18px;height:18px;"></i><span>Compare Documents</span></button>
+    </aside>
+    <section class="studio-stage">
+      <div id="compareResultBox" style="display:none;flex-direction:column;gap:1rem;">
+        <div class="stage-top-meta"><strong id="compareResultText">Comparison Ready</strong></div>
+        <div style="overflow:auto;text-align:center;background:var(--bg-subtle);padding:1rem;border-radius:8px;"><canvas id="compareDiffCanvas" style="max-width:100%;height:auto;"></canvas></div>
+      </div>
+      <p style="color:var(--text-muted);font-size:0.88rem;margin:auto;text-align:center;">Upload PDF A and PDF B on the left, then click Compare Documents. Differences are highlighted in red.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img src="assets/developer.png" alt="Raj Kishor Mahapatra" class="dev-avatar" width="48" height="48" loading="lazy" decoding="async">
+    <p><strong>Docuvate</strong> • Engineered by <strong>Raj Kishor Mahapatra</strong></p>
+    <div class="footer-links">
+      <a href="index.html" class="footer-link">All Tools</a>
+      <a href="terms.html" class="footer-link">Terms &amp; Conditions</a>
+      <a href="disclaimer.html" class="footer-link">Disclaimers</a>
+    </div>
+  </footer>
+</body>
+</html>

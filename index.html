@@ -229,14 +229,19 @@
     <!-- Interactive Filter Controls -->
     <section class="catalog-controls">
       <div class="catalog-tabs">
-        <button class="catalog-tab active" data-category="all">All (30)</button>
-        <button class="catalog-tab" data-category="convert-to-pdf">Convert to PDF</button>
-        <button class="catalog-tab" data-category="convert-from-pdf">Convert from PDF</button>
+        <button class="catalog-tab active" data-category="all">All (46)</button>
         <button class="catalog-tab" data-category="organize-pdf">Organize PDF</button>
         <button class="catalog-tab" data-category="optimize-pdf">Optimize PDF</button>
+        <button class="catalog-tab" data-category="convert-to-pdf">Convert to PDF</button>
+        <button class="catalog-tab" data-category="convert-from-pdf">Convert from PDF</button>
         <button class="catalog-tab" data-category="edit-pdf">Edit PDF</button>
         <button class="catalog-tab" data-category="pdf-security">PDF security</button>
         <button class="catalog-tab" data-category="pdf-ai">PDF AI</button>
+        <button class="catalog-tab" data-category="img-optimize">Image: Optimize</button>
+        <button class="catalog-tab" data-category="img-create">Image: Create</button>
+        <button class="catalog-tab" data-category="img-modify">Image: Modify</button>
+        <button class="catalog-tab" data-category="img-convert">Image: Convert</button>
+        <button class="catalog-tab" data-category="img-security">Image: Security</button>
       </div>
 
       <div class="catalog-search-box">
@@ -247,131 +252,13 @@
 
     <!-- Studio Catalog Grid -->
     <section class="catalog-grid" id="catalogGrid">
-
-      <!-- ===== CONVERT TO PDF (5) ===== -->
-
-      <div class="tool-card" data-category="convert-to-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="file-plus" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-convert">Convert to PDF</span>
-        </div>
-        <h3 class="tool-title">Image to PDF</h3>
-        <p class="tool-desc">Convert JPG, PNG, WebP, or HEIC photos into a clean, formatted A4 PDF.</p>
-        <div class="tool-tags"><span class="tool-tag">Multi-Image</span><span class="tool-tag">A4</span><span class="tool-tag">Local</span></div>
-        <a href="image-to-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <div class="tool-card" data-category="convert-to-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="refresh-cw" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-convert">Convert to PDF</span>
-        </div>
-        <h3 class="tool-title">Convert Image</h3>
-        <p class="tool-desc">Convert between JPG, PNG, WebP, and Apple iPhone HEIC with quality controls.</p>
-        <div class="tool-tags"><span class="tool-tag">HEIC</span><span class="tool-tag">WebP / PNG</span><span class="tool-tag">Local</span></div>
-        <a href="convert-image.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <div class="tool-card" data-category="convert-to-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="user-check" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-convert">Convert to PDF</span>
-        </div>
-        <h3 class="tool-title">Passport Photo</h3>
-        <p class="tool-desc">Align portraits with ICAO biometric guides for India, US, Schengen, and exam IDs.</p>
-        <div class="tool-tags"><span class="tool-tag">Biometric</span><span class="tool-tag">ICAO</span><span class="tool-tag">Local</span></div>
-        <a href="passport-photo.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <div class="tool-card" data-category="convert-to-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="qr-code" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-convert">Convert to PDF</span>
-        </div>
-        <h3 class="tool-title">QR Code</h3>
-        <p class="tool-desc">Generate offline high-res QR codes for URLs, plain text, Wi-Fi, and UPI payments.</p>
-        <div class="tool-tags"><span class="tool-tag">UPI QR</span><span class="tool-tag">Wi-Fi</span><span class="tool-tag">Local</span></div>
-        <a href="qr-code.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <div class="tool-card" data-category="convert-to-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="barcode" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-convert">Convert to PDF</span>
-        </div>
-        <h3 class="tool-title">Barcode</h3>
-        <p class="tool-desc">Generate standard Code-128 shipping and retail barcodes offline with checksums.</p>
-        <div class="tool-tags"><span class="tool-tag">Code-128</span><span class="tool-tag">PNG</span><span class="tool-tag">Local</span></div>
-        <a href="barcode-generator.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <!-- ===== CONVERT FROM PDF (5) ===== -->
-
-      <div class="tool-card" data-category="convert-from-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="file-image" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-convert">Convert from PDF</span>
-        </div>
-        <h3 class="tool-title">PDF to Image</h3>
-        <p class="tool-desc">Convert PDF pages into crisp JPG or PNG images with 1-click batch ZIP export.</p>
-        <div class="tool-tags"><span class="tool-tag">JPG / PNG</span><span class="tool-tag">ZIP</span><span class="tool-tag">Local</span></div>
-        <a href="pdf-to-image.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <div class="tool-card" data-category="convert-from-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="file-text" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-convert">Convert from PDF</span>
-        </div>
-        <h3 class="tool-title">Extract Text</h3>
-        <p class="tool-desc">Convert digital PDF content into plain text with word count and .TXT export.</p>
-        <div class="tool-tags"><span class="tool-tag">PDF to TXT</span><span class="tool-tag">Copy</span><span class="tool-tag">Local</span></div>
-        <a href="extract-text-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <div class="tool-card" data-category="convert-from-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="image-down" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-convert">Convert from PDF</span>
-        </div>
-        <h3 class="tool-title">Extract Images</h3>
-        <p class="tool-desc">Extract embedded raster photos and graphics from PDFs as PNGs or a single ZIP.</p>
-        <div class="tool-tags"><span class="tool-tag">PNG</span><span class="tool-tag">Bulk ZIP</span><span class="tool-tag">Local</span></div>
-        <a href="extract-images-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <div class="tool-card" data-category="convert-from-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="code-2" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-convert">Convert from PDF</span>
-        </div>
-        <h3 class="tool-title">File to Base64</h3>
-        <p class="tool-desc">Encode PDFs and files to Base64 Data URIs or decode Base64 back to PDF.</p>
-        <div class="tool-tags"><span class="tool-tag">Encode</span><span class="tool-tag">Decode</span><span class="tool-tag">Local</span></div>
-        <a href="base64-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <div class="tool-card" data-category="convert-from-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="award" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-convert">Convert from PDF</span>
-        </div>
-        <h3 class="tool-title">e-District Cert</h3>
-        <p class="tool-desc">Independent gateway to download issued Odisha e-District certificates via 8-char token.</p>
-        <div class="tool-tags"><span class="tool-tag">Token</span><span class="tool-tag">Odisha</span><span class="tool-tag">Online</span></div>
-        <a href="certificate-downloader.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <!-- ===== ORGANIZE PDF (6) ===== -->
-
       <div class="tool-card" data-category="organize-pdf">
         <div class="tool-card-top">
           <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="layers" style="width: 24px; height: 24px;"></i></div>
           <span class="tool-card-badge badge-pdf">Organize PDF</span>
         </div>
         <h3 class="tool-title">Merge PDF</h3>
-        <p class="tool-desc">Combine multiple PDF files into one organized document with drag-and-drop reordering.</p>
-        <div class="tool-tags"><span class="tool-tag">Multi-File</span><span class="tool-tag">Reorder</span><span class="tool-tag">Local</span></div>
+        <p class="tool-desc">Combine multiple PDF files into one document.</p>
         <a href="merge-pdf.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
@@ -381,20 +268,8 @@
           <span class="tool-card-badge badge-pdf">Organize PDF</span>
         </div>
         <h3 class="tool-title">Split PDF</h3>
-        <p class="tool-desc">Split PDFs into individual pages or extract custom page ranges visually.</p>
-        <div class="tool-tags"><span class="tool-tag">Page Grid</span><span class="tool-tag">Ranges</span><span class="tool-tag">Local</span></div>
+        <p class="tool-desc">Split PDF pages or extract custom ranges.</p>
         <a href="split-pdf.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <div class="tool-card" data-category="organize-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="layout-grid" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-pdf">Organize PDF</span>
-        </div>
-        <h3 class="tool-title">Organize PDF</h3>
-        <p class="tool-desc">Visually reorder, rotate, and exclude PDF pages before saving a clean file.</p>
-        <div class="tool-tags"><span class="tool-tag">Reorder</span><span class="tool-tag">Rotate</span><span class="tool-tag">Local</span></div>
-        <a href="organize-pdf.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
       <div class="tool-card" data-category="organize-pdf">
@@ -402,9 +277,8 @@
           <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="trash-2" style="width: 24px; height: 24px;"></i></div>
           <span class="tool-card-badge badge-pdf">Organize PDF</span>
         </div>
-        <h3 class="tool-title">Delete PDF Pages</h3>
-        <p class="tool-desc">Permanently remove unwanted pages or custom page intervals directly in memory.</p>
-        <div class="tool-tags"><span class="tool-tag">Ranges</span><span class="tool-tag">Fast</span><span class="tool-tag">Local</span></div>
+        <h3 class="tool-title">Remove pages</h3>
+        <p class="tool-desc">Delete unwanted pages from any PDF locally.</p>
         <a href="delete-pages-pdf.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
@@ -413,24 +287,30 @@
           <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="copy" style="width: 24px; height: 24px;"></i></div>
           <span class="tool-card-badge badge-pdf">Organize PDF</span>
         </div>
-        <h3 class="tool-title">Extract PDF Pages</h3>
-        <p class="tool-desc">Pull specific pages or ranges into a brand new standalone PDF document.</p>
-        <div class="tool-tags"><span class="tool-tag">Selective</span><span class="tool-tag">Ranges</span><span class="tool-tag">Local</span></div>
+        <h3 class="tool-title">Extract pages</h3>
+        <p class="tool-desc">Save selected pages as a new standalone PDF.</p>
         <a href="extract-pages-pdf.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
       <div class="tool-card" data-category="organize-pdf">
         <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="rotate-cw" style="width: 24px; height: 24px;"></i></div>
+          <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="layout-grid" style="width: 24px; height: 24px;"></i></div>
           <span class="tool-card-badge badge-pdf">Organize PDF</span>
         </div>
-        <h3 class="tool-title">Rotate PDF</h3>
-        <p class="tool-desc">Rotate all, odd, even, or first PDF pages by 90°, 180°, or 270° losslessly.</p>
-        <div class="tool-tags"><span class="tool-tag">90° / 180°</span><span class="tool-tag">Lossless</span><span class="tool-tag">Local</span></div>
-        <a href="rotate-pdf.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+        <h3 class="tool-title">Organize PDF</h3>
+        <p class="tool-desc">Reorder, rotate, and manage pages visually.</p>
+        <a href="organize-pdf.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
-      <!-- ===== OPTIMIZE PDF (5) ===== -->
+      <div class="tool-card" data-category="organize-pdf">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="camera" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-pdf">Organize PDF</span>
+        </div>
+        <h3 class="tool-title">Scan to PDF</h3>
+        <p class="tool-desc">Capture or drop photos with B&W scan filter.</p>
+        <a href="scan-to-pdf.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
 
       <div class="tool-card" data-category="optimize-pdf">
         <div class="tool-card-top">
@@ -438,31 +318,8 @@
           <span class="tool-card-badge badge-cert">Optimize PDF</span>
         </div>
         <h3 class="tool-title">Compress PDF</h3>
-        <p class="tool-desc">Reduce PDF size to exact target KB limits (100KB, 200KB, 500KB) in browser RAM.</p>
-        <div class="tool-tags"><span class="tool-tag">Target KB</span><span class="tool-tag">Presets</span><span class="tool-tag">Local</span></div>
+        <p class="tool-desc">Shrink PDF size to target KB limits locally.</p>
         <a href="compress-pdf.html" class="btn-open-tool btn-open-cert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <div class="tool-card" data-category="optimize-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-cert"><i data-lucide="file-down" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-cert">Optimize PDF</span>
-        </div>
-        <h3 class="tool-title">PDF to 100 KB</h3>
-        <p class="tool-desc">Strict under-100KB compression tuned for exam, job, and government portal uploads.</p>
-        <div class="tool-tags"><span class="tool-tag">&lt;100 KB</span><span class="tool-tag">Exam Portals</span><span class="tool-tag">Local</span></div>
-        <a href="compress-pdf-to-100kb.html" class="btn-open-tool btn-open-cert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <div class="tool-card" data-category="optimize-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-cert"><i data-lucide="image" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-cert">Optimize PDF</span>
-        </div>
-        <h3 class="tool-title">Resize Image</h3>
-        <p class="tool-desc">Compress photos &amp; signatures strictly under target KB (UPSC, SSC, IBPS, custom).</p>
-        <div class="tool-tags"><span class="tool-tag">Target KB</span><span class="tool-tag">HEIC</span><span class="tool-tag">Local</span></div>
-        <a href="image-resizer-kb.html" class="btn-open-tool btn-open-cert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
       <div class="tool-card" data-category="optimize-pdf">
@@ -471,44 +328,128 @@
           <span class="tool-card-badge badge-cert">Optimize PDF</span>
         </div>
         <h3 class="tool-title">Repair PDF</h3>
-        <p class="tool-desc">Rebuild broken cross-reference tables and normalize damaged PDF containers.</p>
-        <div class="tool-tags"><span class="tool-tag">Fix XRef</span><span class="tool-tag">Rebuild</span><span class="tool-tag">Local</span></div>
+        <p class="tool-desc">Rebuild broken XRef tables and corrupt PDFs.</p>
         <a href="repair-pdf.html" class="btn-open-tool btn-open-cert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
       <div class="tool-card" data-category="optimize-pdf">
         <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-cert"><i data-lucide="printer" style="width: 24px; height: 24px;"></i></div>
+          <div class="tool-icon-wrapper tool-icon-cert"><i data-lucide="scan-text" style="width: 24px; height: 24px;"></i></div>
           <span class="tool-card-badge badge-cert">Optimize PDF</span>
         </div>
-        <h3 class="tool-title">Grayscale PDF</h3>
-        <p class="tool-desc">Convert color PDFs into clean black-and-white documents for print &amp; xerox.</p>
-        <div class="tool-tags"><span class="tool-tag">B&amp;W</span><span class="tool-tag">Print Saver</span><span class="tool-tag">Local</span></div>
-        <a href="grayscale-pdf.html" class="btn-open-tool btn-open-cert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+        <h3 class="tool-title">OCR PDF</h3>
+        <p class="tool-desc">Extract text from scanned PDFs with Tesseract.</p>
+        <a href="ocr-pdf.html" class="btn-open-tool btn-open-cert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
-      <!-- ===== EDIT PDF (5) ===== -->
+      <div class="tool-card" data-category="convert-to-pdf">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="file-plus" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Convert to PDF</span>
+        </div>
+        <h3 class="tool-title">JPG to PDF</h3>
+        <p class="tool-desc">Convert JPG, PNG, and HEIC images into PDF.</p>
+        <a href="image-to-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="convert-to-pdf">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="file-text" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Convert to PDF</span>
+        </div>
+        <h3 class="tool-title">WORD to PDF</h3>
+        <p class="tool-desc">Convert DOCX and TXT documents to PDF.</p>
+        <a href="word-to-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="convert-to-pdf">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="presentation" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Convert to PDF</span>
+        </div>
+        <h3 class="tool-title">POWERPOINT to PDF</h3>
+        <p class="tool-desc">Convert PPTX slide decks to landscape PDF.</p>
+        <a href="powerpoint-to-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="convert-to-pdf">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="table" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Convert to PDF</span>
+        </div>
+        <h3 class="tool-title">EXCEL to PDF</h3>
+        <p class="tool-desc">Convert XLSX and CSV tables to PDF.</p>
+        <a href="excel-to-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="convert-to-pdf">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="code-2" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Convert to PDF</span>
+        </div>
+        <h3 class="tool-title">HTML to PDF</h3>
+        <p class="tool-desc">Render HTML code directly into an A4 PDF.</p>
+        <a href="html-to-pdf.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="convert-from-pdf">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="file-image" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Convert from PDF</span>
+        </div>
+        <h3 class="tool-title">PDF to JPG</h3>
+        <p class="tool-desc">Render PDF pages to JPG or PNG images.</p>
+        <a href="pdf-to-image.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="convert-from-pdf">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="file-text" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Convert from PDF</span>
+        </div>
+        <h3 class="tool-title">PDF to WORD</h3>
+        <p class="tool-desc">Convert PDF text into editable .doc file.</p>
+        <a href="pdf-to-word.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="convert-from-pdf">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="presentation" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Convert from PDF</span>
+        </div>
+        <h3 class="tool-title">PDF to POWERPOINT</h3>
+        <p class="tool-desc">Export PDF pages as a .pptx slide deck.</p>
+        <a href="pdf-to-powerpoint.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="convert-from-pdf">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="table" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Convert from PDF</span>
+        </div>
+        <h3 class="tool-title">PDF to EXCEL</h3>
+        <p class="tool-desc">Extract PDF rows into Excel-ready CSV.</p>
+        <a href="pdf-to-excel.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="convert-from-pdf">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="archive" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Convert from PDF</span>
+        </div>
+        <h3 class="tool-title">PDF to PDF/A</h3>
+        <p class="tool-desc">Rebuild PDF with archival-friendly structure.</p>
+        <a href="pdf-to-pdfa.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
 
       <div class="tool-card" data-category="edit-pdf">
         <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-image"><i data-lucide="stamp" style="width: 24px; height: 24px;"></i></div>
+          <div class="tool-icon-wrapper tool-icon-image"><i data-lucide="rotate-cw" style="width: 24px; height: 24px;"></i></div>
           <span class="tool-card-badge badge-image">Edit PDF</span>
         </div>
-        <h3 class="tool-title">Sign PDF</h3>
-        <p class="tool-desc">Draw your signature or add official stamps (APPROVED, VERIFIED, DRAFT) on PDFs.</p>
-        <div class="tool-tags"><span class="tool-tag">Signature</span><span class="tool-tag">Stamps</span><span class="tool-tag">Local</span></div>
-        <a href="sign-pdf.html" class="btn-open-tool btn-open-image"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-      </div>
-
-      <div class="tool-card" data-category="edit-pdf">
-        <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-image"><i data-lucide="droplet" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-image">Edit PDF</span>
-        </div>
-        <h3 class="tool-title">Watermark PDF</h3>
-        <p class="tool-desc">Stamp custom diagonal or horizontal text watermarks across PDF pages.</p>
-        <div class="tool-tags"><span class="tool-tag">Diagonal</span><span class="tool-tag">Presets</span><span class="tool-tag">Local</span></div>
-        <a href="watermark-pdf.html" class="btn-open-tool btn-open-image"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+        <h3 class="tool-title">Rotate PDF</h3>
+        <p class="tool-desc">Rotate all or selected PDF pages losslessly.</p>
+        <a href="rotate-pdf.html" class="btn-open-tool btn-open-image"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
       <div class="tool-card" data-category="edit-pdf">
@@ -516,10 +457,19 @@
           <div class="tool-icon-wrapper tool-icon-image"><i data-lucide="hash" style="width: 24px; height: 24px;"></i></div>
           <span class="tool-card-badge badge-image">Edit PDF</span>
         </div>
-        <h3 class="tool-title">Page Numbers</h3>
-        <p class="tool-desc">Add customizable page numbers (header/footer, format, starting page) to PDFs.</p>
-        <div class="tool-tags"><span class="tool-tag">Page X of Y</span><span class="tool-tag">Position</span><span class="tool-tag">Local</span></div>
+        <h3 class="tool-title">Add page numbers</h3>
+        <p class="tool-desc">Stamp custom page numbers on every page.</p>
         <a href="page-numbers-pdf.html" class="btn-open-tool btn-open-image"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="edit-pdf">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-image"><i data-lucide="droplet" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-image">Edit PDF</span>
+        </div>
+        <h3 class="tool-title">Add watermark</h3>
+        <p class="tool-desc">Add diagonal or horizontal text watermarks.</p>
+        <a href="watermark-pdf.html" class="btn-open-tool btn-open-image"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
       <div class="tool-card" data-category="edit-pdf">
@@ -527,24 +477,40 @@
           <div class="tool-icon-wrapper tool-icon-image"><i data-lucide="crop" style="width: 24px; height: 24px;"></i></div>
           <span class="tool-card-badge badge-image">Edit PDF</span>
         </div>
-        <h3 class="tool-title">Crop Image</h3>
-        <p class="tool-desc">Crop images to exact aspect ratios (1:1, 4:5, 16:9, exam photo) and rotate 90°.</p>
-        <div class="tool-tags"><span class="tool-tag">Ratios</span><span class="tool-tag">Rotate</span><span class="tool-tag">Local</span></div>
-        <a href="crop-image.html" class="btn-open-tool btn-open-image"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+        <h3 class="tool-title">Crop PDF</h3>
+        <p class="tool-desc">Trim top, bottom, left, and right margins.</p>
+        <a href="crop-pdf.html" class="btn-open-tool btn-open-image"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
       <div class="tool-card" data-category="edit-pdf">
         <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-image"><i data-lucide="sun-medium" style="width: 24px; height: 24px;"></i></div>
+          <div class="tool-icon-wrapper tool-icon-image"><i data-lucide="edit-3" style="width: 24px; height: 24px;"></i></div>
           <span class="tool-card-badge badge-image">Edit PDF</span>
         </div>
-        <h3 class="tool-title">Invert PDF</h3>
-        <p class="tool-desc">Convert bright white PDFs into high-contrast dark mode for night reading.</p>
-        <div class="tool-tags"><span class="tool-tag">Dark Mode</span><span class="tool-tag">OLED</span><span class="tool-tag">Local</span></div>
-        <a href="invert-pdf.html" class="btn-open-tool btn-open-image"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+        <h3 class="tool-title">Edit PDF</h3>
+        <p class="tool-desc">Place custom text annotations onto PDF pages.</p>
+        <a href="edit-pdf.html" class="btn-open-tool btn-open-image"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
-      <!-- ===== PDF SECURITY (2) ===== -->
+      <div class="tool-card" data-category="edit-pdf">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-image"><i data-lucide="check-square" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-image">Edit PDF</span>
+        </div>
+        <h3 class="tool-title">PDF Forms</h3>
+        <p class="tool-desc">Fill and flatten interactive AcroForm fields.</p>
+        <a href="pdf-forms.html" class="btn-open-tool btn-open-image"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="pdf-security">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="unlock" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-pdf">PDF security</span>
+        </div>
+        <h3 class="tool-title">Unlock PDF</h3>
+        <p class="tool-desc">Remove password from authorized PDF files.</p>
+        <a href="unlock-pdf.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
 
       <div class="tool-card" data-category="pdf-security">
         <div class="tool-card-top">
@@ -552,33 +518,38 @@
           <span class="tool-card-badge badge-pdf">PDF security</span>
         </div>
         <h3 class="tool-title">Protect PDF</h3>
-        <p class="tool-desc">Lock PDFs with a password or unlock password-protected PDF files locally.</p>
-        <div class="tool-tags"><span class="tool-tag">Lock</span><span class="tool-tag">Unlock</span><span class="tool-tag">Local</span></div>
+        <p class="tool-desc">Encrypt PDF documents with a password.</p>
         <a href="protect-pdf.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
       <div class="tool-card" data-category="pdf-security">
         <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="shield-alert" style="width: 24px; height: 24px;"></i></div>
+          <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="stamp" style="width: 24px; height: 24px;"></i></div>
           <span class="tool-card-badge badge-pdf">PDF security</span>
         </div>
-        <h3 class="tool-title">PDF Metadata</h3>
-        <p class="tool-desc">Inspect, edit, or purge author, software, and hidden tracking tags from PDFs.</p>
-        <div class="tool-tags"><span class="tool-tag">Purge</span><span class="tool-tag">Privacy</span><span class="tool-tag">Local</span></div>
-        <a href="pdf-metadata.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+        <h3 class="tool-title">Sign PDF</h3>
+        <p class="tool-desc">Draw signatures or place official stamps.</p>
+        <a href="sign-pdf.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
-      <!-- ===== PDF AI (2) ===== -->
-
-      <div class="tool-card" data-category="pdf-ai">
+      <div class="tool-card" data-category="pdf-security">
         <div class="tool-card-top">
-          <div class="tool-icon-wrapper tool-icon-ai"><i data-lucide="scan-text" style="width: 24px; height: 24px;"></i></div>
-          <span class="tool-card-badge badge-ai">PDF AI</span>
+          <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="eye-off" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-pdf">PDF security</span>
         </div>
-        <h3 class="tool-title">PDF OCR</h3>
-        <p class="tool-desc">Convert scanned PDFs and photos into selectable text using local Tesseract OCR.</p>
-        <div class="tool-tags"><span class="tool-tag">Scans</span><span class="tool-tag">TXT</span><span class="tool-tag">Local</span></div>
-        <a href="ocr-pdf.html" class="btn-open-tool btn-open-ai"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+        <h3 class="tool-title">Redact PDF</h3>
+        <p class="tool-desc">Black out sensitive content permanently.</p>
+        <a href="redact-pdf.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="pdf-security">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="git-compare" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-pdf">PDF security</span>
+        </div>
+        <h3 class="tool-title">Compare PDF</h3>
+        <p class="tool-desc">Highlight visual differences between two PDFs.</p>
+        <a href="compare-pdf.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
       <div class="tool-card" data-category="pdf-ai">
@@ -586,12 +557,160 @@
           <div class="tool-icon-wrapper tool-icon-ai"><i data-lucide="sparkles" style="width: 24px; height: 24px;"></i></div>
           <span class="tool-card-badge badge-ai">PDF AI</span>
         </div>
-        <h3 class="tool-title">AI Image Generator</h3>
-        <p class="tool-desc">Generate AI artwork free with no API key via Pollinations AI; export PNG/JPG/WebP.</p>
-        <div class="tool-tags"><span class="tool-tag">No Key</span><span class="tool-tag">Pollinations</span><span class="tool-tag">Online</span></div>
-        <a href="ai-image-generator.html" class="btn-open-tool btn-open-ai"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+        <h3 class="tool-title">AI Summarizer</h3>
+        <p class="tool-desc">Summarize PDFs via Pollinations AI (no key).</p>
+        <a href="ai-summarizer.html" class="btn-open-tool btn-open-ai"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
       </div>
 
+      <div class="tool-card" data-category="pdf-ai">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-ai"><i data-lucide="languages" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-ai">PDF AI</span>
+        </div>
+        <h3 class="tool-title">Translate PDF</h3>
+        <p class="tool-desc">Translate PDF text via Pollinations AI.</p>
+        <a href="translate-pdf.html" class="btn-open-tool btn-open-ai"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="pdf-ai">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-ai"><i data-lucide="file-code" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-ai">PDF AI</span>
+        </div>
+        <h3 class="tool-title">PDF to Markdown</h3>
+        <p class="tool-desc">Convert PDF headings and text to Markdown.</p>
+        <a href="pdf-to-markdown.html" class="btn-open-tool btn-open-ai"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="img-optimize">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-cert"><i data-lucide="image" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-cert">Optimize</span>
+        </div>
+        <h3 class="tool-title">Compress IMAGE</h3>
+        <p class="tool-desc">Compress photos strictly under target KB.</p>
+        <a href="image-resizer-kb.html" class="btn-open-tool btn-open-cert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="img-optimize">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-cert"><i data-lucide="maximize-2" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-cert">Optimize</span>
+        </div>
+        <h3 class="tool-title">Upscale</h3>
+        <p class="tool-desc">Enlarge images 2x–4x with crisp sharpening.</p>
+        <a href="upscale-image.html" class="btn-open-tool btn-open-cert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="img-optimize">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-cert"><i data-lucide="eraser" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-cert">Optimize</span>
+        </div>
+        <h3 class="tool-title">Remove background</h3>
+        <p class="tool-desc">Remove solid backgrounds to transparent PNG.</p>
+        <a href="remove-background.html" class="btn-open-tool btn-open-cert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="img-create">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-ai"><i data-lucide="smile" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-ai">Create</span>
+        </div>
+        <h3 class="tool-title">Meme generator</h3>
+        <p class="tool-desc">Create memes with top and bottom text.</p>
+        <a href="meme-generator.html" class="btn-open-tool btn-open-ai"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="img-create">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-ai"><i data-lucide="sliders" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-ai">Create</span>
+        </div>
+        <h3 class="tool-title">Photo editor</h3>
+        <p class="tool-desc">Adjust brightness, contrast, blur &amp; filters.</p>
+        <a href="photo-editor.html" class="btn-open-tool btn-open-ai"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="img-modify">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-image"><i data-lucide="move-diagonal" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-image">Modify</span>
+        </div>
+        <h3 class="tool-title">Resize IMAGE</h3>
+        <p class="tool-desc">Resize by exact pixels with ratio lock.</p>
+        <a href="resize-image.html" class="btn-open-tool btn-open-image"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="img-modify">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-image"><i data-lucide="crop" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-image">Modify</span>
+        </div>
+        <h3 class="tool-title">Crop IMAGE</h3>
+        <p class="tool-desc">Crop photos to preset aspect ratios.</p>
+        <a href="crop-image.html" class="btn-open-tool btn-open-image"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="img-modify">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-image"><i data-lucide="rotate-cw" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-image">Modify</span>
+        </div>
+        <h3 class="tool-title">Rotate IMAGE</h3>
+        <p class="tool-desc">Rotate 90° and flip horizontally or vertically.</p>
+        <a href="rotate-image.html" class="btn-open-tool btn-open-image"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="img-convert">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="refresh-cw" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Convert</span>
+        </div>
+        <h3 class="tool-title">Convert to JPG</h3>
+        <p class="tool-desc">Convert PNG, WebP, or HEIC to JPG.</p>
+        <a href="convert-image.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="img-convert">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="refresh-cw" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Convert</span>
+        </div>
+        <h3 class="tool-title">Convert from JPG</h3>
+        <p class="tool-desc">Convert JPG images to PNG or WebP.</p>
+        <a href="convert-from-jpg.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="img-convert">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-convert"><i data-lucide="code-2" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-convert">Convert</span>
+        </div>
+        <h3 class="tool-title">HTML to IMAGE</h3>
+        <p class="tool-desc">Render HTML snippets to PNG or JPG.</p>
+        <a href="html-to-image.html" class="btn-open-tool btn-open-convert"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="img-security">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="droplet" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-pdf">Security</span>
+        </div>
+        <h3 class="tool-title">Watermark IMAGE</h3>
+        <p class="tool-desc">Add single or tiled text watermarks.</p>
+        <a href="watermark-image.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
+
+      <div class="tool-card" data-category="img-security">
+        <div class="tool-card-top">
+          <div class="tool-icon-wrapper tool-icon-pdf"><i data-lucide="eye-off" style="width: 24px; height: 24px;"></i></div>
+          <span class="tool-card-badge badge-pdf">Security</span>
+        </div>
+        <h3 class="tool-title">Blur face</h3>
+        <p class="tool-desc">Blur faces or private regions locally.</p>
+        <a href="blur-face.html" class="btn-open-tool btn-open-pdf"><span>Open Tool</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+      </div>
     </section>
   </main>
 
